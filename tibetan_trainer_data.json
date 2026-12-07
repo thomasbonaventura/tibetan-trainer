@@ -1,14 +1,14 @@
 {
  "meta": {
   "schemaVersion": 2,
-  "generated": "2026-07-29",
-  "sourceWorkbook": "20260729 2352 Tibetan_Vocabulary_Dictionary.xlsx",
+  "generated": "2026-12-07",
+  "sourceWorkbook": "20261207 0126 Tibetan_Vocabulary_Dictionary.xlsx",
   "title": "Thomas Hesse — Tibetan vocabulary",
-  "entryCount": 533,
-  "falseFriendGroupCount": 64,
-  "clozeCardCount": 390,
-  "entriesWithFalseFriends": 211,
-  "unverifiedPronunciationCount": 186,
+  "entryCount": 550,
+  "falseFriendGroupCount": 65,
+  "clozeCardCount": 407,
+  "entriesWithFalseFriends": 215,
+  "unverifiedPronunciationCount": 203,
   "romanizationConvention": "Tergar liturgy style: ཟ→Z, ཞ→ZH, བྱ→J. Approximate Lhasa reading, not phonetic; no tone or vowel length marked.",
   "idIsStable": "The 'id' field is a permanent key. Store review progress against it; re-importing a newer export must not lose progress.",
   "cardGuidance": {
@@ -105,6 +105,13 @@
     "short": "Wheel",
     "dateLearned": "2026-07-29",
     "entryCount": 6
+   },
+   {
+    "code": "CYD1",
+    "name": "Chöying Dzö 1 – Chapter 1",
+    "short": "Chöying 1",
+    "dateLearned": "2026-12-06",
+    "entryCount": 17
    }
   ]
  },
@@ -282,7 +289,7 @@
      "answer": "ཆོས་"
     }
    },
-   "falseFriendGroup": 49
+   "falseFriendGroup": 50
   },
   {
    "id": "TIB1-003",
@@ -492,7 +499,7 @@
      "answer": "བྱང་ཆུབ་"
     }
    },
-   "falseFriendGroup": 53
+   "falseFriendGroup": 54
   },
   {
    "id": "TIB1-006",
@@ -582,7 +589,7 @@
      "answer": "བདག་"
     }
    },
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "TIB1-007",
@@ -670,7 +677,7 @@
      "answer": "སེམས་"
     }
    },
-   "falseFriendGroup": 25
+   "falseFriendGroup": 27
   },
   {
    "id": "TIB1-008",
@@ -746,7 +753,7 @@
      "answer": "འཁོར་བ་"
     }
    },
-   "falseFriendGroup": 8
+   "falseFriendGroup": 10
   },
   {
    "id": "TIB1-009",
@@ -1035,7 +1042,7 @@
      "answer": "ལམ་"
     }
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 17
   },
   {
    "id": "TIB1-013",
@@ -1135,13 +1142,18 @@
    "falseFriends": [],
    "sourceCode": "TIB1",
    "sources": [
-    "Tibetan I – Grammar Slides"
+    "Tibetan I – Grammar Slides",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Slide 1 (basic vocab); 3",
+   "lesson": "Slide 1 (basic vocab); 3 | Chöying 1 homage",
    "sourceLessons": [
     {
      "source": "Tibetan I – Grammar Slides",
      "lesson": "Slide 1 (basic vocab); 3"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 homage"
     }
    ],
    "dateLearned": "2025-10-01",
@@ -1449,7 +1461,7 @@
      "answer": "འདི་"
     }
    },
-   "falseFriendGroup": 16
+   "falseFriendGroup": 18
   },
   {
    "id": "TIB1-019",
@@ -1526,7 +1538,7 @@
      "answer": "དེ་"
     }
    },
-   "falseFriendGroup": 16
+   "falseFriendGroup": 18
   },
   {
    "id": "TIB1-020",
@@ -1640,7 +1652,7 @@
      "answer": "རྣམས་"
     }
    },
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "TIB1-021",
@@ -1729,7 +1741,7 @@
      "answer": "དག་"
     }
    },
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "TIB1-022",
@@ -1935,7 +1947,7 @@
      "answer": "མིན།"
     }
    },
-   "falseFriendGroup": 20
+   "falseFriendGroup": 22
   },
   {
    "id": "TIB1-025",
@@ -2190,7 +2202,7 @@
      "answer": "དགོན་པ་"
     }
    },
-   "falseFriendGroup": 50
+   "falseFriendGroup": 51
   },
   {
    "id": "TIB1-029",
@@ -2355,9 +2367,10 @@
    "sourceCode": "TIB1",
    "sources": [
     "Tibetan I – Grammar Slides",
-    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)"
+    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Slides 10; 17–19; 31 | Ngöndro 2 – Refuge & Bodhicitta (aspirations)",
+   "lesson": "Slides 10; 17–19; 31 | Ngöndro 2 – Refuge & Bodhicitta (aspirations) | Chöying 1 title",
    "sourceLessons": [
     {
      "source": "Tibetan I – Grammar Slides",
@@ -2366,6 +2379,10 @@
     {
      "source": "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
      "lesson": "Ngöndro 2 – Refuge & Bodhicitta (aspirations)"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 title"
     }
    ],
    "dateLearned": "2025-10-01",
@@ -2521,7 +2538,7 @@
      "answer": "གཉིས་"
     }
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 25
   },
   {
    "id": "TIB1-034",
@@ -2867,7 +2884,7 @@
      "answer": "སྙིང་རྗེ་"
     }
    },
-   "falseFriendGroup": 54
+   "falseFriendGroup": 55
   },
   {
    "id": "TIB1-039",
@@ -2940,7 +2957,7 @@
      "answer": "འབྲས་བུ་"
     }
    },
-   "falseFriendGroup": 63
+   "falseFriendGroup": 64
   },
   {
    "id": "TIB1-040",
@@ -3020,7 +3037,7 @@
      "answer": "རྒྱུ་"
     }
    },
-   "falseFriendGroup": 39
+   "falseFriendGroup": 40
   },
   {
    "id": "TIB1-041",
@@ -3116,7 +3133,7 @@
      "answer": "ལས་"
     }
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 17
   },
   {
    "id": "TIB1-042",
@@ -3211,7 +3228,7 @@
      "answer": "ངོ་བོ་"
     }
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 15
   },
   {
    "id": "TIB1-043",
@@ -3288,7 +3305,7 @@
      "answer": "སྟོང་པ་ཉིད་"
     }
    },
-   "falseFriendGroup": 51
+   "falseFriendGroup": 52
   },
   {
    "id": "TIB1-044",
@@ -3366,7 +3383,7 @@
      "answer": "དམ་པ་"
     }
    },
-   "falseFriendGroup": 21
+   "falseFriendGroup": 23
   },
   {
    "id": "TIB1-045",
@@ -3522,7 +3539,7 @@
      "answer": "མེད།"
     }
    },
-   "falseFriendGroup": 7
+   "falseFriendGroup": 2
   },
   {
    "id": "TIB1-047",
@@ -3680,7 +3697,7 @@
      "answer": "ལ་"
     }
    },
-   "falseFriendGroup": 35
+   "falseFriendGroup": 36
   },
   {
    "id": "TIB1-049",
@@ -3800,7 +3817,7 @@
      "answer": "བོད་"
     }
    },
-   "falseFriendGroup": 47
+   "falseFriendGroup": 48
   },
   {
    "id": "TIB1-051",
@@ -4301,7 +4318,7 @@
      "answer": "དྲིལ་བུ་"
     }
    },
-   "falseFriendGroup": 63
+   "falseFriendGroup": 64
   },
   {
    "id": "TIB1-059",
@@ -4387,7 +4404,7 @@
      "answer": "དང་"
     }
    },
-   "falseFriendGroup": 64
+   "falseFriendGroup": 65
   },
   {
    "id": "TIB1-060",
@@ -4572,7 +4589,7 @@
     },
     {
      "tibetan": "མཛོད་",
-     "english": "do! (imperative, hon.)"
+     "english": "do! (imperative, hon.); treasury"
     }
    ],
    "sourceCode": "TIB1",
@@ -4613,7 +4630,7 @@
      "answer": "བྱེད།"
     }
    },
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "TIB1-063",
@@ -4678,7 +4695,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 15
+   "falseFriendGroup": 17
   },
   {
    "id": "TIB1-064",
@@ -4932,7 +4949,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 61
+   "falseFriendGroup": 62
   },
   {
    "id": "TIB1-068",
@@ -5014,7 +5031,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 51
+   "falseFriendGroup": 52
   },
   {
    "id": "TIB1-069",
@@ -5078,7 +5095,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 8
+   "falseFriendGroup": 10
   },
   {
    "id": "TIB1-070",
@@ -5318,7 +5335,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 58
+   "falseFriendGroup": 59
   },
   {
    "id": "TIB1-074",
@@ -5613,7 +5630,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 5
+   "falseFriendGroup": 8
   },
   {
    "id": "TIB1-079",
@@ -5640,13 +5657,18 @@
    "falseFriends": [],
    "sourceCode": "TIB1",
    "sources": [
-    "Tibetan I – Grammar Slides"
+    "Tibetan I – Grammar Slides",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Slide 27",
+   "lesson": "Slide 27 | Chöying 1 homage; v.1d",
    "sourceLessons": [
     {
      "source": "Tibetan I – Grammar Slides",
      "lesson": "Slide 27"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 homage; v.1d"
     }
    ],
    "dateLearned": "2025-10-01",
@@ -5719,7 +5741,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 51
+   "falseFriendGroup": 52
   },
   {
    "id": "TIB1-081",
@@ -6033,7 +6055,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 57
+   "falseFriendGroup": 58
   },
   {
    "id": "TIB1-086",
@@ -6187,7 +6209,7 @@
     },
     {
      "tibetan": "མཛོད་",
-     "english": "do! (imperative, hon.)"
+     "english": "do! (imperative, hon.); treasury"
     }
    ],
    "sourceCode": "TIB1",
@@ -6223,7 +6245,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "TIB1-089",
@@ -6452,7 +6474,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "TIB1-093",
@@ -7013,7 +7035,7 @@
      "answer": "ཤེས་རབ་"
     }
    },
-   "falseFriendGroup": 43
+   "falseFriendGroup": 44
   },
   {
    "id": "TIB1-102",
@@ -7270,7 +7292,7 @@
      "answer": "ཐམས་ཅད་"
     }
    },
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "TIB1-105",
@@ -7505,7 +7527,7 @@
      "answer": "གྱུར་ཅིག"
     }
    },
-   "falseFriendGroup": 27
+   "falseFriendGroup": 29
   },
   {
    "id": "TIB1-108",
@@ -7537,9 +7559,10 @@
    "sourceCode": "TIB1",
    "sources": [
     "Tibetan I – Grammar Slides",
-    "Four Immeasurables (22 Oct 2025)"
+    "Four Immeasurables (22 Oct 2025)",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Slides 37; 40 | Verses 2, 4",
+   "lesson": "Slides 37; 40 | Verses 2, 4 | Chöying 1 v.1d",
    "sourceLessons": [
     {
      "source": "Tibetan I – Grammar Slides",
@@ -7548,6 +7571,10 @@
     {
      "source": "Four Immeasurables (22 Oct 2025)",
      "lesson": "Verses 2, 4"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1d"
     }
    ],
    "dateLearned": "2025-10-01",
@@ -7802,7 +7829,7 @@
      "answer": "ཆགས་"
     }
    },
-   "falseFriendGroup": 52
+   "falseFriendGroup": 53
   },
   {
    "id": "TIB1-112",
@@ -7873,7 +7900,7 @@
      "answer": "སྡང་"
     }
    },
-   "falseFriendGroup": 64
+   "falseFriendGroup": 65
   },
   {
    "id": "TIB1-113",
@@ -8224,7 +8251,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "REF-005",
@@ -8363,7 +8390,7 @@
      "answer": "སོགས་"
     }
    },
-   "falseFriendGroup": 36
+   "falseFriendGroup": 37
   },
   {
    "id": "REF-007",
@@ -8728,7 +8755,7 @@
      "answer": "ཤོག"
     }
    },
-   "falseFriendGroup": 27
+   "falseFriendGroup": 29
   },
   {
    "id": "NEC-001",
@@ -9006,7 +9033,7 @@
      "answer": "བཞུགས་"
     }
    },
-   "falseFriendGroup": 5
+   "falseFriendGroup": 8
   },
   {
    "id": "NEC-005",
@@ -9198,7 +9225,7 @@
      "answer": "སོ།"
     }
    },
-   "falseFriendGroup": 9
+   "falseFriendGroup": 11
   },
   {
    "id": "NEC-008",
@@ -9261,7 +9288,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 9
+   "falseFriendGroup": 11
   },
   {
    "id": "NEC-009",
@@ -9384,7 +9411,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 10
+   "falseFriendGroup": 12
   },
   {
    "id": "NEC-011",
@@ -9464,7 +9491,7 @@
      "answer": "དགའ་བ་"
     }
    },
-   "falseFriendGroup": 11
+   "falseFriendGroup": 13
   },
   {
    "id": "NEC-012",
@@ -9865,7 +9892,7 @@
      "answer": "ཅན།"
     }
    },
-   "falseFriendGroup": 12
+   "falseFriendGroup": 14
   },
   {
    "id": "NEC-018",
@@ -10005,7 +10032,7 @@
      "answer": "བདག་ཉིད་"
     }
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 15
   },
   {
    "id": "NEC-020",
@@ -10144,7 +10171,7 @@
      "answer": "ལུས་"
     }
    },
-   "falseFriendGroup": 14
+   "falseFriendGroup": 16
   },
   {
    "id": "NEC-022",
@@ -10218,7 +10245,7 @@
      "answer": "དགའ་སྤྲོ་"
     }
    },
-   "falseFriendGroup": 11
+   "falseFriendGroup": 13
   },
   {
    "id": "NEC-023",
@@ -10259,9 +10286,10 @@
    "sourceCode": "NEC",
    "sources": [
     "Nectar of the Path – Explanation",
-    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)"
+    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Nectar v.3 (p20); vv.22, 29, 37 | Ngöndro 6 vv.6c, 6f",
+   "lesson": "Nectar v.3 (p20); vv.22, 29, 37 | Ngöndro 6 vv.6c, 6f | Chöying 1 v.1a",
    "sourceLessons": [
     {
      "source": "Nectar of the Path – Explanation",
@@ -10270,6 +10298,10 @@
     {
      "source": "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
      "lesson": "Ngöndro 6 vv.6c, 6f"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1a"
     }
    ],
    "dateLearned": "2026-06-01",
@@ -10297,7 +10329,7 @@
      "answer": "ནས་"
     }
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 17
   },
   {
    "id": "NEC-024",
@@ -10363,7 +10395,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 11
+   "falseFriendGroup": 13
   },
   {
    "id": "NEC-025",
@@ -10495,7 +10527,7 @@
      "answer": "ཏེ།"
     }
    },
-   "falseFriendGroup": 16
+   "falseFriendGroup": 18
   },
   {
    "id": "NEC-027",
@@ -10583,7 +10615,7 @@
      "answer": "དུ་"
     }
    },
-   "falseFriendGroup": 17
+   "falseFriendGroup": 19
   },
   {
    "id": "NEC-028",
@@ -10670,7 +10702,7 @@
      "answer": "རང་བཞིན་"
     }
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 15
   },
   {
    "id": "NEC-029",
@@ -10862,7 +10894,7 @@
      "answer": "བདེན་པ་"
     }
    },
-   "falseFriendGroup": 18
+   "falseFriendGroup": 20
   },
   {
    "id": "NEC-032",
@@ -11231,7 +11263,7 @@
      "answer": "གང་བྱུང་"
     }
    },
-   "falseFriendGroup": null
+   "falseFriendGroup": 3
   },
   {
    "id": "NEC-038",
@@ -11570,7 +11602,7 @@
      "answer": "ཅིང་"
     }
    },
-   "falseFriendGroup": 6
+   "falseFriendGroup": 9
   },
   {
    "id": "NEC-043",
@@ -11602,13 +11634,18 @@
    "falseFriends": [],
    "sourceCode": "NEC",
    "sources": [
-    "Nectar of the Path – Explanation"
+    "Nectar of the Path – Explanation",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Nectar v.7 (p49)",
+   "lesson": "Nectar v.7 (p49) | Chöying 1 v.1c",
    "sourceLessons": [
     {
      "source": "Nectar of the Path – Explanation",
      "lesson": "Nectar v.7 (p49)"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1c"
     }
    ],
    "dateLearned": "2026-06-01",
@@ -11768,7 +11805,7 @@
      "answer": "རྟེན་"
     }
    },
-   "falseFriendGroup": 19
+   "falseFriendGroup": 21
   },
   {
    "id": "NEC-046",
@@ -12079,7 +12116,7 @@
      "answer": "སྨིན་"
     }
    },
-   "falseFriendGroup": 20
+   "falseFriendGroup": 22
   },
   {
    "id": "NEC-051",
@@ -12151,7 +12188,7 @@
      "answer": "བརྩོན་འགྲུས་"
     }
    },
-   "falseFriendGroup": 21
+   "falseFriendGroup": 23
   },
   {
    "id": "NEC-052",
@@ -12411,7 +12448,7 @@
      "answer": "འབད།"
     }
    },
-   "falseFriendGroup": 21
+   "falseFriendGroup": 23
   },
   {
    "id": "NEC-056",
@@ -12729,7 +12766,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 22
+   "falseFriendGroup": 24
   },
   {
    "id": "NEC-061",
@@ -12804,7 +12841,7 @@
      "answer": "བཅིང་"
     }
    },
-   "falseFriendGroup": 6
+   "falseFriendGroup": 9
   },
   {
    "id": "NEC-062",
@@ -12832,13 +12869,18 @@
    "falseFriends": [],
    "sourceCode": "NEC",
    "sources": [
-    "Nectar of the Path – Explanation"
+    "Nectar of the Path – Explanation",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Nectar vv.12, 25, 29–30, 32–33, 36",
+   "lesson": "Nectar vv.12, 25, 29–30, 32–33, 36 | Chöying 1 v.1b",
    "sourceLessons": [
     {
      "source": "Nectar of the Path – Explanation",
      "lesson": "Nectar vv.12, 25, 29–30, 32–33, 36"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1b"
     }
    ],
    "dateLearned": "2026-06-01",
@@ -13089,7 +13131,7 @@
      "answer": "སྡིག་པ་"
     }
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 25
   },
   {
    "id": "NEC-066",
@@ -13159,7 +13201,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 24
+   "falseFriendGroup": 26
   },
   {
    "id": "NEC-067",
@@ -13399,7 +13441,7 @@
      "answer": "ཡིད་"
     }
    },
-   "falseFriendGroup": 25
+   "falseFriendGroup": 27
   },
   {
    "id": "NEC-070",
@@ -13544,7 +13586,7 @@
      "answer": "གཏན་"
     }
    },
-   "falseFriendGroup": 19
+   "falseFriendGroup": 21
   },
   {
    "id": "NEC-072",
@@ -13681,7 +13723,7 @@
      "answer": "སྐྱབས་གནས་"
     }
    },
-   "falseFriendGroup": 26
+   "falseFriendGroup": 28
   },
   {
    "id": "NEC-074",
@@ -13754,7 +13796,7 @@
      "answer": "ཅིག"
     }
    },
-   "falseFriendGroup": 27
+   "falseFriendGroup": 29
   },
   {
    "id": "NEC-075",
@@ -13886,7 +13928,7 @@
      "answer": " ཀརྨ་"
     }
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 17
   },
   {
    "id": "NEC-077",
@@ -14217,7 +14259,7 @@
      "answer": "སྟེ།"
     }
    },
-   "falseFriendGroup": 16
+   "falseFriendGroup": 18
   },
   {
    "id": "NEC-082",
@@ -14943,7 +14985,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 18
+   "falseFriendGroup": 20
   },
   {
    "id": "NEC-093",
@@ -15027,7 +15069,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 25
+   "falseFriendGroup": 27
   },
   {
    "id": "NEC-094",
@@ -15342,7 +15384,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 5
+   "falseFriendGroup": 8
   },
   {
    "id": "NEC-099",
@@ -15600,7 +15642,7 @@
      "answer": "སྙམ་"
     }
    },
-   "falseFriendGroup": 28
+   "falseFriendGroup": 30
   },
   {
    "id": "NEC-102",
@@ -15686,7 +15728,7 @@
      "answer": "ཆེད་"
     }
    },
-   "falseFriendGroup": 29
+   "falseFriendGroup": 1
   },
   {
    "id": "NEC-103",
@@ -15824,9 +15866,10 @@
    "sourceCode": "NEC",
    "sources": [
     "Nectar of the Path – Explanation",
-    "Daily Chants 2.0 (2023) – Mandala Offering"
+    "Daily Chants 2.0 (2023) – Mandala Offering",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Nectar vv.23, 26, 31, 33, 39, 41 | Mandala Offering v.d",
+   "lesson": "Nectar vv.23, 26, 31, 33, 39, 41 | Mandala Offering v.d | Chöying 1 homage",
    "sourceLessons": [
     {
      "source": "Nectar of the Path – Explanation",
@@ -15835,6 +15878,10 @@
     {
      "source": "Daily Chants 2.0 (2023) – Mandala Offering",
      "lesson": "Mandala Offering v.d"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 homage"
     }
    ],
    "dateLearned": "2026-06-01",
@@ -15862,7 +15909,7 @@
      "answer": "ཀུན་"
     }
    },
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "NEC-105",
@@ -15934,7 +15981,7 @@
      "answer": "གོ་འཕངས་"
     }
    },
-   "falseFriendGroup": 24
+   "falseFriendGroup": 26
   },
   {
    "id": "NEC-106",
@@ -16293,7 +16340,7 @@
      "answer": "མདུན་"
     }
    },
-   "falseFriendGroup": 21
+   "falseFriendGroup": 23
   },
   {
    "id": "NEC-111",
@@ -16532,7 +16579,7 @@
      "answer": "མཉམ།"
     }
    },
-   "falseFriendGroup": 28
+   "falseFriendGroup": 30
   },
   {
    "id": "NEC-114",
@@ -16598,7 +16645,7 @@
      "answer": "ཆེ་བ་"
     }
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 15
   },
   {
    "id": "NEC-115",
@@ -16791,7 +16838,7 @@
      "answer": "ཅི་ནུས་"
     }
    },
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "NEC-118",
@@ -16945,7 +16992,7 @@
      "answer": "ཐིམ་"
     }
    },
-   "falseFriendGroup": 32
+   "falseFriendGroup": 33
   },
   {
    "id": "NEC-120",
@@ -17193,7 +17240,7 @@
      "answer": "ཞིང་"
     }
    },
-   "falseFriendGroup": 6
+   "falseFriendGroup": 9
   },
   {
    "id": "NEC-123",
@@ -17286,7 +17333,7 @@
      "answer": "ཞུ་"
     }
    },
-   "falseFriendGroup": 32
+   "falseFriendGroup": 33
   },
   {
    "id": "NEC-124",
@@ -17402,9 +17449,10 @@
    "sourceCode": "NEC",
    "sources": [
     "Nectar of the Path – Explanation",
-    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)"
+    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Nectar v.29 (p143) | Ngöndro 2 – Refuge & Bodhicitta v.2aq; Ngöndro 3 – Vajrasattva vv.3q–3r",
+   "lesson": "Nectar v.29 (p143) | Ngöndro 2 – Refuge & Bodhicitta v.2aq; Ngöndro 3 – Vajrasattva vv.3q–3r | Chöying 1 v.1b",
    "sourceLessons": [
     {
      "source": "Nectar of the Path – Explanation",
@@ -17413,6 +17461,10 @@
     {
      "source": "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
      "lesson": "Ngöndro 2 – Refuge & Bodhicitta v.2aq; Ngöndro 3 – Vajrasattva vv.3q–3r"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1b"
     }
    ],
    "dateLearned": "2026-06-01",
@@ -17541,7 +17593,7 @@
      "answer": "ཐུགས།"
     }
    },
-   "falseFriendGroup": 25
+   "falseFriendGroup": 27
   },
   {
    "id": "NEC-127",
@@ -18261,7 +18313,7 @@
      "answer": "གཤིས།"
     }
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 15
   },
   {
    "id": "NEC-136",
@@ -18748,7 +18800,7 @@
      "answer": "གསོལ་"
     }
    },
-   "falseFriendGroup": 33
+   "falseFriendGroup": 34
   },
   {
    "id": "NEC-143",
@@ -18827,7 +18879,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 34
+   "falseFriendGroup": 35
   },
   {
    "id": "NEC-144",
@@ -19116,7 +19168,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 15
   },
   {
    "id": "NEC-148",
@@ -19732,7 +19784,7 @@
      "answer": "དང་པོ་"
     }
    },
-   "falseFriendGroup": 10
+   "falseFriendGroup": 12
   },
   {
    "id": "NGO1-002",
@@ -20115,7 +20167,7 @@
      "answer": "སླ་"
     }
    },
-   "falseFriendGroup": 35
+   "falseFriendGroup": 36
   },
   {
    "id": "NGO1-008",
@@ -20194,7 +20246,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 15
   },
   {
    "id": "NGO1-009",
@@ -20262,7 +20314,7 @@
      "answer": "བཅུད་"
     }
    },
-   "falseFriendGroup": 4
+   "falseFriendGroup": 7
   },
   {
    "id": "NGO1-010",
@@ -20358,13 +20410,18 @@
    "falseFriends": [],
    "sourceCode": "NGO1",
    "sources": [
-    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)"
+    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Ngöndro 1 – Four Thoughts v.1d",
+   "lesson": "Ngöndro 1 – Four Thoughts v.1d | Chöying 1 v.1c",
    "sourceLessons": [
     {
      "source": "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
      "lesson": "Ngöndro 1 – Four Thoughts v.1d"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1c"
     }
    ],
    "dateLearned": "2026-07-01",
@@ -20532,7 +20589,7 @@
      "answer": "ཚེ་"
     }
    },
-   "falseFriendGroup": 36
+   "falseFriendGroup": 37
   },
   {
    "id": "NGO1-014",
@@ -20606,7 +20663,7 @@
      "answer": "ཚེ་སྲོག་"
     }
    },
-   "falseFriendGroup": 36
+   "falseFriendGroup": 37
   },
   {
    "id": "NGO1-015",
@@ -20818,7 +20875,7 @@
      "answer": "སྲོག་"
     }
    },
-   "falseFriendGroup": 36
+   "falseFriendGroup": 37
   },
   {
    "id": "NGO1-018",
@@ -20957,7 +21014,7 @@
      "answer": "ནམ་"
     }
    },
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "NGO1-020",
@@ -21090,7 +21147,7 @@
      "answer": "ཤི་"
     }
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 15
   },
   {
    "id": "NGO1-022",
@@ -21169,7 +21226,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 21
+   "falseFriendGroup": 23
   },
   {
    "id": "NGO1-023",
@@ -21240,7 +21297,7 @@
      "answer": "འདུ་"
     }
    },
-   "falseFriendGroup": 17
+   "falseFriendGroup": 19
   },
   {
    "id": "NGO1-024",
@@ -21364,7 +21421,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 37
+   "falseFriendGroup": 38
   },
   {
    "id": "NGO1-026",
@@ -21500,7 +21557,7 @@
      "answer": "བརྟག།"
     }
    },
-   "falseFriendGroup": 38
+   "falseFriendGroup": 39
   },
   {
    "id": "NGO1-028",
@@ -21641,7 +21698,7 @@
      "answer": "རྒྱུད་"
     }
    },
-   "falseFriendGroup": 39
+   "falseFriendGroup": 40
   },
   {
    "id": "NGO1-030",
@@ -21716,7 +21773,7 @@
      "answer": "ཉེས་དམིགས་"
     }
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 25
   },
   {
    "id": "NGO1-031",
@@ -21791,7 +21848,7 @@
      "answer": "གནས་"
     }
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 17
   },
   {
    "id": "NGO1-032",
@@ -21855,7 +21912,7 @@
      "answer": "བདེ་འབྱོར་"
     }
    },
-   "falseFriendGroup": 40
+   "falseFriendGroup": 41
   },
   {
    "id": "NGO1-033",
@@ -21925,7 +21982,7 @@
      "answer": "བཞི་"
     }
    },
-   "falseFriendGroup": 2
+   "falseFriendGroup": 6
   },
   {
    "id": "NGO1-034",
@@ -21991,7 +22048,7 @@
      "answer": "འབྱོར་"
     }
    },
-   "falseFriendGroup": 40
+   "falseFriendGroup": 41
   },
   {
    "id": "NGO1-035",
@@ -22116,7 +22173,7 @@
      "answer": "ཁྲིད་"
     }
    },
-   "falseFriendGroup": 41
+   "falseFriendGroup": 42
   },
   {
    "id": "NGO1-037",
@@ -22448,7 +22505,7 @@
      "answer": "བཅད་"
     }
    },
-   "falseFriendGroup": 29
+   "falseFriendGroup": 1
   },
   {
    "id": "NGO1-042",
@@ -23029,7 +23086,7 @@
      "answer": "སྡོང་པོ་"
     }
    },
-   "falseFriendGroup": 10
+   "falseFriendGroup": 12
   },
   {
    "id": "NGO2-007",
@@ -23804,7 +23861,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 41
+   "falseFriendGroup": 42
   },
   {
    "id": "NGO2-019",
@@ -23878,7 +23935,7 @@
      "answer": "གདན་"
     }
    },
-   "falseFriendGroup": 19
+   "falseFriendGroup": 21
   },
   {
    "id": "NGO2-020",
@@ -23942,7 +23999,7 @@
      "answer": "ཆོས་སྐྱོང་"
     }
    },
-   "falseFriendGroup": 42
+   "falseFriendGroup": 43
   },
   {
    "id": "NGO2-021",
@@ -24319,7 +24376,7 @@
      "answer": "ནེའུ་སེང་"
     }
    },
-   "falseFriendGroup": 41
+   "falseFriendGroup": 42
   },
   {
    "id": "NGO2-027",
@@ -24454,7 +24511,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 5
+   "falseFriendGroup": 8
   },
   {
    "id": "NGO2-029",
@@ -24993,7 +25050,7 @@
      "answer": "སྐུ་"
     }
    },
-   "falseFriendGroup": 14
+   "falseFriendGroup": 16
   },
   {
    "id": "NGO2-035",
@@ -25063,7 +25120,7 @@
      "answer": "ཕུང་པོ་"
     }
    },
-   "falseFriendGroup": 34
+   "falseFriendGroup": 35
   },
   {
    "id": "NGO2-036",
@@ -25131,7 +25188,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 4
+   "falseFriendGroup": 7
   },
   {
    "id": "NGO2-037",
@@ -25474,7 +25531,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 21
+   "falseFriendGroup": 23
   },
   {
    "id": "NGO2-042",
@@ -25690,7 +25747,7 @@
      "answer": "དཀྱིལ་འཁོར་"
     }
    },
-   "falseFriendGroup": 1
+   "falseFriendGroup": 5
   },
   {
    "id": "NGO2-045",
@@ -26015,13 +26072,18 @@
    ],
    "sourceCode": "NGO2",
    "sources": [
-    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)"
+    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Ngöndro 2 – Refuge & Bodhicitta v.2s",
+   "lesson": "Ngöndro 2 – Refuge & Bodhicitta v.2s | Chöying 1 v.1b",
    "sourceLessons": [
     {
      "source": "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
      "lesson": "Ngöndro 2 – Refuge & Bodhicitta v.2s"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1b"
     }
    ],
    "dateLearned": "2026-07-01",
@@ -26061,7 +26123,7 @@
      "answer": "ཡེ་ཤེས་"
     }
    },
-   "falseFriendGroup": 43
+   "falseFriendGroup": 44
   },
   {
    "id": "NGO2-050",
@@ -26146,7 +26208,7 @@
      "answer": "སྤྱན་"
     }
    },
-   "falseFriendGroup": 12
+   "falseFriendGroup": 14
   },
   {
    "id": "NGO2-051",
@@ -26282,7 +26344,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 15
   },
   {
    "id": "NGO2-053",
@@ -26361,7 +26423,7 @@
      "answer": "བདེ་གཤེགས་"
     }
    },
-   "falseFriendGroup": 44
+   "falseFriendGroup": 45
   },
   {
    "id": "NGO2-054",
@@ -26440,7 +26502,7 @@
      "answer": "བསླབ་པ་"
     }
    },
-   "falseFriendGroup": 45
+   "falseFriendGroup": 46
   },
   {
    "id": "NGO2-055",
@@ -26584,7 +26646,7 @@
      "answer": "བགྱི་"
     }
    },
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "NGO2-057",
@@ -26844,7 +26906,7 @@
      "answer": "དེ་རིང་"
     }
    },
-   "falseFriendGroup": 16
+   "falseFriendGroup": 18
   },
   {
    "id": "NGO2-061",
@@ -27124,7 +27186,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 21
+   "falseFriendGroup": 23
   },
   {
    "id": "NGO2-065",
@@ -27269,7 +27331,7 @@
      "answer": "སྐྱོན་"
     }
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 25
   },
   {
    "id": "NGO2-067",
@@ -27478,7 +27540,7 @@
      "answer": "བོས་"
     }
    },
-   "falseFriendGroup": 47
+   "falseFriendGroup": 48
   },
   {
    "id": "NGO2-070",
@@ -27676,7 +27738,7 @@
      "answer": "། གོང་"
     }
    },
-   "falseFriendGroup": 48
+   "falseFriendGroup": 49
   },
   {
    "id": "NGO2-073",
@@ -27960,7 +28022,7 @@
      "answer": "སྤྱོད་"
     }
    },
-   "falseFriendGroup": 49
+   "falseFriendGroup": 50
   },
   {
    "id": "NGO2-077",
@@ -28242,7 +28304,7 @@
      "answer": "མགོན་པོ་"
     }
    },
-   "falseFriendGroup": 50
+   "falseFriendGroup": 51
   },
   {
    "id": "NGO2-081",
@@ -28380,7 +28442,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 51
+   "falseFriendGroup": 52
   },
   {
    "id": "NGO2-083",
@@ -28525,7 +28587,7 @@
      "answer": "སྐྱབས་ཡུལ་"
     }
    },
-   "falseFriendGroup": 26
+   "falseFriendGroup": 28
   },
   {
    "id": "NGO2-085",
@@ -28657,7 +28719,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "NGO3-002",
@@ -29075,13 +29137,18 @@
    ],
    "sourceCode": "NGO3",
    "sources": [
-    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)"
+    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Ngöndro 3 – Vajrasattva v.3d",
+   "lesson": "Ngöndro 3 – Vajrasattva v.3d | Chöying 1 homage",
    "sourceLessons": [
     {
      "source": "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
      "lesson": "Ngöndro 3 – Vajrasattva v.3d"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 homage"
     }
    ],
    "dateLearned": "2026-07-01",
@@ -29110,7 +29177,7 @@
      "answer": "ཕྱག་"
     }
    },
-   "falseFriendGroup": 52
+   "falseFriendGroup": 53
   },
   {
    "id": "NGO3-009",
@@ -29419,7 +29486,7 @@
      "answer": "བྱང་"
     }
    },
-   "falseFriendGroup": 53
+   "falseFriendGroup": 54
   },
   {
    "id": "NGO3-013",
@@ -29563,7 +29630,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 37
+   "falseFriendGroup": 38
   },
   {
    "id": "NGO3-015",
@@ -30230,7 +30297,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 54
+   "falseFriendGroup": 55
   },
   {
    "id": "NGO3-025",
@@ -30377,7 +30444,7 @@
      "answer": "བཤགས་"
     }
    },
-   "falseFriendGroup": 55
+   "falseFriendGroup": 56
   },
   {
    "id": "NGO3-027",
@@ -30461,7 +30528,7 @@
      "answer": "མཐོལ་"
     }
    },
-   "falseFriendGroup": 55
+   "falseFriendGroup": 56
   },
   {
    "id": "NGO3-028",
@@ -30922,7 +30989,7 @@
      "answer": "ཆེན་"
     }
    },
-   "falseFriendGroup": 12
+   "falseFriendGroup": 14
   },
   {
    "id": "SYL-002",
@@ -31005,7 +31072,7 @@
      "answer": "རྟག་ཏུ་"
     }
    },
-   "falseFriendGroup": 56
+   "falseFriendGroup": 57
   },
   {
    "id": "SYL-003",
@@ -31083,7 +31150,7 @@
      "answer": "མི་རྟག་"
     }
    },
-   "falseFriendGroup": 56
+   "falseFriendGroup": 57
   },
   {
    "id": "SYL-004",
@@ -31150,7 +31217,7 @@
      "answer": "ཞུགས།"
     }
    },
-   "falseFriendGroup": 5
+   "falseFriendGroup": 8
   },
   {
    "id": "SYL-005",
@@ -31202,7 +31269,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 33
+   "falseFriendGroup": 34
   },
   {
    "id": "SYL-006",
@@ -31253,7 +31320,7 @@
     },
     {
      "tibetan": "མཛོད་",
-     "english": "do! (imperative, hon.)"
+     "english": "do! (imperative, hon.); treasury"
     }
    ],
    "sourceCode": "SYL",
@@ -31297,7 +31364,7 @@
      "answer": "བྱས།"
     }
    },
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "SYL-007",
@@ -31329,7 +31396,7 @@
     },
     {
      "tibetan": "མཛོད་",
-     "english": "do!, please do (honorific imperative)"
+     "english": "do!, please do (honorific imperative); treasury"
     }
    ],
    "falseFriends": [
@@ -31351,7 +31418,7 @@
     },
     {
      "tibetan": "མཛོད་",
-     "english": "do! (imperative, hon.)"
+     "english": "do! (imperative, hon.); treasury"
     }
    ],
    "sourceCode": "SYL",
@@ -31383,7 +31450,7 @@
      "answer": "བྱོས།"
     }
    },
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "SYL-008",
@@ -31433,7 +31500,7 @@
     },
     {
      "tibetan": "མཛོད་",
-     "english": "do! (imperative, hon.)"
+     "english": "do! (imperative, hon.); treasury"
     },
     {
      "tibetan": "བགྱི་",
@@ -31480,23 +31547,25 @@
      "answer": "གྱིས།"
     }
    },
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "SYL-009",
    "tibetan": "མཛོད་",
    "romanization": "DZÖ",
    "wylie": "mdzod",
-   "english": "do! / please do (honorific imperative)",
+   "english": "do!; please do (honorific imperative); treasury",
    "senses": [
-    "do! / please do (honorific imperative)"
+    "do!",
+    "please do (honorific imperative)",
+    "treasury"
    ],
-   "category": "verb",
+   "category": "verb; noun",
    "verbStems": "",
    "volitionality": "",
    "register": "",
    "sanskrit": "",
-   "notes": "Honorific imperative of མཛད་. Because it is honorific it reads as a polite request rather than a command, and is usually reinforced by the imperative particle ཅིག་.",
+   "notes": "Two words, one spelling. (1) Honorific imperative of མཛད་. Because it is honorific it reads as a polite request rather than a command, and is usually reinforced by the imperative particle ཅིག་. (2) Noun: treasury, storehouse (Skt. kośa), as in the title ཆོས་དབྱིངས་རིན་པོ་ཆེའི་མཛོད་ and Chöying Dzö v.1c, where awakened mind is the treasury from which saṃsāra and nirvāṇa arise.",
    "related": [
     {
      "tibetan": "མཛད་པ་",
@@ -31535,18 +31604,23 @@
    ],
    "sourceCode": "SYL",
    "sources": [
-    "Nectar of the Path – Explanation"
+    "Nectar of the Path – Explanation",
+    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Nectar v.15 | Ngöndro 3 v.3l",
+   "lesson": "Nectar v.15 | Ngöndro 3 v.3l | Chöying 1 title; v.1c",
    "sourceLessons": [
     {
      "source": "Nectar of the Path – Explanation",
      "lesson": "Nectar v.15"
     },
     {
-     "source": null,
-     "lesson": "Ngöndro 3 v.3l",
-     "sourceMissing": true
+     "source": "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
+     "lesson": "Ngöndro 3 v.3l"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 title; v.1c"
     }
    ],
    "dateLearned": "2026-06-01",
@@ -31572,7 +31646,7 @@
      "answer": "མཛོད་"
     }
    },
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "SYL-010",
@@ -31645,7 +31719,7 @@
      "answer": "ཅི་ནས་"
     }
    },
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "SYL-011",
@@ -31718,7 +31792,7 @@
      "answer": "ཉེ་"
     }
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 25
   },
   {
    "id": "SYL-012",
@@ -31813,7 +31887,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 25
   },
   {
    "id": "SYL-013",
@@ -31873,7 +31947,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 23
+   "falseFriendGroup": 25
   },
   {
    "id": "SYL-014",
@@ -31947,7 +32021,7 @@
      "answer": "སེང་"
     }
    },
-   "falseFriendGroup": 41
+   "falseFriendGroup": 42
   },
   {
    "id": "SYL-015",
@@ -32015,7 +32089,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "SYL-016",
@@ -32096,7 +32170,7 @@
      "answer": "ནམ་འཆི་"
     }
    },
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "SYL-017",
@@ -32152,7 +32226,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 22
+   "falseFriendGroup": 24
   },
   {
    "id": "SYL-018",
@@ -32233,7 +32307,7 @@
      "answer": "ཕན་ཕྱིར་"
     }
    },
-   "falseFriendGroup": 59
+   "falseFriendGroup": 60
   },
   {
    "id": "SYL-019",
@@ -32314,7 +32388,7 @@
      "answer": "བྱ་ཕྱིར་"
     }
    },
-   "falseFriendGroup": 59
+   "falseFriendGroup": 60
   },
   {
    "id": "SYL-020",
@@ -32395,7 +32469,7 @@
      "answer": "ཐོབ་ཕྱིར་"
     }
    },
-   "falseFriendGroup": 59
+   "falseFriendGroup": 60
   },
   {
    "id": "SYL-021",
@@ -32457,7 +32531,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 59
+   "falseFriendGroup": 60
   },
   {
    "id": "SYL-022",
@@ -32519,7 +32593,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 59
+   "falseFriendGroup": 60
   },
   {
    "id": "SYL-023",
@@ -32595,7 +32669,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "SYL-024",
@@ -32667,7 +32741,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "SYL-025",
@@ -32742,7 +32816,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "SYL-026",
@@ -32806,7 +32880,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 45
+   "falseFriendGroup": 46
   },
   {
    "id": "SYL-027",
@@ -32869,7 +32943,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 45
+   "falseFriendGroup": 46
   },
   {
    "id": "SYL-028",
@@ -32928,7 +33002,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 60
+   "falseFriendGroup": 61
   },
   {
    "id": "SYL-029",
@@ -32982,7 +33056,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 60
+   "falseFriendGroup": 61
   },
   {
    "id": "SYL-030",
@@ -33047,7 +33121,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 21
+   "falseFriendGroup": 23
   },
   {
    "id": "SYL-031",
@@ -33107,7 +33181,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 44
+   "falseFriendGroup": 45
   },
   {
    "id": "SYL-032",
@@ -33165,7 +33239,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 44
+   "falseFriendGroup": 45
   },
   {
    "id": "SYL-033",
@@ -33216,7 +33290,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 61
+   "falseFriendGroup": 62
   },
   {
    "id": "SYL-034",
@@ -33274,7 +33348,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 49
+   "falseFriendGroup": 50
   },
   {
    "id": "SYL-035",
@@ -33342,7 +33416,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 21
+   "falseFriendGroup": 23
   },
   {
    "id": "SYL-036",
@@ -33408,7 +33482,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 38
+   "falseFriendGroup": 39
   },
   {
    "id": "SYL-037",
@@ -33465,7 +33539,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 38
+   "falseFriendGroup": 39
   },
   {
    "id": "SYL-038",
@@ -33516,7 +33590,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 3
+   "falseFriendGroup": 4
   },
   {
    "id": "SYL-039",
@@ -33567,7 +33641,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 3
+   "falseFriendGroup": 4
   },
   {
    "id": "SYL-040",
@@ -33627,7 +33701,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "SYL-041",
@@ -33679,7 +33753,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 48
+   "falseFriendGroup": 49
   },
   {
    "id": "SYL-042",
@@ -33739,7 +33813,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 62
+   "falseFriendGroup": 63
   },
   {
    "id": "SYL-043",
@@ -33799,7 +33873,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 62
+   "falseFriendGroup": 63
   },
   {
    "id": "NGO6-001",
@@ -33874,7 +33948,7 @@
      "answer": "མ་ལུས་"
     }
    },
-   "falseFriendGroup": 14
+   "falseFriendGroup": 16
   },
   {
    "id": "NGO6-002",
@@ -34022,7 +34096,7 @@
      "answer": "རྟག་བདེ་"
     }
    },
-   "falseFriendGroup": 56
+   "falseFriendGroup": 57
   },
   {
    "id": "NGO6-004",
@@ -34236,7 +34310,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 40
+   "falseFriendGroup": 41
   },
   {
    "id": "NGO6-007",
@@ -34311,7 +34385,7 @@
      "answer": "འཆི་མེད་"
     }
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 15
   },
   {
    "id": "NGO6-008",
@@ -34382,7 +34456,7 @@
      "answer": "ནང་"
     }
    },
-   "falseFriendGroup": 57
+   "falseFriendGroup": 58
   },
   {
    "id": "NGO6-009",
@@ -34461,7 +34535,7 @@
      "answer": "རྩོལ་"
     }
    },
-   "falseFriendGroup": 33
+   "falseFriendGroup": 34
   },
   {
    "id": "NGO6-010",
@@ -34545,7 +34619,7 @@
      "answer": "ཉིད་"
     }
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 25
   },
   {
    "id": "NGO6-011",
@@ -34817,7 +34891,7 @@
      "answer": "གཅིག་"
     }
    },
-   "falseFriendGroup": 27
+   "falseFriendGroup": 29
   },
   {
    "id": "NGO6-015",
@@ -35112,7 +35186,7 @@
      "answer": "ཆོས་ཉིད་"
     }
    },
-   "falseFriendGroup": 42
+   "falseFriendGroup": 43
   },
   {
    "id": "NGO6-019",
@@ -35188,7 +35262,7 @@
      "answer": "མི་འགྱུར་"
     }
    },
-   "falseFriendGroup": 58
+   "falseFriendGroup": 59
   },
   {
    "id": "NGO6-020",
@@ -35267,7 +35341,7 @@
      "answer": "ཕྱེད་"
     }
    },
-   "falseFriendGroup": 29
+   "falseFriendGroup": 1
   },
   {
    "id": "NGO6-021",
@@ -35403,7 +35477,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 1
+   "falseFriendGroup": 5
   },
   {
    "id": "MAN-002",
@@ -35549,7 +35623,7 @@
      "answer": "གཞི་"
     }
    },
-   "falseFriendGroup": 2
+   "falseFriendGroup": 6
   },
   {
    "id": "MAN-004",
@@ -35624,7 +35698,7 @@
      "answer": "སྤོས་"
     }
    },
-   "falseFriendGroup": 3
+   "falseFriendGroup": 4
   },
   {
    "id": "MAN-005",
@@ -35693,7 +35767,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 4
+   "falseFriendGroup": 7
   },
   {
    "id": "MAN-006",
@@ -35833,7 +35907,7 @@
      "answer": "བྱུགས་"
     }
    },
-   "falseFriendGroup": 5
+   "falseFriendGroup": 8
   },
   {
    "id": "MAN-008",
@@ -35911,7 +35985,7 @@
      "answer": "ཤིང་"
     }
    },
-   "falseFriendGroup": 6
+   "falseFriendGroup": 9
   },
   {
    "id": "MAN-009",
@@ -35985,7 +36059,7 @@
      "answer": "མེ་ཏོག་"
     }
    },
-   "falseFriendGroup": 7
+   "falseFriendGroup": 2
   },
   {
    "id": "MAN-010",
@@ -36061,7 +36135,7 @@
      "answer": "བཀྲམ།"
     }
    },
-   "falseFriendGroup": 8
+   "falseFriendGroup": 10
   },
   {
    "id": "MAN-011",
@@ -36499,7 +36573,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 15
   },
   {
    "id": "SDED-002",
@@ -36651,7 +36725,7 @@
      "answer": "དགྲ་"
     }
    },
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "SDED-004",
@@ -36809,7 +36883,7 @@
      "answer": "རྒ་"
     }
    },
-   "falseFriendGroup": 11
+   "falseFriendGroup": 13
   },
   {
    "id": "SDED-006",
@@ -36966,7 +37040,7 @@
      "answer": "འཁྲུག་པ་"
     }
    },
-   "falseFriendGroup": 8
+   "falseFriendGroup": 10
   },
   {
    "id": "TWD-001",
@@ -37338,11 +37412,1139 @@
     }
    },
    "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-001",
+   "tibetan": "ཆོས་དབྱིངས་",
+   "romanization": "CHÖ YING",
+   "wylie": "",
+   "english": "dharmadhātu; expanse of phenomena",
+   "senses": [
+    "dharmadhātu",
+    "expanse of phenomena"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "dharmadhātu",
+   "notes": "Compound: ཆོས་ (phenomena) + དབྱིངས་ (expanse). In the title རིན་པོ་ཆེ་ follows and qualifies it — “the precious dharmadhātu”, not “the precious treasury”.",
+   "related": [
+    {
+     "tibetan": "ཆོས་",
+     "english": "Dharma; phenomena"
+    },
+    {
+     "tibetan": "དབྱིངས་",
+     "english": "expanse; space; sphere"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 title",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 title"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "ཆོས་དབྱིངས་རིན་པོ་ཆེའི་མཛོད་ཅེས་བྱ་བ།",
+    "english": "[The] treasury of the precious dharmadhātu, thus called",
+    "tokens": [
+     "ཆོས་",
+     "དབྱིངས་",
+     "རིན་",
+     "པོ་",
+     "ཆེའི་",
+     "མཛོད་",
+     "ཅེས་",
+     "བྱ་",
+     "བ།"
+    ],
+    "blank": {
+     "start": 0,
+     "length": 2,
+     "answer": "ཆོས་དབྱིངས་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-002",
+   "tibetan": "དབྱིངས་",
+   "romanization": "YING",
+   "wylie": "",
+   "english": "expanse; space; sphere",
+   "senses": [
+    "expanse",
+    "space",
+    "sphere"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "dhātu",
+   "notes": "Key term of the Chöying Dzö: open, spacious ground, not a container.",
+   "related": [
+    {
+     "tibetan": "ཆོས་དབྱིངས་",
+     "english": "dharmadhātu; expanse of phenomena"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 title",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 title"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "ཆོས་དབྱིངས་རིན་པོ་ཆེའི་མཛོད་ཅེས་བྱ་བ།",
+    "english": "[The] treasury of the precious dharmadhātu, thus called",
+    "tokens": [
+     "ཆོས་",
+     "དབྱིངས་",
+     "རིན་",
+     "པོ་",
+     "ཆེའི་",
+     "མཛོད་",
+     "ཅེས་",
+     "བྱ་",
+     "བ།"
+    ],
+    "blank": {
+     "start": 1,
+     "length": 1,
+     "answer": "དབྱིངས་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-003",
+   "tibetan": "ཅེས་",
+   "romanization": "CHÉ",
+   "wylie": "",
+   "english": "quotative particle (after ག ད བ)",
+   "senses": [
+    "quotative particle (after ག ད བ)"
+   ],
+   "category": "particle (quotative)",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "",
+   "notes": "Form of the quotative after final ག ད བ — here མཛོད་ ends in ད. ཞེས་ after vowels and ང ན མ འ ར ལ; ཤེས་ after ས.",
+   "related": [
+    {
+     "tibetan": "ཞེས་",
+     "english": "quotation marker"
+    },
+    {
+     "tibetan": "ཅེས་བྱ་བ་",
+     "english": "entitled; called (title formula)"
+    }
+   ],
+   "falseFriends": [
+    {
+     "tibetan": "ཆེད་",
+     "english": "for the sake of; for the purpose of"
+    }
+   ],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 title",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 title"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "ཆོས་དབྱིངས་རིན་པོ་ཆེའི་མཛོད་ཅེས་བྱ་བ།",
+    "english": "[The] treasury of the precious dharmadhātu, thus called",
+    "tokens": [
+     "ཆོས་",
+     "དབྱིངས་",
+     "རིན་",
+     "པོ་",
+     "ཆེའི་",
+     "མཛོད་",
+     "ཅེས་",
+     "བྱ་",
+     "བ།"
+    ],
+    "blank": {
+     "start": 6,
+     "length": 1,
+     "answer": "ཅེས་"
+    }
+   },
+   "falseFriendGroup": 1
+  },
+  {
+   "id": "CYD1-004",
+   "tibetan": "ཅེས་བྱ་བ་",
+   "romanization": "CHÉ JA WA",
+   "wylie": "",
+   "english": "entitled; called (title formula)",
+   "senses": [
+    "entitled",
+    "called (title formula)"
+   ],
+   "category": "phrase",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "",
+   "notes": "Quotative ཅེས་ + བྱ་བ་ (“what is called”). Closes a title; usually absorbed into formatting in English.",
+   "related": [
+    {
+     "tibetan": "ཅེས་",
+     "english": "quotative particle (after ག ད བ)"
+    },
+    {
+     "tibetan": "ཞེས་བྱ་བ་",
+     "english": "that which is called; known as; entitled"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 title",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 title"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "ཆོས་དབྱིངས་རིན་པོ་ཆེའི་མཛོད་ཅེས་བྱ་བ།",
+    "english": "[The] treasury of the precious dharmadhātu, thus called",
+    "tokens": [
+     "ཆོས་",
+     "དབྱིངས་",
+     "རིན་",
+     "པོ་",
+     "ཆེའི་",
+     "མཛོད་",
+     "ཅེས་",
+     "བྱ་",
+     "བ།"
+    ],
+    "blank": {
+     "start": 6,
+     "length": 3,
+     "answer": "ཅེས་བྱ་བ།"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-005",
+   "tibetan": "དཔལ་",
+   "romanization": "PEL",
+   "wylie": "",
+   "english": "glorious; splendour",
+   "senses": [
+    "glorious",
+    "splendour"
+   ],
+   "category": "adjective",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "śrī",
+   "notes": "Honorific epithet placed before a name. Final ལ fronts the vowel in Lhasa: PEL, not PAL.",
+   "related": [],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 homage",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 homage"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "དཔལ་ཀུན་ཏུ་བཟང་པོ་ལ་ཕྱག་འཚལ་ལོ།",
+    "english": "To glorious Samantabhadra [I] pay homage.",
+    "tokens": [
+     "དཔལ་",
+     "ཀུན་",
+     "ཏུ་",
+     "བཟང་",
+     "པོ་",
+     "ལ་",
+     "ཕྱག་",
+     "འཚལ་",
+     "ལོ།"
+    ],
+    "blank": {
+     "start": 0,
+     "length": 1,
+     "answer": "དཔལ་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-006",
+   "tibetan": "ཀུན་ཏུ་བཟང་པོ་",
+   "romanization": "KÜN TU ZANG PO",
+   "wylie": "",
+   "english": "Samantabhadra; the all-good",
+   "senses": [
+    "Samantabhadra",
+    "the all-good"
+   ],
+   "category": "noun (name)",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "samantabhadra",
+   "notes": "In Dzogchen the primordial buddha — the ground itself — not the bodhisattva. ཀུན་ཏུ་ has ཏུ (not དུ after ན): a fossil of the old spelling with da-drag.",
+   "related": [
+    {
+     "tibetan": "ཀུན་",
+     "english": "all; every; everything"
+    },
+    {
+     "tibetan": "བཟང་པོ་",
+     "english": "good; nice"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 homage",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 homage"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "དཔལ་ཀུན་ཏུ་བཟང་པོ་ལ་ཕྱག་འཚལ་ལོ།",
+    "english": "To glorious Samantabhadra [I] pay homage.",
+    "tokens": [
+     "དཔལ་",
+     "ཀུན་",
+     "ཏུ་",
+     "བཟང་",
+     "པོ་",
+     "ལ་",
+     "ཕྱག་",
+     "འཚལ་",
+     "ལོ།"
+    ],
+    "blank": {
+     "start": 1,
+     "length": 4,
+     "answer": "ཀུན་ཏུ་བཟང་པོ་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-007",
+   "tibetan": "གདོད་ནས་",
+   "romanization": "DÖ NÉ",
+   "wylie": "",
+   "english": "from the very beginning; primordially",
+   "senses": [
+    "from the very beginning",
+    "primordially"
+   ],
+   "category": "adverb",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "ādi",
+   "notes": "གདོད་ (beginning) + ablative ནས་. Parallels the ཡེ་ of ཡེ་ཤེས་ in the next line.",
+   "related": [
+    {
+     "tibetan": "ནས་",
+     "english": "from; having …"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.1a",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1a"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "གདོད་ནས་ལྷུན་གྲུབ་ངོ་མཚར་རྨད་ཀྱི་ཆོས།",
+    "english": "From the very beginning spontaneously present, the wondrous, marvellous reality —",
+    "tokens": [
+     "གདོད་",
+     "ནས་",
+     "ལྷུན་",
+     "གྲུབ་",
+     "ངོ་",
+     "མཚར་",
+     "རྨད་",
+     "ཀྱི་",
+     "ཆོས།"
+    ],
+    "blank": {
+     "start": 0,
+     "length": 2,
+     "answer": "གདོད་ནས་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-008",
+   "tibetan": "ལྷུན་གྲུབ་",
+   "romanization": "LHÜN DRUP",
+   "wylie": "",
+   "english": "spontaneously present; complete of itself",
+   "senses": [
+    "spontaneously present",
+    "complete of itself"
+   ],
+   "category": "adjective",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "anābhoga",
+   "notes": "One of the two aspects of the ground in Dzogchen, alongside ཀ་དག་ (primordial purity). Effortless: nothing has to be done for it to be complete.",
+   "related": [],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.1a",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1a"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "གདོད་ནས་ལྷུན་གྲུབ་ངོ་མཚར་རྨད་ཀྱི་ཆོས།",
+    "english": "From the very beginning spontaneously present, the wondrous, marvellous reality —",
+    "tokens": [
+     "གདོད་",
+     "ནས་",
+     "ལྷུན་",
+     "གྲུབ་",
+     "ངོ་",
+     "མཚར་",
+     "རྨད་",
+     "ཀྱི་",
+     "ཆོས།"
+    ],
+    "blank": {
+     "start": 2,
+     "length": 2,
+     "answer": "ལྷུན་གྲུབ་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-009",
+   "tibetan": "ངོ་མཚར་",
+   "romanization": "NGO TSAR",
+   "wylie": "",
+   "english": "wonder; wondrous",
+   "senses": [
+    "wonder",
+    "wondrous"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "",
+   "notes": "Paired with རྨད་ as a near-synonym doublet (“wondrous, marvellous”).",
+   "related": [
+    {
+     "tibetan": "རྨད་",
+     "english": "marvel; marvellous"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.1a",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1a"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "གདོད་ནས་ལྷུན་གྲུབ་ངོ་མཚར་རྨད་ཀྱི་ཆོས།",
+    "english": "From the very beginning spontaneously present, the wondrous, marvellous reality —",
+    "tokens": [
+     "གདོད་",
+     "ནས་",
+     "ལྷུན་",
+     "གྲུབ་",
+     "ངོ་",
+     "མཚར་",
+     "རྨད་",
+     "ཀྱི་",
+     "ཆོས།"
+    ],
+    "blank": {
+     "start": 4,
+     "length": 2,
+     "answer": "ངོ་མཚར་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-010",
+   "tibetan": "རྨད་",
+   "romanization": "MÉ",
+   "wylie": "",
+   "english": "marvel; marvellous",
+   "senses": [
+    "marvel",
+    "marvellous"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "",
+   "notes": "As in རྨད་དུ་བྱུང་བ་ “marvellous”. Final ད fronts the vowel: MÉ.",
+   "related": [
+    {
+     "tibetan": "ངོ་མཚར་",
+     "english": "wonder; wondrous"
+    }
+   ],
+   "falseFriends": [
+    {
+     "tibetan": "མེད་",
+     "english": "to not exist; to be absent; to be without; to lack"
+    }
+   ],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.1a",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1a"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "གདོད་ནས་ལྷུན་གྲུབ་ངོ་མཚར་རྨད་ཀྱི་ཆོས།",
+    "english": "From the very beginning spontaneously present, the wondrous, marvellous reality —",
+    "tokens": [
+     "གདོད་",
+     "ནས་",
+     "ལྷུན་",
+     "གྲུབ་",
+     "ངོ་",
+     "མཚར་",
+     "རྨད་",
+     "ཀྱི་",
+     "ཆོས།"
+    ],
+    "blank": {
+     "start": 6,
+     "length": 1,
+     "answer": "རྨད་"
+    }
+   },
+   "falseFriendGroup": 2
+  },
+  {
+   "id": "CYD1-011",
+   "tibetan": "རང་བྱུང་",
+   "romanization": "RANG JUNG",
+   "wylie": "",
+   "english": "self-arising; naturally occurring",
+   "senses": [
+    "self-arising",
+    "naturally occurring"
+   ],
+   "category": "adjective",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "svayambhū",
+   "notes": "",
+   "related": [
+    {
+     "tibetan": "རང་",
+     "english": "self; own; oneself"
+    }
+   ],
+   "falseFriends": [
+    {
+     "tibetan": "གང་བྱུང་",
+     "english": "whatever occurs; whatever arises"
+    }
+   ],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.1b",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1b"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "རང་བྱུང་ཡེ་ཤེས་འོད་གསལ་བྱང་ཆུབ་སེམས།",
+    "english": "self-arising primordial knowing, luminous awakened mind,",
+    "tokens": [
+     "རང་",
+     "བྱུང་",
+     "ཡེ་",
+     "ཤེས་",
+     "འོད་",
+     "གསལ་",
+     "བྱང་",
+     "ཆུབ་",
+     "སེམས།"
+    ],
+    "blank": {
+     "start": 0,
+     "length": 2,
+     "answer": "རང་བྱུང་"
+    }
+   },
+   "falseFriendGroup": 3
+  },
+  {
+   "id": "CYD1-012",
+   "tibetan": "འོད་གསལ་",
+   "romanization": "Ö SEL",
+   "wylie": "",
+   "english": "luminosity; clear light; luminous",
+   "senses": [
+    "luminosity",
+    "clear light",
+    "luminous"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "prabhāsvara",
+   "notes": "འོད་ (light) + གསལ་ (clear).",
+   "related": [
+    {
+     "tibetan": "འོད་",
+     "english": "light"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.1b",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1b"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "རང་བྱུང་ཡེ་ཤེས་འོད་གསལ་བྱང་ཆུབ་སེམས།",
+    "english": "self-arising primordial knowing, luminous awakened mind,",
+    "tokens": [
+     "རང་",
+     "བྱུང་",
+     "ཡེ་",
+     "ཤེས་",
+     "འོད་",
+     "གསལ་",
+     "བྱང་",
+     "ཆུབ་",
+     "སེམས།"
+    ],
+    "blank": {
+     "start": 4,
+     "length": 2,
+     "answer": "འོད་གསལ་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-013",
+   "tibetan": "བྱང་ཆུབ་སེམས་",
+   "romanization": "JANG CHUB SEM",
+   "wylie": "",
+   "english": "awakened mind; bodhicitta",
+   "senses": [
+    "awakened mind",
+    "bodhicitta"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "bodhicitta",
+   "notes": "Same term as in the ngöndro. The ngöndro mainly practises relative bodhicitta (the aspiration); the Chöying Dzö means ultimate bodhicitta — the ground itself, identical with pristine awareness. Gives its name to the Mind Series (སེམས་སྡེ་).",
+   "related": [
+    {
+     "tibetan": "བྱང་ཆུབ་",
+     "english": "enlightenment; awakening"
+    },
+    {
+     "tibetan": "སེམས་",
+     "english": "mind"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.1b",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1b"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "རང་བྱུང་ཡེ་ཤེས་འོད་གསལ་བྱང་ཆུབ་སེམས།",
+    "english": "self-arising primordial knowing, luminous awakened mind,",
+    "tokens": [
+     "རང་",
+     "བྱུང་",
+     "ཡེ་",
+     "ཤེས་",
+     "འོད་",
+     "གསལ་",
+     "བྱང་",
+     "ཆུབ་",
+     "སེམས།"
+    ],
+    "blank": {
+     "start": 6,
+     "length": 3,
+     "answer": "བྱང་ཆུབ་སེམས།"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-014",
+   "tibetan": "སྣང་སྲིད་",
+   "romanization": "NANG SI",
+   "wylie": "",
+   "english": "appearance and existence; all that appears and exists",
+   "senses": [
+    "appearance and existence",
+    "all that appears and exists"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "",
+   "notes": "སྣང་ (what appears) + སྲིད་ (what exists, becoming). One of three paired terms in the line, each covering everything between its two poles.",
+   "related": [
+    {
+     "tibetan": "སྲིད་པ་",
+     "english": "existence; worldly existence; becoming"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.1c",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1c"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "སྣང་སྲིད་སྣོད་བཅུད་འཁོར་འདས་འབྱུང་བའི་མཛོད།",
+    "english": "appearance and existence, world and beings, saṃsāra and nirvāṇa — [the] treasury [from which they] arise —",
+    "tokens": [
+     "སྣང་",
+     "སྲིད་",
+     "སྣོད་",
+     "བཅུད་",
+     "འཁོར་",
+     "འདས་",
+     "འབྱུང་",
+     "བའི་",
+     "མཛོད།"
+    ],
+    "blank": {
+     "start": 0,
+     "length": 2,
+     "answer": "སྣང་སྲིད་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-015",
+   "tibetan": "འཁོར་འདས་",
+   "romanization": "KHOR DÉ",
+   "wylie": "",
+   "english": "saṃsāra and nirvāṇa",
+   "senses": [
+    "saṃsāra and nirvāṇa"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "",
+   "notes": "འཁོར་ (short for འཁོར་བ་) + འདས་ (short for མྱ་ངན་ལས་འདས་པ་). Both arise from the one ground.",
+   "related": [
+    {
+     "tibetan": "འཁོར་བ་",
+     "english": "samsara"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.1c",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1c"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "སྣང་སྲིད་སྣོད་བཅུད་འཁོར་འདས་འབྱུང་བའི་མཛོད།",
+    "english": "appearance and existence, world and beings, saṃsāra and nirvāṇa — [the] treasury [from which they] arise —",
+    "tokens": [
+     "སྣང་",
+     "སྲིད་",
+     "སྣོད་",
+     "བཅུད་",
+     "འཁོར་",
+     "འདས་",
+     "འབྱུང་",
+     "བའི་",
+     "མཛོད།"
+    ],
+    "blank": {
+     "start": 4,
+     "length": 2,
+     "answer": "འཁོར་འདས་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-016",
+   "tibetan": "མི་གཡོ་",
+   "romanization": "MI YO",
+   "wylie": "",
+   "english": "unwavering; unmoving",
+   "senses": [
+    "unwavering",
+    "unmoving"
+   ],
+   "category": "adjective",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "acala",
+   "notes": "མི་ + གཡོ་ (to move, waver).",
+   "related": [],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.1d",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1d"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "མི་གཡོ་སྤྲོས་དང་བྲལ་ལ་ཕྱག་འཚལ་ལོ།",
+    "english": "unwavering, free of elaboration: to [this I] pay homage.",
+    "tokens": [
+     "མི་",
+     "གཡོ་",
+     "སྤྲོས་",
+     "དང་",
+     "བྲལ་",
+     "ལ་",
+     "ཕྱག་",
+     "འཚལ་",
+     "ལོ།"
+    ],
+    "blank": {
+     "start": 0,
+     "length": 2,
+     "answer": "མི་གཡོ་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-017",
+   "tibetan": "སྤྲོས་",
+   "romanization": "TRÖ",
+   "wylie": "",
+   "english": "elaboration; conceptual proliferation",
+   "senses": [
+    "elaboration",
+    "conceptual proliferation"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "prapañca",
+   "notes": "Usually in སྤྲོས་བྲལ་ / སྤྲོས་དང་བྲལ་ “free of elaboration” — the Madhyamaka term for freedom from the four extremes.",
+   "related": [
+    {
+     "tibetan": "བྲལ་བ་",
+     "english": "to be free from; to be separated from"
+    }
+   ],
+   "falseFriends": [
+    {
+     "tibetan": "སྤོས་",
+     "english": "incense; perfume; fragrant substance"
+    }
+   ],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.1d",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.1d"
+    }
+   ],
+   "dateLearned": "2026-12-06",
+   "dateAdded": "2026-12-07",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "མི་གཡོ་སྤྲོས་དང་བྲལ་ལ་ཕྱག་འཚལ་ལོ།",
+    "english": "unwavering, free of elaboration: to [this I] pay homage.",
+    "tokens": [
+     "མི་",
+     "གཡོ་",
+     "སྤྲོས་",
+     "དང་",
+     "བྲལ་",
+     "ལ་",
+     "ཕྱག་",
+     "འཚལ་",
+     "ལོ།"
+    ],
+    "blank": {
+     "start": 2,
+     "length": 1,
+     "answer": "སྤྲོས་"
+    }
+   },
+   "falseFriendGroup": 4
   }
  ],
  "falseFriendGroups": [
   {
    "groupId": 1,
+   "members": [
+    "CYD1-003",
+    "NEC-102",
+    "NGO1-041",
+    "NGO6-020"
+   ],
+   "romanizations": [
+    "CHÉ",
+    "CHE",
+    "CHÉ",
+    "CHÉ"
+   ],
+   "romanizationsIdentical": false,
+   "hideRomanizationOnPrompt": true,
+   "note": "Members have different romanizations (CHE, CHÉ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
+  },
+  {
+   "groupId": 2,
+   "members": [
+    "CYD1-010",
+    "MAN-009",
+    "TIB1-046"
+   ],
+   "romanizations": [
+    "MÉ",
+    "MÉ TOK",
+    "ME"
+   ],
+   "romanizationsIdentical": false,
+   "hideRomanizationOnPrompt": true,
+   "note": "Members have different romanizations (ME, MÉ, MÉ TOK). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
+  },
+  {
+   "groupId": 3,
+   "members": [
+    "CYD1-011",
+    "NEC-037"
+   ],
+   "romanizations": [
+    "RANG JUNG",
+    "GANG-JUNG"
+   ],
+   "romanizationsIdentical": false,
+   "hideRomanizationOnPrompt": true,
+   "note": "Members have different romanizations (GANG-JUNG, RANG JUNG). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
+  },
+  {
+   "groupId": 4,
+   "members": [
+    "CYD1-017",
+    "MAN-004",
+    "SYL-038",
+    "SYL-039"
+   ],
+   "romanizations": [
+    "TRÖ",
+    "PÖ",
+    "PONG",
+    "PANG"
+   ],
+   "romanizationsIdentical": false,
+   "hideRomanizationOnPrompt": true,
+   "note": "Members have different romanizations (PANG, PONG, PÖ, TRÖ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
+  },
+  {
+   "groupId": 5,
    "members": [
     "MAN-001",
     "NGO2-044"
@@ -37356,7 +38558,7 @@
    "note": "Members have different romanizations (KYIL KHOR, MANDAL). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 2,
+   "groupId": 6,
    "members": [
     "MAN-003",
     "NGO1-033"
@@ -37370,23 +38572,7 @@
    "note": "All members are romanized ZHI. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 3,
-   "members": [
-    "MAN-004",
-    "SYL-038",
-    "SYL-039"
-   ],
-   "romanizations": [
-    "PÖ",
-    "PONG",
-    "PANG"
-   ],
-   "romanizationsIdentical": false,
-   "hideRomanizationOnPrompt": true,
-   "note": "Members have different romanizations (PANG, PONG, PÖ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
-  },
-  {
-   "groupId": 4,
+   "groupId": 7,
    "members": [
     "MAN-005",
     "NGO1-009",
@@ -37402,7 +38588,7 @@
    "note": "Members have different romanizations (CHU, CHÜ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 5,
+   "groupId": 8,
    "members": [
     "MAN-007",
     "NEC-004",
@@ -37424,7 +38610,7 @@
    "note": "Members have different romanizations (GÖ-PA, JUK, JUK-PA, KHÖ PA, ZHUK). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 6,
+   "groupId": 9,
    "members": [
     "MAN-008",
     "NEC-042",
@@ -37442,21 +38628,7 @@
    "note": "Members have different romanizations (CHING, SHING, ZHING). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 7,
-   "members": [
-    "MAN-009",
-    "TIB1-046"
-   ],
-   "romanizations": [
-    "MÉ TOK",
-    "ME"
-   ],
-   "romanizationsIdentical": false,
-   "hideRomanizationOnPrompt": true,
-   "note": "Members have different romanizations (ME, MÉ TOK). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
-  },
-  {
-   "groupId": 8,
+   "groupId": 10,
    "members": [
     "MAN-010",
     "SDED-007",
@@ -37474,7 +38646,7 @@
    "note": "Members have different romanizations (KHOR-WA, KOR-WA, TRAM, TRUK PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 9,
+   "groupId": 11,
    "members": [
     "NEC-007",
     "NEC-008"
@@ -37488,7 +38660,7 @@
    "note": "Members have different romanizations (NO, SO). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 10,
+   "groupId": 12,
    "members": [
     "NEC-010",
     "NGO1-001",
@@ -37504,7 +38676,7 @@
    "note": "Members have different romanizations (DANG PO, DONG PO, THOK-MA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 11,
+   "groupId": 13,
    "members": [
     "NEC-011",
     "NEC-022",
@@ -37522,7 +38694,7 @@
    "note": "Members have different romanizations (GA, GA-TRO, GA-WA, JE-SU YI-RANG). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 12,
+   "groupId": 14,
    "members": [
     "NEC-017",
     "NGO2-050",
@@ -37538,7 +38710,7 @@
    "note": "All members are romanized CHEN. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 13,
+   "groupId": 15,
    "members": [
     "NEC-019",
     "NEC-028",
@@ -37570,7 +38742,7 @@
    "note": "Members have different romanizations (CHE-WA, CHI MÉ, CHI WA, DAK-NYI, NGO MÖN, NGO-WA, NGO-WO, NYING PO, RANG-ZHIN, SHI). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 14,
+   "groupId": 16,
    "members": [
     "NEC-021",
     "NGO2-034",
@@ -37586,7 +38758,7 @@
    "note": "Members have different romanizations (KU, LÜ, MA LÜ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 15,
+   "groupId": 17,
    "members": [
     "NEC-023",
     "NEC-076",
@@ -37608,7 +38780,7 @@
    "note": "Members have different romanizations (JA-WA, KAR-MA, LAM, LE, NE, NÉ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 16,
+   "groupId": 18,
    "members": [
     "NEC-026",
     "NEC-081",
@@ -37628,7 +38800,7 @@
    "note": "Members have different romanizations (DE, DI, DÉ RING, TE). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 17,
+   "groupId": 19,
    "members": [
     "NEC-027",
     "NGO1-023"
@@ -37642,7 +38814,7 @@
    "note": "All members are romanized DU. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 18,
+   "groupId": 20,
    "members": [
     "NEC-031",
     "NEC-092"
@@ -37656,7 +38828,7 @@
    "note": "Members have different romanizations (DEN-PA, DÜN-PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 19,
+   "groupId": 21,
    "members": [
     "NEC-045",
     "NEC-071",
@@ -37672,7 +38844,7 @@
    "note": "Members have different romanizations (DEN, TEN). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 20,
+   "groupId": 22,
    "members": [
     "NEC-050",
     "TIB1-024"
@@ -37686,7 +38858,7 @@
    "note": "All members are romanized MIN. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 21,
+   "groupId": 23,
    "members": [
     "NEC-051",
     "NEC-055",
@@ -37714,7 +38886,7 @@
    "note": "Members have different romanizations (BE, DAM-PA, DÖN, DÜN, PAK PA, TSÖN, TSÖN PA, TSÖN-DRÜ, TSÜN PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 22,
+   "groupId": 24,
    "members": [
     "NEC-060",
     "SYL-017"
@@ -37728,7 +38900,7 @@
    "note": "Members have different romanizations (DRÖL, DRÖL-WA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 23,
+   "groupId": 25,
    "members": [
     "NEC-065",
     "NGO1-030",
@@ -37754,7 +38926,7 @@
    "note": "Members have different romanizations (DIK-PA, KYÖN, NYE, NYE PA, NYI, NYÉ MIK, NYÖN MONG PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 24,
+   "groupId": 26,
    "members": [
     "NEC-066",
     "NEC-105"
@@ -37768,7 +38940,7 @@
    "note": "Members have different romanizations (GO-PHANG, PANG-WA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 25,
+   "groupId": 27,
    "members": [
     "NEC-069",
     "NEC-093",
@@ -37786,7 +38958,7 @@
    "note": "Members have different romanizations (LO, SEM, THUK, YI). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 26,
+   "groupId": 28,
    "members": [
     "NEC-073",
     "NGO2-084"
@@ -37800,7 +38972,7 @@
    "note": "Members have different romanizations (KYAB-NE, KYAP YÜL). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 27,
+   "groupId": 29,
    "members": [
     "NEC-074",
     "NGO6-014",
@@ -37818,7 +38990,7 @@
    "note": "Members have different romanizations (CHIK, GYUR-CHIK, SHOK). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 28,
+   "groupId": 30,
    "members": [
     "NEC-101",
     "NEC-113"
@@ -37832,23 +39004,7 @@
    "note": "All members are romanized NYAM. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 29,
-   "members": [
-    "NEC-102",
-    "NGO1-041",
-    "NGO6-020"
-   ],
-   "romanizations": [
-    "CHE",
-    "CHÉ",
-    "CHÉ"
-   ],
-   "romanizationsIdentical": false,
-   "hideRomanizationOnPrompt": true,
-   "note": "Members have different romanizations (CHE, CHÉ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
-  },
-  {
-   "groupId": 30,
+   "groupId": 31,
    "members": [
     "NEC-104",
     "NGO1-019",
@@ -37884,7 +39040,7 @@
    "note": "Members have different romanizations (DAK, DAK PA, DRA, KÜN, NAM, NAM CHI, NAM DAK, THA ME, THA YE, THAM-CHE, YONG). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 31,
+   "groupId": 32,
    "members": [
     "NEC-117",
     "SYL-010"
@@ -37898,7 +39054,7 @@
    "note": "Members have different romanizations (CHI NE, CHI-NÜ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 32,
+   "groupId": 33,
    "members": [
     "NEC-119",
     "NEC-123"
@@ -37912,7 +39068,7 @@
    "note": "Members have different romanizations (THIM, ZHU). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 33,
+   "groupId": 34,
    "members": [
     "NEC-142",
     "NGO6-009",
@@ -37928,7 +39084,7 @@
    "note": "Members have different romanizations (SÖL, TSÖL). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 34,
+   "groupId": 35,
    "members": [
     "NEC-143",
     "NGO2-035"
@@ -37942,7 +39098,7 @@
    "note": "Members have different romanizations (PANG-PO, PUNG PO). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 35,
+   "groupId": 36,
    "members": [
     "NGO1-007",
     "TIB1-048"
@@ -37956,7 +39112,7 @@
    "note": "All members are romanized LA. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 36,
+   "groupId": 37,
    "members": [
     "NGO1-013",
     "NGO1-014",
@@ -37974,7 +39130,7 @@
    "note": "Members have different romanizations (SOK, TSE, TSE SOK). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 37,
+   "groupId": 38,
    "members": [
     "NGO1-025",
     "NGO3-014"
@@ -37988,7 +39144,7 @@
    "note": "All members are romanized DA WA. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 38,
+   "groupId": 39,
    "members": [
     "NGO1-027",
     "SYL-036",
@@ -38004,7 +39160,7 @@
    "note": "Members have different romanizations (MIK, PAK, TAK). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 39,
+   "groupId": 40,
    "members": [
     "NGO1-029",
     "TIB1-040"
@@ -38018,7 +39174,7 @@
    "note": "Members have different romanizations (GYU, GYÜ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 40,
+   "groupId": 41,
    "members": [
     "NGO1-032",
     "NGO1-034",
@@ -38034,7 +39190,7 @@
    "note": "Members have different romanizations (DÉ JOR, JOR, JOR WA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 41,
+   "groupId": 42,
    "members": [
     "NGO1-036",
     "NGO2-018",
@@ -38052,7 +39208,7 @@
    "note": "Members have different romanizations (NEU SENG, SENG, TRI). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 42,
+   "groupId": 43,
    "members": [
     "NGO2-020",
     "NGO6-018"
@@ -38066,7 +39222,7 @@
    "note": "Members have different romanizations (CHÖ KYONG, CHÖ NYI). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 43,
+   "groupId": 44,
    "members": [
     "NGO2-049",
     "TIB1-101"
@@ -38080,7 +39236,7 @@
    "note": "Members have different romanizations (SHE-RAB, YE SHÉ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 44,
+   "groupId": 45,
    "members": [
     "NGO2-053",
     "SYL-031",
@@ -38096,7 +39252,7 @@
    "note": "Members have different romanizations (DE DAK, DE ZHIN, DÉ SHEK). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 45,
+   "groupId": 46,
    "members": [
     "NGO2-054",
     "SYL-026",
@@ -38112,7 +39268,7 @@
    "note": "Members have different romanizations (BA LAP, JIN LAP, LAP PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 46,
+   "groupId": 47,
    "members": [
     "NGO2-056",
     "REF-004",
@@ -38142,7 +39298,7 @@
    "note": "Members have different romanizations (DZE-PA, DZÖ, GYEN PA, GYI, GYI-PA, JE, JÉ, JÖ, KHYEN-PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 47,
+   "groupId": 48,
    "members": [
     "NGO2-069",
     "TIB1-050"
@@ -38156,7 +39312,7 @@
    "note": "All members are romanized BÖ. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 48,
+   "groupId": 49,
    "members": [
     "NGO2-072",
     "SYL-041"
@@ -38170,7 +39326,7 @@
    "note": "All members are romanized GONG. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 49,
+   "groupId": 50,
    "members": [
     "NGO2-076",
     "SYL-034",
@@ -38186,7 +39342,7 @@
    "note": "Members have different romanizations (CHÖ, CHÖ PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 50,
+   "groupId": 51,
    "members": [
     "NGO2-080",
     "TIB1-028"
@@ -38200,7 +39356,7 @@
    "note": "Members have different romanizations (GÖN PO, GÖN-PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 51,
+   "groupId": 52,
    "members": [
     "NGO2-082",
     "TIB1-043",
@@ -38218,7 +39374,7 @@
    "note": "Members have different romanizations (TA-WA, THONG-WA, TONG PA, TONG-PA-NYI). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 52,
+   "groupId": 53,
    "members": [
     "NGO3-008",
     "TIB1-111"
@@ -38232,7 +39388,7 @@
    "note": "All members are romanized CHAK. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 53,
+   "groupId": 54,
    "members": [
     "NGO3-012",
     "TIB1-005"
@@ -38246,7 +39402,7 @@
    "note": "Members have different romanizations (JANG, JANG-CHUB). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 54,
+   "groupId": 55,
    "members": [
     "NGO3-024",
     "TIB1-038"
@@ -38260,7 +39416,7 @@
    "note": "Members have different romanizations (NYING-JE, TUK JÉ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 55,
+   "groupId": 56,
    "members": [
     "NGO3-026",
     "NGO3-027"
@@ -38274,7 +39430,7 @@
    "note": "Members have different romanizations (SHAK, TÖL). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 56,
+   "groupId": 57,
    "members": [
     "NGO6-003",
     "SYL-002",
@@ -38290,7 +39446,7 @@
    "note": "Members have different romanizations (MI TAK, TAK DÉ, TAK TU). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 57,
+   "groupId": 58,
    "members": [
     "NGO6-008",
     "TIB1-085"
@@ -38304,7 +39460,7 @@
    "note": "Members have different romanizations (NANG, NANG-WA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 58,
+   "groupId": 59,
    "members": [
     "NGO6-019",
     "TIB1-073"
@@ -38318,7 +39474,7 @@
    "note": "Members have different romanizations (GYUR-WA, MI GYUR). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 59,
+   "groupId": 60,
    "members": [
     "SYL-018",
     "SYL-019",
@@ -38338,7 +39494,7 @@
    "note": "Members have different romanizations (DRÖL CHIR, JA CHIR, PEN CHIR, SHE CHIR, TOP CHIR). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 60,
+   "groupId": 61,
    "members": [
     "SYL-028",
     "SYL-029"
@@ -38352,7 +39508,7 @@
    "note": "Members have different romanizations (DRO DÖN, DRO KÜN). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 61,
+   "groupId": 62,
    "members": [
     "SYL-033",
     "TIB1-067"
@@ -38366,7 +39522,7 @@
    "note": "Members have different romanizations (SHE PA, SHE-PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 62,
+   "groupId": 63,
    "members": [
     "SYL-042",
     "SYL-043"
@@ -38380,7 +39536,7 @@
    "note": "Members have different romanizations (DEN PE, DÜN PE). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 63,
+   "groupId": 64,
    "members": [
     "TIB1-039",
     "TIB1-058"
@@ -38394,7 +39550,7 @@
    "note": "Members have different romanizations (DRE-BU, DRIL-BU). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 64,
+   "groupId": 65,
    "members": [
     "TIB1-059",
     "TIB1-112"
@@ -47710,6 +48866,380 @@
     "start": 0,
     "length": 4,
     "answer": "ཆོས་ཀྱི་འཁོར་ལོ་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-001",
+   "entryId": "CYD1-001",
+   "tibetan": "ཆོས་དབྱིངས་རིན་པོ་ཆེའི་མཛོད་ཅེས་བྱ་བ།",
+   "english": "[The] treasury of the precious dharmadhātu, thus called",
+   "tokens": [
+    "ཆོས་",
+    "དབྱིངས་",
+    "རིན་",
+    "པོ་",
+    "ཆེའི་",
+    "མཛོད་",
+    "ཅེས་",
+    "བྱ་",
+    "བ།"
+   ],
+   "blank": {
+    "start": 0,
+    "length": 2,
+    "answer": "ཆོས་དབྱིངས་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-002",
+   "entryId": "CYD1-002",
+   "tibetan": "ཆོས་དབྱིངས་རིན་པོ་ཆེའི་མཛོད་ཅེས་བྱ་བ།",
+   "english": "[The] treasury of the precious dharmadhātu, thus called",
+   "tokens": [
+    "ཆོས་",
+    "དབྱིངས་",
+    "རིན་",
+    "པོ་",
+    "ཆེའི་",
+    "མཛོད་",
+    "ཅེས་",
+    "བྱ་",
+    "བ།"
+   ],
+   "blank": {
+    "start": 1,
+    "length": 1,
+    "answer": "དབྱིངས་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-003",
+   "entryId": "CYD1-003",
+   "tibetan": "ཆོས་དབྱིངས་རིན་པོ་ཆེའི་མཛོད་ཅེས་བྱ་བ།",
+   "english": "[The] treasury of the precious dharmadhātu, thus called",
+   "tokens": [
+    "ཆོས་",
+    "དབྱིངས་",
+    "རིན་",
+    "པོ་",
+    "ཆེའི་",
+    "མཛོད་",
+    "ཅེས་",
+    "བྱ་",
+    "བ།"
+   ],
+   "blank": {
+    "start": 6,
+    "length": 1,
+    "answer": "ཅེས་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-004",
+   "entryId": "CYD1-004",
+   "tibetan": "ཆོས་དབྱིངས་རིན་པོ་ཆེའི་མཛོད་ཅེས་བྱ་བ།",
+   "english": "[The] treasury of the precious dharmadhātu, thus called",
+   "tokens": [
+    "ཆོས་",
+    "དབྱིངས་",
+    "རིན་",
+    "པོ་",
+    "ཆེའི་",
+    "མཛོད་",
+    "ཅེས་",
+    "བྱ་",
+    "བ།"
+   ],
+   "blank": {
+    "start": 6,
+    "length": 3,
+    "answer": "ཅེས་བྱ་བ།"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-005",
+   "entryId": "CYD1-005",
+   "tibetan": "དཔལ་ཀུན་ཏུ་བཟང་པོ་ལ་ཕྱག་འཚལ་ལོ།",
+   "english": "To glorious Samantabhadra [I] pay homage.",
+   "tokens": [
+    "དཔལ་",
+    "ཀུན་",
+    "ཏུ་",
+    "བཟང་",
+    "པོ་",
+    "ལ་",
+    "ཕྱག་",
+    "འཚལ་",
+    "ལོ།"
+   ],
+   "blank": {
+    "start": 0,
+    "length": 1,
+    "answer": "དཔལ་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-006",
+   "entryId": "CYD1-006",
+   "tibetan": "དཔལ་ཀུན་ཏུ་བཟང་པོ་ལ་ཕྱག་འཚལ་ལོ།",
+   "english": "To glorious Samantabhadra [I] pay homage.",
+   "tokens": [
+    "དཔལ་",
+    "ཀུན་",
+    "ཏུ་",
+    "བཟང་",
+    "པོ་",
+    "ལ་",
+    "ཕྱག་",
+    "འཚལ་",
+    "ལོ།"
+   ],
+   "blank": {
+    "start": 1,
+    "length": 4,
+    "answer": "ཀུན་ཏུ་བཟང་པོ་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-007",
+   "entryId": "CYD1-007",
+   "tibetan": "གདོད་ནས་ལྷུན་གྲུབ་ངོ་མཚར་རྨད་ཀྱི་ཆོས།",
+   "english": "From the very beginning spontaneously present, the wondrous, marvellous reality —",
+   "tokens": [
+    "གདོད་",
+    "ནས་",
+    "ལྷུན་",
+    "གྲུབ་",
+    "ངོ་",
+    "མཚར་",
+    "རྨད་",
+    "ཀྱི་",
+    "ཆོས།"
+   ],
+   "blank": {
+    "start": 0,
+    "length": 2,
+    "answer": "གདོད་ནས་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-008",
+   "entryId": "CYD1-008",
+   "tibetan": "གདོད་ནས་ལྷུན་གྲུབ་ངོ་མཚར་རྨད་ཀྱི་ཆོས།",
+   "english": "From the very beginning spontaneously present, the wondrous, marvellous reality —",
+   "tokens": [
+    "གདོད་",
+    "ནས་",
+    "ལྷུན་",
+    "གྲུབ་",
+    "ངོ་",
+    "མཚར་",
+    "རྨད་",
+    "ཀྱི་",
+    "ཆོས།"
+   ],
+   "blank": {
+    "start": 2,
+    "length": 2,
+    "answer": "ལྷུན་གྲུབ་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-009",
+   "entryId": "CYD1-009",
+   "tibetan": "གདོད་ནས་ལྷུན་གྲུབ་ངོ་མཚར་རྨད་ཀྱི་ཆོས།",
+   "english": "From the very beginning spontaneously present, the wondrous, marvellous reality —",
+   "tokens": [
+    "གདོད་",
+    "ནས་",
+    "ལྷུན་",
+    "གྲུབ་",
+    "ངོ་",
+    "མཚར་",
+    "རྨད་",
+    "ཀྱི་",
+    "ཆོས།"
+   ],
+   "blank": {
+    "start": 4,
+    "length": 2,
+    "answer": "ངོ་མཚར་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-010",
+   "entryId": "CYD1-010",
+   "tibetan": "གདོད་ནས་ལྷུན་གྲུབ་ངོ་མཚར་རྨད་ཀྱི་ཆོས།",
+   "english": "From the very beginning spontaneously present, the wondrous, marvellous reality —",
+   "tokens": [
+    "གདོད་",
+    "ནས་",
+    "ལྷུན་",
+    "གྲུབ་",
+    "ངོ་",
+    "མཚར་",
+    "རྨད་",
+    "ཀྱི་",
+    "ཆོས།"
+   ],
+   "blank": {
+    "start": 6,
+    "length": 1,
+    "answer": "རྨད་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-011",
+   "entryId": "CYD1-011",
+   "tibetan": "རང་བྱུང་ཡེ་ཤེས་འོད་གསལ་བྱང་ཆུབ་སེམས།",
+   "english": "self-arising primordial knowing, luminous awakened mind,",
+   "tokens": [
+    "རང་",
+    "བྱུང་",
+    "ཡེ་",
+    "ཤེས་",
+    "འོད་",
+    "གསལ་",
+    "བྱང་",
+    "ཆུབ་",
+    "སེམས།"
+   ],
+   "blank": {
+    "start": 0,
+    "length": 2,
+    "answer": "རང་བྱུང་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-012",
+   "entryId": "CYD1-012",
+   "tibetan": "རང་བྱུང་ཡེ་ཤེས་འོད་གསལ་བྱང་ཆུབ་སེམས།",
+   "english": "self-arising primordial knowing, luminous awakened mind,",
+   "tokens": [
+    "རང་",
+    "བྱུང་",
+    "ཡེ་",
+    "ཤེས་",
+    "འོད་",
+    "གསལ་",
+    "བྱང་",
+    "ཆུབ་",
+    "སེམས།"
+   ],
+   "blank": {
+    "start": 4,
+    "length": 2,
+    "answer": "འོད་གསལ་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-013",
+   "entryId": "CYD1-013",
+   "tibetan": "རང་བྱུང་ཡེ་ཤེས་འོད་གསལ་བྱང་ཆུབ་སེམས།",
+   "english": "self-arising primordial knowing, luminous awakened mind,",
+   "tokens": [
+    "རང་",
+    "བྱུང་",
+    "ཡེ་",
+    "ཤེས་",
+    "འོད་",
+    "གསལ་",
+    "བྱང་",
+    "ཆུབ་",
+    "སེམས།"
+   ],
+   "blank": {
+    "start": 6,
+    "length": 3,
+    "answer": "བྱང་ཆུབ་སེམས།"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-014",
+   "entryId": "CYD1-014",
+   "tibetan": "སྣང་སྲིད་སྣོད་བཅུད་འཁོར་འདས་འབྱུང་བའི་མཛོད།",
+   "english": "appearance and existence, world and beings, saṃsāra and nirvāṇa — [the] treasury [from which they] arise —",
+   "tokens": [
+    "སྣང་",
+    "སྲིད་",
+    "སྣོད་",
+    "བཅུད་",
+    "འཁོར་",
+    "འདས་",
+    "འབྱུང་",
+    "བའི་",
+    "མཛོད།"
+   ],
+   "blank": {
+    "start": 0,
+    "length": 2,
+    "answer": "སྣང་སྲིད་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-015",
+   "entryId": "CYD1-015",
+   "tibetan": "སྣང་སྲིད་སྣོད་བཅུད་འཁོར་འདས་འབྱུང་བའི་མཛོད།",
+   "english": "appearance and existence, world and beings, saṃsāra and nirvāṇa — [the] treasury [from which they] arise —",
+   "tokens": [
+    "སྣང་",
+    "སྲིད་",
+    "སྣོད་",
+    "བཅུད་",
+    "འཁོར་",
+    "འདས་",
+    "འབྱུང་",
+    "བའི་",
+    "མཛོད།"
+   ],
+   "blank": {
+    "start": 4,
+    "length": 2,
+    "answer": "འཁོར་འདས་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-016",
+   "entryId": "CYD1-016",
+   "tibetan": "མི་གཡོ་སྤྲོས་དང་བྲལ་ལ་ཕྱག་འཚལ་ལོ།",
+   "english": "unwavering, free of elaboration: to [this I] pay homage.",
+   "tokens": [
+    "མི་",
+    "གཡོ་",
+    "སྤྲོས་",
+    "དང་",
+    "བྲལ་",
+    "ལ་",
+    "ཕྱག་",
+    "འཚལ་",
+    "ལོ།"
+   ],
+   "blank": {
+    "start": 0,
+    "length": 2,
+    "answer": "མི་གཡོ་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-017",
+   "entryId": "CYD1-017",
+   "tibetan": "མི་གཡོ་སྤྲོས་དང་བྲལ་ལ་ཕྱག་འཚལ་ལོ།",
+   "english": "unwavering, free of elaboration: to [this I] pay homage.",
+   "tokens": [
+    "མི་",
+    "གཡོ་",
+    "སྤྲོས་",
+    "དང་",
+    "བྲལ་",
+    "ལ་",
+    "ཕྱག་",
+    "འཚལ་",
+    "ལོ།"
+   ],
+   "blank": {
+    "start": 2,
+    "length": 1,
+    "answer": "སྤྲོས་"
    }
   }
  ]
