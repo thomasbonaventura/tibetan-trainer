@@ -2,12 +2,12 @@
  "meta": {
   "schemaVersion": 2,
   "generated": "2026-12-08",
-  "sourceWorkbook": "20261208 2305 Tibetan_Vocabulary_Dictionary.xlsx",
+  "sourceWorkbook": "20261208 2314 Tibetan_Vocabulary_Dictionary.xlsx",
   "title": "Thomas Hesse — Tibetan vocabulary",
   "entryCount": 558,
-  "falseFriendGroupCount": 65,
+  "falseFriendGroupCount": 66,
   "clozeCardCount": 414,
-  "entriesWithFalseFriends": 215,
+  "entriesWithFalseFriends": 216,
   "unverifiedPronunciationCount": 211,
   "romanizationConvention": "Tergar liturgy style: ཟ→Z, ཞ→ZH, བྱ→J. Approximate Lhasa reading, not phonetic; no tone or vowel length marked.",
   "idIsStable": "The 'id' field is a permanent key. Store review progress against it; re-importing a newer export must not lose progress.",
@@ -289,7 +289,7 @@
      "answer": "ཆོས་"
     }
    },
-   "falseFriendGroup": 50
+   "falseFriendGroup": 51
   },
   {
    "id": "TIB1-003",
@@ -499,7 +499,7 @@
      "answer": "བྱང་ཆུབ་"
     }
    },
-   "falseFriendGroup": 54
+   "falseFriendGroup": 55
   },
   {
    "id": "TIB1-006",
@@ -589,7 +589,7 @@
      "answer": "བདག་"
     }
    },
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "TIB1-007",
@@ -677,7 +677,7 @@
      "answer": "སེམས་"
     }
    },
-   "falseFriendGroup": 27
+   "falseFriendGroup": 28
   },
   {
    "id": "TIB1-008",
@@ -753,7 +753,7 @@
      "answer": "འཁོར་བ་"
     }
    },
-   "falseFriendGroup": 10
+   "falseFriendGroup": 11
   },
   {
    "id": "TIB1-009",
@@ -1042,7 +1042,7 @@
      "answer": "ལམ་"
     }
    },
-   "falseFriendGroup": 17
+   "falseFriendGroup": 18
   },
   {
    "id": "TIB1-013",
@@ -1461,7 +1461,7 @@
      "answer": "འདི་"
     }
    },
-   "falseFriendGroup": 18
+   "falseFriendGroup": 19
   },
   {
    "id": "TIB1-019",
@@ -1538,7 +1538,7 @@
      "answer": "དེ་"
     }
    },
-   "falseFriendGroup": 18
+   "falseFriendGroup": 19
   },
   {
    "id": "TIB1-020",
@@ -1652,7 +1652,7 @@
      "answer": "རྣམས་"
     }
    },
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "TIB1-021",
@@ -1741,7 +1741,7 @@
      "answer": "དག་"
     }
    },
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "TIB1-022",
@@ -1947,7 +1947,7 @@
      "answer": "མིན།"
     }
    },
-   "falseFriendGroup": 22
+   "falseFriendGroup": 23
   },
   {
    "id": "TIB1-025",
@@ -2202,7 +2202,7 @@
      "answer": "དགོན་པ་"
     }
    },
-   "falseFriendGroup": 51
+   "falseFriendGroup": 52
   },
   {
    "id": "TIB1-029",
@@ -2538,7 +2538,7 @@
      "answer": "གཉིས་"
     }
    },
-   "falseFriendGroup": 25
+   "falseFriendGroup": 26
   },
   {
    "id": "TIB1-034",
@@ -2884,7 +2884,7 @@
      "answer": "སྙིང་རྗེ་"
     }
    },
-   "falseFriendGroup": 55
+   "falseFriendGroup": 56
   },
   {
    "id": "TIB1-039",
@@ -2957,7 +2957,7 @@
      "answer": "འབྲས་བུ་"
     }
    },
-   "falseFriendGroup": 64
+   "falseFriendGroup": 65
   },
   {
    "id": "TIB1-040",
@@ -3037,7 +3037,7 @@
      "answer": "རྒྱུ་"
     }
    },
-   "falseFriendGroup": 40
+   "falseFriendGroup": 41
   },
   {
    "id": "TIB1-041",
@@ -3133,7 +3133,7 @@
      "answer": "ལས་"
     }
    },
-   "falseFriendGroup": 17
+   "falseFriendGroup": 18
   },
   {
    "id": "TIB1-042",
@@ -3228,7 +3228,7 @@
      "answer": "ངོ་བོ་"
     }
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 16
   },
   {
    "id": "TIB1-043",
@@ -3305,7 +3305,7 @@
      "answer": "སྟོང་པ་ཉིད་"
     }
    },
-   "falseFriendGroup": 52
+   "falseFriendGroup": 53
   },
   {
    "id": "TIB1-044",
@@ -3383,7 +3383,7 @@
      "answer": "དམ་པ་"
     }
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 24
   },
   {
    "id": "TIB1-045",
@@ -3702,7 +3702,7 @@
      "answer": "ལ་"
     }
    },
-   "falseFriendGroup": 36
+   "falseFriendGroup": 37
   },
   {
    "id": "TIB1-049",
@@ -3822,7 +3822,7 @@
      "answer": "བོད་"
     }
    },
-   "falseFriendGroup": 48
+   "falseFriendGroup": 49
   },
   {
    "id": "TIB1-051",
@@ -4323,7 +4323,7 @@
      "answer": "དྲིལ་བུ་"
     }
    },
-   "falseFriendGroup": 64
+   "falseFriendGroup": 65
   },
   {
    "id": "TIB1-059",
@@ -4409,7 +4409,7 @@
      "answer": "དང་"
     }
    },
-   "falseFriendGroup": 65
+   "falseFriendGroup": 66
   },
   {
    "id": "TIB1-060",
@@ -4635,7 +4635,7 @@
      "answer": "བྱེད།"
     }
    },
-   "falseFriendGroup": 47
+   "falseFriendGroup": 48
   },
   {
    "id": "TIB1-063",
@@ -4700,7 +4700,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 17
+   "falseFriendGroup": 18
   },
   {
    "id": "TIB1-064",
@@ -4954,7 +4954,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 62
+   "falseFriendGroup": 63
   },
   {
    "id": "TIB1-068",
@@ -5036,7 +5036,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 52
+   "falseFriendGroup": 53
   },
   {
    "id": "TIB1-069",
@@ -5100,7 +5100,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 10
+   "falseFriendGroup": 11
   },
   {
    "id": "TIB1-070",
@@ -5340,7 +5340,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 59
+   "falseFriendGroup": 60
   },
   {
    "id": "TIB1-074",
@@ -5640,7 +5640,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 8
+   "falseFriendGroup": 9
   },
   {
    "id": "TIB1-079",
@@ -5751,7 +5751,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 52
+   "falseFriendGroup": 53
   },
   {
    "id": "TIB1-081",
@@ -6065,7 +6065,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 58
+   "falseFriendGroup": 59
   },
   {
    "id": "TIB1-086",
@@ -6255,7 +6255,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 47
+   "falseFriendGroup": 48
   },
   {
    "id": "TIB1-089",
@@ -6484,7 +6484,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 47
+   "falseFriendGroup": 48
   },
   {
    "id": "TIB1-093",
@@ -7045,7 +7045,7 @@
      "answer": "ཤེས་རབ་"
     }
    },
-   "falseFriendGroup": 44
+   "falseFriendGroup": 45
   },
   {
    "id": "TIB1-102",
@@ -7302,7 +7302,7 @@
      "answer": "ཐམས་ཅད་"
     }
    },
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "TIB1-105",
@@ -7537,7 +7537,7 @@
      "answer": "གྱུར་ཅིག"
     }
    },
-   "falseFriendGroup": 29
+   "falseFriendGroup": 30
   },
   {
    "id": "TIB1-108",
@@ -7839,7 +7839,7 @@
      "answer": "ཆགས་"
     }
    },
-   "falseFriendGroup": 53
+   "falseFriendGroup": 54
   },
   {
    "id": "TIB1-112",
@@ -7910,7 +7910,7 @@
      "answer": "སྡང་"
     }
    },
-   "falseFriendGroup": 65
+   "falseFriendGroup": 66
   },
   {
    "id": "TIB1-113",
@@ -8261,7 +8261,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 47
+   "falseFriendGroup": 48
   },
   {
    "id": "REF-005",
@@ -8400,7 +8400,7 @@
      "answer": "སོགས་"
     }
    },
-   "falseFriendGroup": 37
+   "falseFriendGroup": 38
   },
   {
    "id": "REF-007",
@@ -8765,7 +8765,7 @@
      "answer": "ཤོག"
     }
    },
-   "falseFriendGroup": 29
+   "falseFriendGroup": 30
   },
   {
    "id": "NEC-001",
@@ -9043,7 +9043,7 @@
      "answer": "བཞུགས་"
     }
    },
-   "falseFriendGroup": 8
+   "falseFriendGroup": 9
   },
   {
    "id": "NEC-005",
@@ -9235,7 +9235,7 @@
      "answer": "སོ།"
     }
    },
-   "falseFriendGroup": 11
+   "falseFriendGroup": 12
   },
   {
    "id": "NEC-008",
@@ -9298,7 +9298,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 11
+   "falseFriendGroup": 12
   },
   {
    "id": "NEC-009",
@@ -9421,7 +9421,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 12
+   "falseFriendGroup": 13
   },
   {
    "id": "NEC-011",
@@ -9501,7 +9501,7 @@
      "answer": "དགའ་བ་"
     }
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 14
   },
   {
    "id": "NEC-012",
@@ -9902,7 +9902,7 @@
      "answer": "ཅན།"
     }
    },
-   "falseFriendGroup": 14
+   "falseFriendGroup": 15
   },
   {
    "id": "NEC-018",
@@ -10042,7 +10042,7 @@
      "answer": "བདག་ཉིད་"
     }
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 16
   },
   {
    "id": "NEC-020",
@@ -10181,7 +10181,7 @@
      "answer": "ལུས་"
     }
    },
-   "falseFriendGroup": 16
+   "falseFriendGroup": 17
   },
   {
    "id": "NEC-022",
@@ -10255,7 +10255,7 @@
      "answer": "དགའ་སྤྲོ་"
     }
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 14
   },
   {
    "id": "NEC-023",
@@ -10339,7 +10339,7 @@
      "answer": "ནས་"
     }
    },
-   "falseFriendGroup": 17
+   "falseFriendGroup": 18
   },
   {
    "id": "NEC-024",
@@ -10405,7 +10405,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 14
   },
   {
    "id": "NEC-025",
@@ -10537,7 +10537,7 @@
      "answer": "ཏེ།"
     }
    },
-   "falseFriendGroup": 18
+   "falseFriendGroup": 19
   },
   {
    "id": "NEC-027",
@@ -10625,7 +10625,7 @@
      "answer": "དུ་"
     }
    },
-   "falseFriendGroup": 19
+   "falseFriendGroup": 20
   },
   {
    "id": "NEC-028",
@@ -10717,7 +10717,7 @@
      "answer": "རང་བཞིན་"
     }
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 16
   },
   {
    "id": "NEC-029",
@@ -10909,7 +10909,7 @@
      "answer": "བདེན་པ་"
     }
    },
-   "falseFriendGroup": 20
+   "falseFriendGroup": 21
   },
   {
    "id": "NEC-032",
@@ -11617,7 +11617,7 @@
      "answer": "ཅིང་"
     }
    },
-   "falseFriendGroup": 9
+   "falseFriendGroup": 10
   },
   {
    "id": "NEC-043",
@@ -11820,7 +11820,7 @@
      "answer": "རྟེན་"
     }
    },
-   "falseFriendGroup": 21
+   "falseFriendGroup": 22
   },
   {
    "id": "NEC-046",
@@ -12131,7 +12131,7 @@
      "answer": "སྨིན་"
     }
    },
-   "falseFriendGroup": 22
+   "falseFriendGroup": 23
   },
   {
    "id": "NEC-051",
@@ -12203,7 +12203,7 @@
      "answer": "བརྩོན་འགྲུས་"
     }
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 24
   },
   {
    "id": "NEC-052",
@@ -12463,7 +12463,7 @@
      "answer": "འབད།"
     }
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 24
   },
   {
    "id": "NEC-056",
@@ -12781,7 +12781,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 24
+   "falseFriendGroup": 25
   },
   {
    "id": "NEC-061",
@@ -12856,7 +12856,7 @@
      "answer": "བཅིང་"
     }
    },
-   "falseFriendGroup": 9
+   "falseFriendGroup": 10
   },
   {
    "id": "NEC-062",
@@ -13146,7 +13146,7 @@
      "answer": "སྡིག་པ་"
     }
    },
-   "falseFriendGroup": 25
+   "falseFriendGroup": 26
   },
   {
    "id": "NEC-066",
@@ -13216,7 +13216,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 26
+   "falseFriendGroup": 27
   },
   {
    "id": "NEC-067",
@@ -13456,7 +13456,7 @@
      "answer": "ཡིད་"
     }
    },
-   "falseFriendGroup": 27
+   "falseFriendGroup": 28
   },
   {
    "id": "NEC-070",
@@ -13601,7 +13601,7 @@
      "answer": "གཏན་"
     }
    },
-   "falseFriendGroup": 21
+   "falseFriendGroup": 22
   },
   {
    "id": "NEC-072",
@@ -13738,7 +13738,7 @@
      "answer": "སྐྱབས་གནས་"
     }
    },
-   "falseFriendGroup": 28
+   "falseFriendGroup": 29
   },
   {
    "id": "NEC-074",
@@ -13811,7 +13811,7 @@
      "answer": "ཅིག"
     }
    },
-   "falseFriendGroup": 29
+   "falseFriendGroup": 30
   },
   {
    "id": "NEC-075",
@@ -13943,7 +13943,7 @@
      "answer": " ཀརྨ་"
     }
    },
-   "falseFriendGroup": 17
+   "falseFriendGroup": 18
   },
   {
    "id": "NEC-077",
@@ -14274,7 +14274,7 @@
      "answer": "སྟེ།"
     }
    },
-   "falseFriendGroup": 18
+   "falseFriendGroup": 19
   },
   {
    "id": "NEC-082",
@@ -15005,7 +15005,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 20
+   "falseFriendGroup": 21
   },
   {
    "id": "NEC-093",
@@ -15089,7 +15089,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 27
+   "falseFriendGroup": 28
   },
   {
    "id": "NEC-094",
@@ -15404,7 +15404,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 8
+   "falseFriendGroup": 9
   },
   {
    "id": "NEC-099",
@@ -15662,7 +15662,7 @@
      "answer": "སྙམ་"
     }
    },
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "NEC-102",
@@ -15929,7 +15929,7 @@
      "answer": "ཀུན་"
     }
    },
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "NEC-105",
@@ -16001,7 +16001,7 @@
      "answer": "གོ་འཕངས་"
     }
    },
-   "falseFriendGroup": 26
+   "falseFriendGroup": 27
   },
   {
    "id": "NEC-106",
@@ -16360,7 +16360,7 @@
      "answer": "མདུན་"
     }
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 24
   },
   {
    "id": "NEC-111",
@@ -16599,7 +16599,7 @@
      "answer": "མཉམ།"
     }
    },
-   "falseFriendGroup": 30
+   "falseFriendGroup": 31
   },
   {
    "id": "NEC-114",
@@ -16665,7 +16665,7 @@
      "answer": "ཆེ་བ་"
     }
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 16
   },
   {
    "id": "NEC-115",
@@ -16858,7 +16858,7 @@
      "answer": "ཅི་ནུས་"
     }
    },
-   "falseFriendGroup": 32
+   "falseFriendGroup": 33
   },
   {
    "id": "NEC-118",
@@ -17012,7 +17012,7 @@
      "answer": "ཐིམ་"
     }
    },
-   "falseFriendGroup": 33
+   "falseFriendGroup": 34
   },
   {
    "id": "NEC-120",
@@ -17265,7 +17265,7 @@
      "answer": "ཞིང་"
     }
    },
-   "falseFriendGroup": 9
+   "falseFriendGroup": 10
   },
   {
    "id": "NEC-123",
@@ -17358,7 +17358,7 @@
      "answer": "ཞུ་"
     }
    },
-   "falseFriendGroup": 33
+   "falseFriendGroup": 34
   },
   {
    "id": "NEC-124",
@@ -17618,7 +17618,7 @@
      "answer": "ཐུགས།"
     }
    },
-   "falseFriendGroup": 27
+   "falseFriendGroup": 28
   },
   {
    "id": "NEC-127",
@@ -18338,7 +18338,7 @@
      "answer": "གཤིས།"
     }
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 16
   },
   {
    "id": "NEC-136",
@@ -18825,7 +18825,7 @@
      "answer": "གསོལ་"
     }
    },
-   "falseFriendGroup": 34
+   "falseFriendGroup": 35
   },
   {
    "id": "NEC-143",
@@ -18904,7 +18904,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 35
+   "falseFriendGroup": 36
   },
   {
    "id": "NEC-144",
@@ -19193,7 +19193,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 16
   },
   {
    "id": "NEC-148",
@@ -19809,7 +19809,7 @@
      "answer": "དང་པོ་"
     }
    },
-   "falseFriendGroup": 12
+   "falseFriendGroup": 13
   },
   {
    "id": "NGO1-002",
@@ -20192,7 +20192,7 @@
      "answer": "སླ་"
     }
    },
-   "falseFriendGroup": 36
+   "falseFriendGroup": 37
   },
   {
    "id": "NGO1-008",
@@ -20271,7 +20271,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 16
   },
   {
    "id": "NGO1-009",
@@ -20339,7 +20339,7 @@
      "answer": "བཅུད་"
     }
    },
-   "falseFriendGroup": 7
+   "falseFriendGroup": 8
   },
   {
    "id": "NGO1-010",
@@ -20614,7 +20614,7 @@
      "answer": "ཚེ་"
     }
    },
-   "falseFriendGroup": 37
+   "falseFriendGroup": 38
   },
   {
    "id": "NGO1-014",
@@ -20688,7 +20688,7 @@
      "answer": "ཚེ་སྲོག་"
     }
    },
-   "falseFriendGroup": 37
+   "falseFriendGroup": 38
   },
   {
    "id": "NGO1-015",
@@ -20900,7 +20900,7 @@
      "answer": "སྲོག་"
     }
    },
-   "falseFriendGroup": 37
+   "falseFriendGroup": 38
   },
   {
    "id": "NGO1-018",
@@ -21039,7 +21039,7 @@
      "answer": "ནམ་"
     }
    },
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "NGO1-020",
@@ -21172,7 +21172,7 @@
      "answer": "ཤི་"
     }
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 16
   },
   {
    "id": "NGO1-022",
@@ -21251,7 +21251,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 24
   },
   {
    "id": "NGO1-023",
@@ -21322,7 +21322,7 @@
      "answer": "འདུ་"
     }
    },
-   "falseFriendGroup": 19
+   "falseFriendGroup": 20
   },
   {
    "id": "NGO1-024",
@@ -21446,7 +21446,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 38
+   "falseFriendGroup": 39
   },
   {
    "id": "NGO1-026",
@@ -21582,7 +21582,7 @@
      "answer": "བརྟག།"
     }
    },
-   "falseFriendGroup": 39
+   "falseFriendGroup": 40
   },
   {
    "id": "NGO1-028",
@@ -21723,7 +21723,7 @@
      "answer": "རྒྱུད་"
     }
    },
-   "falseFriendGroup": 40
+   "falseFriendGroup": 41
   },
   {
    "id": "NGO1-030",
@@ -21798,7 +21798,7 @@
      "answer": "ཉེས་དམིགས་"
     }
    },
-   "falseFriendGroup": 25
+   "falseFriendGroup": 26
   },
   {
    "id": "NGO1-031",
@@ -21873,7 +21873,7 @@
      "answer": "གནས་"
     }
    },
-   "falseFriendGroup": 17
+   "falseFriendGroup": 18
   },
   {
    "id": "NGO1-032",
@@ -21937,7 +21937,7 @@
      "answer": "བདེ་འབྱོར་"
     }
    },
-   "falseFriendGroup": 41
+   "falseFriendGroup": 42
   },
   {
    "id": "NGO1-033",
@@ -22007,7 +22007,7 @@
      "answer": "བཞི་"
     }
    },
-   "falseFriendGroup": 6
+   "falseFriendGroup": 7
   },
   {
    "id": "NGO1-034",
@@ -22073,7 +22073,7 @@
      "answer": "འབྱོར་"
     }
    },
-   "falseFriendGroup": 41
+   "falseFriendGroup": 42
   },
   {
    "id": "NGO1-035",
@@ -22198,7 +22198,7 @@
      "answer": "ཁྲིད་"
     }
    },
-   "falseFriendGroup": 42
+   "falseFriendGroup": 43
   },
   {
    "id": "NGO1-037",
@@ -23111,7 +23111,7 @@
      "answer": "སྡོང་པོ་"
     }
    },
-   "falseFriendGroup": 12
+   "falseFriendGroup": 13
   },
   {
    "id": "NGO2-007",
@@ -23891,7 +23891,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 42
+   "falseFriendGroup": 43
   },
   {
    "id": "NGO2-019",
@@ -23965,7 +23965,7 @@
      "answer": "གདན་"
     }
    },
-   "falseFriendGroup": 21
+   "falseFriendGroup": 22
   },
   {
    "id": "NGO2-020",
@@ -24029,7 +24029,7 @@
      "answer": "ཆོས་སྐྱོང་"
     }
    },
-   "falseFriendGroup": 43
+   "falseFriendGroup": 44
   },
   {
    "id": "NGO2-021",
@@ -24406,7 +24406,7 @@
      "answer": "ནེའུ་སེང་"
     }
    },
-   "falseFriendGroup": 42
+   "falseFriendGroup": 43
   },
   {
    "id": "NGO2-027",
@@ -24541,7 +24541,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 8
+   "falseFriendGroup": 9
   },
   {
    "id": "NGO2-029",
@@ -25080,7 +25080,7 @@
      "answer": "སྐུ་"
     }
    },
-   "falseFriendGroup": 16
+   "falseFriendGroup": 17
   },
   {
    "id": "NGO2-035",
@@ -25150,7 +25150,7 @@
      "answer": "ཕུང་པོ་"
     }
    },
-   "falseFriendGroup": 35
+   "falseFriendGroup": 36
   },
   {
    "id": "NGO2-036",
@@ -25218,7 +25218,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 7
+   "falseFriendGroup": 8
   },
   {
    "id": "NGO2-037",
@@ -25561,7 +25561,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 24
   },
   {
    "id": "NGO2-042",
@@ -25777,7 +25777,7 @@
      "answer": "དཀྱིལ་འཁོར་"
     }
    },
-   "falseFriendGroup": 5
+   "falseFriendGroup": 6
   },
   {
    "id": "NGO2-045",
@@ -26153,7 +26153,7 @@
      "answer": "ཡེ་ཤེས་"
     }
    },
-   "falseFriendGroup": 44
+   "falseFriendGroup": 45
   },
   {
    "id": "NGO2-050",
@@ -26238,7 +26238,7 @@
      "answer": "སྤྱན་"
     }
    },
-   "falseFriendGroup": 14
+   "falseFriendGroup": 15
   },
   {
    "id": "NGO2-051",
@@ -26379,7 +26379,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 16
   },
   {
    "id": "NGO2-053",
@@ -26458,7 +26458,7 @@
      "answer": "བདེ་གཤེགས་"
     }
    },
-   "falseFriendGroup": 45
+   "falseFriendGroup": 46
   },
   {
    "id": "NGO2-054",
@@ -26537,7 +26537,7 @@
      "answer": "བསླབ་པ་"
     }
    },
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "NGO2-055",
@@ -26681,7 +26681,7 @@
      "answer": "བགྱི་"
     }
    },
-   "falseFriendGroup": 47
+   "falseFriendGroup": 48
   },
   {
    "id": "NGO2-057",
@@ -26941,7 +26941,7 @@
      "answer": "དེ་རིང་"
     }
    },
-   "falseFriendGroup": 18
+   "falseFriendGroup": 19
   },
   {
    "id": "NGO2-061",
@@ -27221,7 +27221,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 23
+   "falseFriendGroup": 24
   },
   {
    "id": "NGO2-065",
@@ -27366,7 +27366,7 @@
      "answer": "སྐྱོན་"
     }
    },
-   "falseFriendGroup": 25
+   "falseFriendGroup": 26
   },
   {
    "id": "NGO2-067",
@@ -27575,7 +27575,7 @@
      "answer": "བོས་"
     }
    },
-   "falseFriendGroup": 48
+   "falseFriendGroup": 49
   },
   {
    "id": "NGO2-070",
@@ -27773,7 +27773,7 @@
      "answer": "། གོང་"
     }
    },
-   "falseFriendGroup": 49
+   "falseFriendGroup": 50
   },
   {
    "id": "NGO2-073",
@@ -28057,7 +28057,7 @@
      "answer": "སྤྱོད་"
     }
    },
-   "falseFriendGroup": 50
+   "falseFriendGroup": 51
   },
   {
    "id": "NGO2-077",
@@ -28339,7 +28339,7 @@
      "answer": "མགོན་པོ་"
     }
    },
-   "falseFriendGroup": 51
+   "falseFriendGroup": 52
   },
   {
    "id": "NGO2-081",
@@ -28477,7 +28477,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 52
+   "falseFriendGroup": 53
   },
   {
    "id": "NGO2-083",
@@ -28622,7 +28622,7 @@
      "answer": "སྐྱབས་ཡུལ་"
     }
    },
-   "falseFriendGroup": 28
+   "falseFriendGroup": 29
   },
   {
    "id": "NGO2-085",
@@ -28754,7 +28754,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "NGO3-002",
@@ -29212,7 +29212,7 @@
      "answer": "ཕྱག་"
     }
    },
-   "falseFriendGroup": 53
+   "falseFriendGroup": 54
   },
   {
    "id": "NGO3-009",
@@ -29521,7 +29521,7 @@
      "answer": "བྱང་"
     }
    },
-   "falseFriendGroup": 54
+   "falseFriendGroup": 55
   },
   {
    "id": "NGO3-013",
@@ -29665,7 +29665,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 38
+   "falseFriendGroup": 39
   },
   {
    "id": "NGO3-015",
@@ -30337,7 +30337,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 55
+   "falseFriendGroup": 56
   },
   {
    "id": "NGO3-025",
@@ -30484,7 +30484,7 @@
      "answer": "བཤགས་"
     }
    },
-   "falseFriendGroup": 56
+   "falseFriendGroup": 57
   },
   {
    "id": "NGO3-027",
@@ -30568,7 +30568,7 @@
      "answer": "མཐོལ་"
     }
    },
-   "falseFriendGroup": 56
+   "falseFriendGroup": 57
   },
   {
    "id": "NGO3-028",
@@ -31029,7 +31029,7 @@
      "answer": "ཆེན་"
     }
    },
-   "falseFriendGroup": 14
+   "falseFriendGroup": 15
   },
   {
    "id": "SYL-002",
@@ -31112,7 +31112,7 @@
      "answer": "རྟག་ཏུ་"
     }
    },
-   "falseFriendGroup": 57
+   "falseFriendGroup": 58
   },
   {
    "id": "SYL-003",
@@ -31190,7 +31190,7 @@
      "answer": "མི་རྟག་"
     }
    },
-   "falseFriendGroup": 57
+   "falseFriendGroup": 58
   },
   {
    "id": "SYL-004",
@@ -31257,7 +31257,7 @@
      "answer": "ཞུགས།"
     }
    },
-   "falseFriendGroup": 8
+   "falseFriendGroup": 9
   },
   {
    "id": "SYL-005",
@@ -31309,7 +31309,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 34
+   "falseFriendGroup": 35
   },
   {
    "id": "SYL-006",
@@ -31404,7 +31404,7 @@
      "answer": "བྱས།"
     }
    },
-   "falseFriendGroup": 47
+   "falseFriendGroup": 48
   },
   {
    "id": "SYL-007",
@@ -31490,7 +31490,7 @@
      "answer": "བྱོས།"
     }
    },
-   "falseFriendGroup": 47
+   "falseFriendGroup": 48
   },
   {
    "id": "SYL-008",
@@ -31587,7 +31587,7 @@
      "answer": "གྱིས།"
     }
    },
-   "falseFriendGroup": 47
+   "falseFriendGroup": 48
   },
   {
    "id": "SYL-009",
@@ -31686,7 +31686,7 @@
      "answer": "མཛོད་"
     }
    },
-   "falseFriendGroup": 47
+   "falseFriendGroup": 48
   },
   {
    "id": "SYL-010",
@@ -31759,7 +31759,7 @@
      "answer": "ཅི་ནས་"
     }
    },
-   "falseFriendGroup": 32
+   "falseFriendGroup": 33
   },
   {
    "id": "SYL-011",
@@ -31832,7 +31832,7 @@
      "answer": "ཉེ་"
     }
    },
-   "falseFriendGroup": 25
+   "falseFriendGroup": 26
   },
   {
    "id": "SYL-012",
@@ -31927,7 +31927,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 25
+   "falseFriendGroup": 26
   },
   {
    "id": "SYL-013",
@@ -31987,7 +31987,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 25
+   "falseFriendGroup": 26
   },
   {
    "id": "SYL-014",
@@ -32061,7 +32061,7 @@
      "answer": "སེང་"
     }
    },
-   "falseFriendGroup": 42
+   "falseFriendGroup": 43
   },
   {
    "id": "SYL-015",
@@ -32129,7 +32129,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "SYL-016",
@@ -32210,7 +32210,7 @@
      "answer": "ནམ་འཆི་"
     }
    },
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "SYL-017",
@@ -32266,7 +32266,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 24
+   "falseFriendGroup": 25
   },
   {
    "id": "SYL-018",
@@ -32347,7 +32347,7 @@
      "answer": "ཕན་ཕྱིར་"
     }
    },
-   "falseFriendGroup": 60
+   "falseFriendGroup": 61
   },
   {
    "id": "SYL-019",
@@ -32428,7 +32428,7 @@
      "answer": "བྱ་ཕྱིར་"
     }
    },
-   "falseFriendGroup": 60
+   "falseFriendGroup": 61
   },
   {
    "id": "SYL-020",
@@ -32509,7 +32509,7 @@
      "answer": "ཐོབ་ཕྱིར་"
     }
    },
-   "falseFriendGroup": 60
+   "falseFriendGroup": 61
   },
   {
    "id": "SYL-021",
@@ -32571,7 +32571,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 60
+   "falseFriendGroup": 61
   },
   {
    "id": "SYL-022",
@@ -32633,7 +32633,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 60
+   "falseFriendGroup": 61
   },
   {
    "id": "SYL-023",
@@ -32709,7 +32709,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "SYL-024",
@@ -32781,7 +32781,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "SYL-025",
@@ -32856,7 +32856,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "SYL-026",
@@ -32920,7 +32920,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "SYL-027",
@@ -32983,7 +32983,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 46
+   "falseFriendGroup": 47
   },
   {
    "id": "SYL-028",
@@ -33042,7 +33042,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 61
+   "falseFriendGroup": 62
   },
   {
    "id": "SYL-029",
@@ -33096,7 +33096,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 61
+   "falseFriendGroup": 62
   },
   {
    "id": "SYL-030",
@@ -33161,7 +33161,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 23
+   "falseFriendGroup": 24
   },
   {
    "id": "SYL-031",
@@ -33221,7 +33221,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 45
+   "falseFriendGroup": 46
   },
   {
    "id": "SYL-032",
@@ -33279,7 +33279,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 45
+   "falseFriendGroup": 46
   },
   {
    "id": "SYL-033",
@@ -33330,7 +33330,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 62
+   "falseFriendGroup": 63
   },
   {
    "id": "SYL-034",
@@ -33388,7 +33388,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 50
+   "falseFriendGroup": 51
   },
   {
    "id": "SYL-035",
@@ -33456,7 +33456,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 23
+   "falseFriendGroup": 24
   },
   {
    "id": "SYL-036",
@@ -33522,7 +33522,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 39
+   "falseFriendGroup": 40
   },
   {
    "id": "SYL-037",
@@ -33579,7 +33579,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 39
+   "falseFriendGroup": 40
   },
   {
    "id": "SYL-038",
@@ -33741,7 +33741,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 47
+   "falseFriendGroup": 48
   },
   {
    "id": "SYL-041",
@@ -33793,7 +33793,7 @@
    "pronunciationVerified": true,
    "pronunciationProvenance": "from source",
    "example": null,
-   "falseFriendGroup": 49
+   "falseFriendGroup": 50
   },
   {
    "id": "SYL-042",
@@ -33853,7 +33853,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 63
+   "falseFriendGroup": 64
   },
   {
    "id": "SYL-043",
@@ -33913,7 +33913,7 @@
    "pronunciationVerified": false,
    "pronunciationProvenance": "derived – reviewed",
    "example": null,
-   "falseFriendGroup": 63
+   "falseFriendGroup": 64
   },
   {
    "id": "NGO6-001",
@@ -33988,7 +33988,7 @@
      "answer": "མ་ལུས་"
     }
    },
-   "falseFriendGroup": 16
+   "falseFriendGroup": 17
   },
   {
    "id": "NGO6-002",
@@ -34136,7 +34136,7 @@
      "answer": "རྟག་བདེ་"
     }
    },
-   "falseFriendGroup": 57
+   "falseFriendGroup": 58
   },
   {
    "id": "NGO6-004",
@@ -34350,7 +34350,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 41
+   "falseFriendGroup": 42
   },
   {
    "id": "NGO6-007",
@@ -34425,7 +34425,7 @@
      "answer": "འཆི་མེད་"
     }
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 16
   },
   {
    "id": "NGO6-008",
@@ -34496,7 +34496,7 @@
      "answer": "ནང་"
     }
    },
-   "falseFriendGroup": 58
+   "falseFriendGroup": 59
   },
   {
    "id": "NGO6-009",
@@ -34580,7 +34580,7 @@
      "answer": "རྩོལ་"
     }
    },
-   "falseFriendGroup": 34
+   "falseFriendGroup": 35
   },
   {
    "id": "NGO6-010",
@@ -34664,7 +34664,7 @@
      "answer": "ཉིད་"
     }
    },
-   "falseFriendGroup": 25
+   "falseFriendGroup": 26
   },
   {
    "id": "NGO6-011",
@@ -34936,7 +34936,7 @@
      "answer": "གཅིག་"
     }
    },
-   "falseFriendGroup": 29
+   "falseFriendGroup": 30
   },
   {
    "id": "NGO6-015",
@@ -35231,7 +35231,7 @@
      "answer": "ཆོས་ཉིད་"
     }
    },
-   "falseFriendGroup": 43
+   "falseFriendGroup": 44
   },
   {
    "id": "NGO6-019",
@@ -35307,7 +35307,7 @@
      "answer": "མི་འགྱུར་"
     }
    },
-   "falseFriendGroup": 59
+   "falseFriendGroup": 60
   },
   {
    "id": "NGO6-020",
@@ -35522,7 +35522,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 5
+   "falseFriendGroup": 6
   },
   {
    "id": "MAN-002",
@@ -35552,7 +35552,7 @@
     },
     {
      "tibetan": "རི་རབ་",
-     "english": "Mount Meru"
+     "english": "supreme mountain — Mount Meru (རི་ mountain + རབ་ supreme)"
     }
    ],
    "falseFriends": [],
@@ -35668,7 +35668,7 @@
      "answer": "གཞི་"
     }
    },
-   "falseFriendGroup": 6
+   "falseFriendGroup": 7
   },
   {
    "id": "MAN-004",
@@ -35812,7 +35812,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 7
+   "falseFriendGroup": 8
   },
   {
    "id": "MAN-006",
@@ -35952,7 +35952,7 @@
      "answer": "བྱུགས་"
     }
    },
-   "falseFriendGroup": 8
+   "falseFriendGroup": 9
   },
   {
    "id": "MAN-008",
@@ -36030,7 +36030,7 @@
      "answer": "ཤིང་"
     }
    },
-   "falseFriendGroup": 9
+   "falseFriendGroup": 10
   },
   {
    "id": "MAN-009",
@@ -36180,24 +36180,23 @@
      "answer": "བཀྲམ།"
     }
    },
-   "falseFriendGroup": 10
+   "falseFriendGroup": 11
   },
   {
    "id": "MAN-011",
    "tibetan": "རི་རབ་",
    "romanization": "RI RAP",
    "wylie": "ri rab",
-   "english": "Mount Meru; the king of mountains",
+   "english": "supreme mountain — Mount Meru (རི་ mountain + རབ་ supreme)",
    "senses": [
-    "Mount Meru",
-    "the king of mountains"
+    "supreme mountain — Mount Meru (རི་ mountain + རབ་ supreme)"
    ],
    "category": "noun",
    "verbStems": "",
    "volitionality": "",
    "register": "",
    "sanskrit": "Sumeru; Meru",
-   "notes": "Short for རི་རྒྱལ་ལྷུན་པོ་ / རི་རབ་ལྷུན་པོ་. The cosmological axis at the centre of the four continents — the centrepiece of the maṇḍala offering.",
+   "notes": "The name of Meru: རི་ “mountain” + རབ་ “supreme, excellent”, calquing Sanskrit Sumeru (su- “excellent”). Full form རི་རབ་ལྷུན་པོ་. Compare རི་རྒྱལ་ “king of mountains”, the epithet for the same mountain. The cosmological axis at the centre of the four continents — the centrepiece of the maṇḍala offering.",
    "related": [
     {
      "tibetan": "རི་",
@@ -36258,7 +36257,7 @@
      "answer": "རི་རབ་"
     }
    },
-   "falseFriendGroup": null
+   "falseFriendGroup": 5
   },
   {
    "id": "MAN-012",
@@ -36284,7 +36283,7 @@
     },
     {
      "tibetan": "རི་རབ་",
-     "english": "Mount Meru"
+     "english": "supreme mountain — Mount Meru (རི་ mountain + རབ་ supreme)"
     }
    ],
    "falseFriends": [
@@ -36361,7 +36360,7 @@
     },
     {
      "tibetan": "རི་རབ་",
-     "english": "Mount Meru"
+     "english": "supreme mountain — Mount Meru (རི་ mountain + རབ་ supreme)"
     }
    ],
    "falseFriends": [],
@@ -36618,7 +36617,7 @@
     ],
     "blank": null
    },
-   "falseFriendGroup": 15
+   "falseFriendGroup": 16
   },
   {
    "id": "SDED-002",
@@ -36770,7 +36769,7 @@
      "answer": "དགྲ་"
     }
    },
-   "falseFriendGroup": 31
+   "falseFriendGroup": 32
   },
   {
    "id": "SDED-004",
@@ -36928,7 +36927,7 @@
      "answer": "རྒ་"
     }
    },
-   "falseFriendGroup": 13
+   "falseFriendGroup": 14
   },
   {
    "id": "SDED-006",
@@ -37085,7 +37084,7 @@
      "answer": "འཁྲུག་པ་"
     }
    },
-   "falseFriendGroup": 10
+   "falseFriendGroup": 11
   },
   {
    "id": "TWD-001",
@@ -38592,23 +38591,28 @@
    "tibetan": "རི་རྒྱལ་",
    "romanization": "RI GYEL",
    "wylie": "",
-   "english": "king of mountains (Mount Meru)",
+   "english": "king of mountains — Mount Meru (རི་ mountain + རྒྱལ་ king)",
    "senses": [
-    "king of mountains (Mount Meru)"
+    "king of mountains — Mount Meru (རི་ mountain + རྒྱལ་ king)"
    ],
    "category": "noun",
    "verbStems": "",
    "volitionality": "",
    "register": "",
    "sanskrit": "sumeru",
-   "notes": "རི་ (mountain) + རྒྱལ་ (king). Meru, the axis of the world around which sun and moon circle.",
+   "notes": "An epithet for Meru, naming it by rank: རི་ “mountain” + རྒྱལ་ “king”, calquing Sanskrit girirāja. Short for རི་ཡི་རྒྱལ་པོ་. Compare རི་རབ་ “supreme mountain”, Meru’s name. In Chöying Dzö v.2a it stands beside ཐེག་པའི་ཡང་རྩེ་: Dzogchen is to the vehicles as Meru is to mountains.",
    "related": [
     {
      "tibetan": "རི་",
      "english": "mountain"
     }
    ],
-   "falseFriends": [],
+   "falseFriends": [
+    {
+     "tibetan": "རི་རབ་",
+     "english": "supreme mountain — Mount Meru (རི་ mountain + རབ་ supreme)"
+    }
+   ],
    "sourceCode": "CYD1",
    "sources": [
     "Chöying Dzö 1 – Chapter 1"
@@ -38646,7 +38650,7 @@
      "answer": "རི་རྒྱལ་"
     }
    },
-   "falseFriendGroup": null
+   "falseFriendGroup": 5
   },
   {
    "id": "CYD1-020",
@@ -39088,6 +39092,20 @@
   {
    "groupId": 5,
    "members": [
+    "CYD1-019",
+    "MAN-011"
+   ],
+   "romanizations": [
+    "RI GYEL",
+    "RI RAP"
+   ],
+   "romanizationsIdentical": false,
+   "hideRomanizationOnPrompt": true,
+   "note": "Members have different romanizations (RI GYEL, RI RAP). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
+  },
+  {
+   "groupId": 6,
+   "members": [
     "MAN-001",
     "NGO2-044"
    ],
@@ -39100,7 +39118,7 @@
    "note": "Members have different romanizations (KYIL KHOR, MANDAL). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 6,
+   "groupId": 7,
    "members": [
     "MAN-003",
     "NGO1-033"
@@ -39114,7 +39132,7 @@
    "note": "All members are romanized ZHI. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 7,
+   "groupId": 8,
    "members": [
     "MAN-005",
     "NGO1-009",
@@ -39130,7 +39148,7 @@
    "note": "Members have different romanizations (CHU, CHÜ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 8,
+   "groupId": 9,
    "members": [
     "MAN-007",
     "NEC-004",
@@ -39152,7 +39170,7 @@
    "note": "Members have different romanizations (GÖ-PA, JUK, JUK-PA, KHÖ PA, ZHUK). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 9,
+   "groupId": 10,
    "members": [
     "MAN-008",
     "NEC-042",
@@ -39170,7 +39188,7 @@
    "note": "Members have different romanizations (CHING, SHING, ZHING). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 10,
+   "groupId": 11,
    "members": [
     "MAN-010",
     "SDED-007",
@@ -39188,7 +39206,7 @@
    "note": "Members have different romanizations (KHOR-WA, KOR-WA, TRAM, TRUK PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 11,
+   "groupId": 12,
    "members": [
     "NEC-007",
     "NEC-008"
@@ -39202,7 +39220,7 @@
    "note": "Members have different romanizations (NO, SO). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 12,
+   "groupId": 13,
    "members": [
     "NEC-010",
     "NGO1-001",
@@ -39218,7 +39236,7 @@
    "note": "Members have different romanizations (DANG PO, DONG PO, THOK-MA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 13,
+   "groupId": 14,
    "members": [
     "NEC-011",
     "NEC-022",
@@ -39236,7 +39254,7 @@
    "note": "Members have different romanizations (GA, GA-TRO, GA-WA, JE-SU YI-RANG). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 14,
+   "groupId": 15,
    "members": [
     "NEC-017",
     "NGO2-050",
@@ -39252,7 +39270,7 @@
    "note": "All members are romanized CHEN. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 15,
+   "groupId": 16,
    "members": [
     "NEC-019",
     "NEC-028",
@@ -39284,7 +39302,7 @@
    "note": "Members have different romanizations (CHE-WA, CHI MÉ, CHI WA, DAK-NYI, NGO MÖN, NGO-WA, NGO-WO, NYING PO, RANG-ZHIN, SHI). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 16,
+   "groupId": 17,
    "members": [
     "NEC-021",
     "NGO2-034",
@@ -39300,7 +39318,7 @@
    "note": "Members have different romanizations (KU, LÜ, MA LÜ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 17,
+   "groupId": 18,
    "members": [
     "NEC-023",
     "NEC-076",
@@ -39322,7 +39340,7 @@
    "note": "Members have different romanizations (JA-WA, KAR-MA, LAM, LE, NE, NÉ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 18,
+   "groupId": 19,
    "members": [
     "NEC-026",
     "NEC-081",
@@ -39342,7 +39360,7 @@
    "note": "Members have different romanizations (DE, DI, DÉ RING, TE). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 19,
+   "groupId": 20,
    "members": [
     "NEC-027",
     "NGO1-023"
@@ -39356,7 +39374,7 @@
    "note": "All members are romanized DU. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 20,
+   "groupId": 21,
    "members": [
     "NEC-031",
     "NEC-092"
@@ -39370,7 +39388,7 @@
    "note": "Members have different romanizations (DEN-PA, DÜN-PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 21,
+   "groupId": 22,
    "members": [
     "NEC-045",
     "NEC-071",
@@ -39386,7 +39404,7 @@
    "note": "Members have different romanizations (DEN, TEN). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 22,
+   "groupId": 23,
    "members": [
     "NEC-050",
     "TIB1-024"
@@ -39400,7 +39418,7 @@
    "note": "All members are romanized MIN. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 23,
+   "groupId": 24,
    "members": [
     "NEC-051",
     "NEC-055",
@@ -39428,7 +39446,7 @@
    "note": "Members have different romanizations (BE, DAM-PA, DÖN, DÜN, PAK PA, TSÖN, TSÖN PA, TSÖN-DRÜ, TSÜN PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 24,
+   "groupId": 25,
    "members": [
     "NEC-060",
     "SYL-017"
@@ -39442,7 +39460,7 @@
    "note": "Members have different romanizations (DRÖL, DRÖL-WA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 25,
+   "groupId": 26,
    "members": [
     "NEC-065",
     "NGO1-030",
@@ -39468,7 +39486,7 @@
    "note": "Members have different romanizations (DIK-PA, KYÖN, NYE, NYE PA, NYI, NYÉ MIK, NYÖN MONG PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 26,
+   "groupId": 27,
    "members": [
     "NEC-066",
     "NEC-105"
@@ -39482,7 +39500,7 @@
    "note": "Members have different romanizations (GO-PHANG, PANG-WA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 27,
+   "groupId": 28,
    "members": [
     "NEC-069",
     "NEC-093",
@@ -39500,7 +39518,7 @@
    "note": "Members have different romanizations (LO, SEM, THUK, YI). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 28,
+   "groupId": 29,
    "members": [
     "NEC-073",
     "NGO2-084"
@@ -39514,7 +39532,7 @@
    "note": "Members have different romanizations (KYAB-NE, KYAP YÜL). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 29,
+   "groupId": 30,
    "members": [
     "NEC-074",
     "NGO6-014",
@@ -39532,7 +39550,7 @@
    "note": "Members have different romanizations (CHIK, GYUR-CHIK, SHOK). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 30,
+   "groupId": 31,
    "members": [
     "NEC-101",
     "NEC-113"
@@ -39546,7 +39564,7 @@
    "note": "All members are romanized NYAM. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 31,
+   "groupId": 32,
    "members": [
     "NEC-104",
     "NGO1-019",
@@ -39582,7 +39600,7 @@
    "note": "Members have different romanizations (DAK, DAK PA, DRA, KÜN, NAM, NAM CHI, NAM DAK, THA ME, THA YE, THAM-CHE, YONG). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 32,
+   "groupId": 33,
    "members": [
     "NEC-117",
     "SYL-010"
@@ -39596,7 +39614,7 @@
    "note": "Members have different romanizations (CHI NE, CHI-NÜ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 33,
+   "groupId": 34,
    "members": [
     "NEC-119",
     "NEC-123"
@@ -39610,7 +39628,7 @@
    "note": "Members have different romanizations (THIM, ZHU). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 34,
+   "groupId": 35,
    "members": [
     "NEC-142",
     "NGO6-009",
@@ -39626,7 +39644,7 @@
    "note": "Members have different romanizations (SÖL, TSÖL). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 35,
+   "groupId": 36,
    "members": [
     "NEC-143",
     "NGO2-035"
@@ -39640,7 +39658,7 @@
    "note": "Members have different romanizations (PANG-PO, PUNG PO). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 36,
+   "groupId": 37,
    "members": [
     "NGO1-007",
     "TIB1-048"
@@ -39654,7 +39672,7 @@
    "note": "All members are romanized LA. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 37,
+   "groupId": 38,
    "members": [
     "NGO1-013",
     "NGO1-014",
@@ -39672,7 +39690,7 @@
    "note": "Members have different romanizations (SOK, TSE, TSE SOK). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 38,
+   "groupId": 39,
    "members": [
     "NGO1-025",
     "NGO3-014"
@@ -39686,7 +39704,7 @@
    "note": "All members are romanized DA WA. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 39,
+   "groupId": 40,
    "members": [
     "NGO1-027",
     "SYL-036",
@@ -39702,7 +39720,7 @@
    "note": "Members have different romanizations (MIK, PAK, TAK). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 40,
+   "groupId": 41,
    "members": [
     "NGO1-029",
     "TIB1-040"
@@ -39716,7 +39734,7 @@
    "note": "Members have different romanizations (GYU, GYÜ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 41,
+   "groupId": 42,
    "members": [
     "NGO1-032",
     "NGO1-034",
@@ -39732,7 +39750,7 @@
    "note": "Members have different romanizations (DÉ JOR, JOR, JOR WA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 42,
+   "groupId": 43,
    "members": [
     "NGO1-036",
     "NGO2-018",
@@ -39750,7 +39768,7 @@
    "note": "Members have different romanizations (NEU SENG, SENG, TRI). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 43,
+   "groupId": 44,
    "members": [
     "NGO2-020",
     "NGO6-018"
@@ -39764,7 +39782,7 @@
    "note": "Members have different romanizations (CHÖ KYONG, CHÖ NYI). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 44,
+   "groupId": 45,
    "members": [
     "NGO2-049",
     "TIB1-101"
@@ -39778,7 +39796,7 @@
    "note": "Members have different romanizations (SHE-RAB, YE SHÉ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 45,
+   "groupId": 46,
    "members": [
     "NGO2-053",
     "SYL-031",
@@ -39794,7 +39812,7 @@
    "note": "Members have different romanizations (DE DAK, DE ZHIN, DÉ SHEK). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 46,
+   "groupId": 47,
    "members": [
     "NGO2-054",
     "SYL-026",
@@ -39810,7 +39828,7 @@
    "note": "Members have different romanizations (BA LAP, JIN LAP, LAP PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 47,
+   "groupId": 48,
    "members": [
     "NGO2-056",
     "REF-004",
@@ -39840,7 +39858,7 @@
    "note": "Members have different romanizations (DZE-PA, DZÖ, GYEN PA, GYI, GYI-PA, JE, JÉ, JÖ, KHYEN-PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 48,
+   "groupId": 49,
    "members": [
     "NGO2-069",
     "TIB1-050"
@@ -39854,7 +39872,7 @@
    "note": "All members are romanized BÖ. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 49,
+   "groupId": 50,
    "members": [
     "NGO2-072",
     "SYL-041"
@@ -39868,7 +39886,7 @@
    "note": "All members are romanized GONG. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 50,
+   "groupId": 51,
    "members": [
     "NGO2-076",
     "SYL-034",
@@ -39884,7 +39902,7 @@
    "note": "Members have different romanizations (CHÖ, CHÖ PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 51,
+   "groupId": 52,
    "members": [
     "NGO2-080",
     "TIB1-028"
@@ -39898,7 +39916,7 @@
    "note": "Members have different romanizations (GÖN PO, GÖN-PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 52,
+   "groupId": 53,
    "members": [
     "NGO2-082",
     "TIB1-043",
@@ -39916,7 +39934,7 @@
    "note": "Members have different romanizations (TA-WA, THONG-WA, TONG PA, TONG-PA-NYI). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 53,
+   "groupId": 54,
    "members": [
     "NGO3-008",
     "TIB1-111"
@@ -39930,7 +39948,7 @@
    "note": "All members are romanized CHAK. Showing the pronunciation is harmless here — it cannot disambiguate — and is worth showing, because it demonstrates that pronunciation will not save you and the script must be read."
   },
   {
-   "groupId": 54,
+   "groupId": 55,
    "members": [
     "NGO3-012",
     "TIB1-005"
@@ -39944,7 +39962,7 @@
    "note": "Members have different romanizations (JANG, JANG-CHUB). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 55,
+   "groupId": 56,
    "members": [
     "NGO3-024",
     "TIB1-038"
@@ -39958,7 +39976,7 @@
    "note": "Members have different romanizations (NYING-JE, TUK JÉ). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 56,
+   "groupId": 57,
    "members": [
     "NGO3-026",
     "NGO3-027"
@@ -39972,7 +39990,7 @@
    "note": "Members have different romanizations (SHAK, TÖL). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 57,
+   "groupId": 58,
    "members": [
     "NGO6-003",
     "SYL-002",
@@ -39988,7 +40006,7 @@
    "note": "Members have different romanizations (MI TAK, TAK DÉ, TAK TU). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 58,
+   "groupId": 59,
    "members": [
     "NGO6-008",
     "TIB1-085"
@@ -40002,7 +40020,7 @@
    "note": "Members have different romanizations (NANG, NANG-WA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 59,
+   "groupId": 60,
    "members": [
     "NGO6-019",
     "TIB1-073"
@@ -40016,7 +40034,7 @@
    "note": "Members have different romanizations (GYUR-WA, MI GYUR). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 60,
+   "groupId": 61,
    "members": [
     "SYL-018",
     "SYL-019",
@@ -40036,7 +40054,7 @@
    "note": "Members have different romanizations (DRÖL CHIR, JA CHIR, PEN CHIR, SHE CHIR, TOP CHIR). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 61,
+   "groupId": 62,
    "members": [
     "SYL-028",
     "SYL-029"
@@ -40050,7 +40068,7 @@
    "note": "Members have different romanizations (DRO DÖN, DRO KÜN). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 62,
+   "groupId": 63,
    "members": [
     "SYL-033",
     "TIB1-067"
@@ -40064,7 +40082,7 @@
    "note": "Members have different romanizations (SHE PA, SHE-PA). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 63,
+   "groupId": 64,
    "members": [
     "SYL-042",
     "SYL-043"
@@ -40078,7 +40096,7 @@
    "note": "Members have different romanizations (DEN PE, DÜN PE). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 64,
+   "groupId": 65,
    "members": [
     "TIB1-039",
     "TIB1-058"
@@ -40092,7 +40110,7 @@
    "note": "Members have different romanizations (DRE-BU, DRIL-BU). Do NOT show the pronunciation on the QUESTION side: it would let the answer be picked from the romanization without reading the script. Always show it on the answer side."
   },
   {
-   "groupId": 65,
+   "groupId": 66,
    "members": [
     "TIB1-059",
     "TIB1-112"
