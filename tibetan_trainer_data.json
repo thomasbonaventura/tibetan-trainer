@@ -1,14 +1,14 @@
 {
  "meta": {
   "schemaVersion": 2,
-  "generated": "2026-12-07",
-  "sourceWorkbook": "20261207 0126 Tibetan_Vocabulary_Dictionary.xlsx",
+  "generated": "2026-12-08",
+  "sourceWorkbook": "20261208 2305 Tibetan_Vocabulary_Dictionary.xlsx",
   "title": "Thomas Hesse — Tibetan vocabulary",
-  "entryCount": 550,
+  "entryCount": 558,
   "falseFriendGroupCount": 65,
-  "clozeCardCount": 407,
+  "clozeCardCount": 414,
   "entriesWithFalseFriends": 215,
-  "unverifiedPronunciationCount": 203,
+  "unverifiedPronunciationCount": 211,
   "romanizationConvention": "Tergar liturgy style: ཟ→Z, ཞ→ZH, བྱ→J. Approximate Lhasa reading, not phonetic; no tone or vowel length marked.",
   "idIsStable": "The 'id' field is a permanent key. Store review progress against it; re-importing a newer export must not lose progress.",
   "cardGuidance": {
@@ -111,7 +111,7 @@
     "name": "Chöying Dzö 1 – Chapter 1",
     "short": "Chöying 1",
     "dateLearned": "2026-12-06",
-    "entryCount": 17
+    "entryCount": 25
    }
   ]
  },
@@ -3570,9 +3570,10 @@
    "sourceCode": "TIB1",
    "sources": [
     "Tibetan I – Grammar Slides",
-    "Daily Chants 2.0 (2023) – Mandala Offering"
+    "Daily Chants 2.0 (2023) – Mandala Offering",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Slide 14 | Mandala Offering v.b (in རི་རབ་)",
+   "lesson": "Slide 14 | Mandala Offering v.b (in རི་རབ་) | Chöying 1 v.2a",
    "sourceLessons": [
     {
      "source": "Tibetan I – Grammar Slides",
@@ -3581,6 +3582,10 @@
     {
      "source": "Daily Chants 2.0 (2023) – Mandala Offering",
      "lesson": "Mandala Offering v.b (in རི་རབ་)"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2a"
     }
    ],
    "dateLearned": "2025-10-01",
@@ -5427,9 +5432,10 @@
    "sourceCode": "TIB1",
    "sources": [
     "Tibetan I – Grammar Slides",
-    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)"
+    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Slide 26 | Ngöndro 1 – Four Thoughts vv.1g, 1q",
+   "lesson": "Slide 26 | Ngöndro 1 – Four Thoughts vv.1g, 1q | Chöying 1 v.2c",
    "sourceLessons": [
     {
      "source": "Tibetan I – Grammar Slides",
@@ -5438,6 +5444,10 @@
     {
      "source": "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
      "lesson": "Ngöndro 1 – Four Thoughts vv.1g, 1q"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2c"
     }
    ],
    "dateLearned": "2025-10-01",
@@ -10667,13 +10677,18 @@
    ],
    "sourceCode": "NEC",
    "sources": [
-    "Nectar of the Path – Explanation"
+    "Nectar of the Path – Explanation",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Nectar v.4 (p29); v.31",
+   "lesson": "Nectar v.4 (p29); v.31 | Chöying 1 v.2c",
    "sourceLessons": [
     {
      "source": "Nectar of the Path – Explanation",
      "lesson": "Nectar v.4 (p29); v.31"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2c"
     }
    ],
    "dateLearned": "2026-06-01",
@@ -14342,13 +14357,18 @@
    "falseFriends": [],
    "sourceCode": "NEC",
    "sources": [
-    "Nectar of the Path – Explanation"
+    "Nectar of the Path – Explanation",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Nectar v.18 (p99)",
+   "lesson": "Nectar v.18 (p99) | Chöying 1 v.2d",
    "sourceLessons": [
     {
      "source": "Nectar of the Path – Explanation",
      "lesson": "Nectar v.18 (p99)"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2d"
     }
    ],
    "dateLearned": "2026-06-01",
@@ -17188,9 +17208,10 @@
    "sourceCode": "NEC",
    "sources": [
     "Nectar of the Path – Explanation",
-    "Daily Chants 2.0 (2023) – Mandala Offering"
+    "Daily Chants 2.0 (2023) – Mandala Offering",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Nectar v.29 (p143) | Mandala Offering vv.c, d — the “realm” sense",
+   "lesson": "Nectar v.29 (p143) | Mandala Offering vv.c, d — the “realm” sense | Chöying 1 v.2c",
    "sourceLessons": [
     {
      "source": "Nectar of the Path – Explanation",
@@ -17199,6 +17220,10 @@
     {
      "source": "Daily Chants 2.0 (2023) – Mandala Offering",
      "lesson": "Mandala Offering vv.c, d — the “realm” sense"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2c"
     }
    ],
    "dateLearned": "2026-06-01",
@@ -23302,9 +23327,10 @@
    "sourceCode": "NGO2",
    "sources": [
     "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
-    "Daily Chants 2.0 (2023) – Mandala Offering"
+    "Daily Chants 2.0 (2023) – Mandala Offering",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Ngöndro 2 – Refuge & Bodhicitta v.2d | Mandala Offering v.b — agentive ཉི་ཟླས་",
+   "lesson": "Ngöndro 2 – Refuge & Bodhicitta v.2d | Mandala Offering v.b — agentive ཉི་ཟླས་ | Chöying 1 v.2a",
    "sourceLessons": [
     {
      "source": "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
@@ -23313,6 +23339,10 @@
     {
      "source": "Daily Chants 2.0 (2023) – Mandala Offering",
      "lesson": "Mandala Offering v.b — agentive ཉི་ཟླས་"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2a"
     }
    ],
    "dateLearned": "2026-07-01",
@@ -26316,13 +26346,18 @@
    ],
    "sourceCode": "NGO2",
    "sources": [
-    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)"
+    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Ngöndro 2 – Refuge & Bodhicitta v.2t",
+   "lesson": "Ngöndro 2 – Refuge & Bodhicitta v.2t | Chöying 1 v.2b",
    "sourceLessons": [
     {
      "source": "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
      "lesson": "Ngöndro 2 – Refuge & Bodhicitta v.2t"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2b"
     }
    ],
    "dateLearned": "2026-07-01",
@@ -29866,13 +29901,18 @@
    "falseFriends": [],
    "sourceCode": "NGO3",
    "sources": [
-    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)"
+    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Ngöndro 3 – Vajrasattva v.3i",
+   "lesson": "Ngöndro 3 – Vajrasattva v.3i | Chöying 1 v.2c",
    "sourceLessons": [
     {
      "source": "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
      "lesson": "Ngöndro 3 – Vajrasattva v.3i"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2c"
     }
    ],
    "dateLearned": "2026-07-01",
@@ -34501,13 +34541,18 @@
    ],
    "sourceCode": "NGO6",
    "sources": [
-    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)"
+    "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Ngöndro 6 – Dedications & Aspirations v.6d",
+   "lesson": "Ngöndro 6 – Dedications & Aspirations v.6d | Chöying 1 v.2c",
    "sourceLessons": [
     {
      "source": "Kagyü Ngöndro (Chariot for Traveling the Noble Path)",
      "lesson": "Ngöndro 6 – Dedications & Aspirations v.6d"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2c"
     }
    ],
    "dateLearned": "2026-07-29",
@@ -37250,13 +37295,18 @@
    "falseFriends": [],
    "sourceCode": "TWD",
    "sources": [
-    "Daily Chants 2.0 (2023) – Turn the Wheel of Dharma"
+    "Daily Chants 2.0 (2023) – Turn the Wheel of Dharma",
+    "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Turn the Wheel of Dharma v.c",
+   "lesson": "Turn the Wheel of Dharma v.c | Chöying 1 v.2a",
    "sourceLessons": [
     {
      "source": "Daily Chants 2.0 (2023) – Turn the Wheel of Dharma",
      "lesson": "Turn the Wheel of Dharma v.c"
+    },
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2a"
     }
    ],
    "dateLearned": "2026-07-29",
@@ -37878,11 +37928,11 @@
    "sources": [
     "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Chöying 1 v.1a",
+   "lesson": "Chöying 1 v.1a; v.2b",
    "sourceLessons": [
     {
      "source": "Chöying Dzö 1 – Chapter 1",
-     "lesson": "Chöying 1 v.1a"
+     "lesson": "Chöying 1 v.1a; v.2b"
     }
    ],
    "dateLearned": "2026-12-06",
@@ -38005,11 +38055,11 @@
    "sources": [
     "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Chöying 1 v.1a",
+   "lesson": "Chöying 1 v.1a; v.2d",
    "sourceLessons": [
     {
      "source": "Chöying Dzö 1 – Chapter 1",
-     "lesson": "Chöying 1 v.1a"
+     "lesson": "Chöying 1 v.1a; v.2d"
     }
    ],
    "dateLearned": "2026-12-06",
@@ -38133,11 +38183,11 @@
    "sources": [
     "Chöying Dzö 1 – Chapter 1"
    ],
-   "lesson": "Chöying 1 v.1b",
+   "lesson": "Chöying 1 v.1b; v.2b",
    "sourceLessons": [
     {
      "source": "Chöying Dzö 1 – Chapter 1",
-     "lesson": "Chöying 1 v.1b"
+     "lesson": "Chöying 1 v.1b; v.2b"
     }
    ],
    "dateLearned": "2026-12-06",
@@ -38474,6 +38524,498 @@
     }
    },
    "falseFriendGroup": 4
+  },
+  {
+   "id": "CYD1-018",
+   "tibetan": "ཡང་རྩེ་",
+   "romanization": "YANG TSÉ",
+   "wylie": "",
+   "english": "pinnacle; very summit",
+   "senses": [
+    "pinnacle",
+    "very summit"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "",
+   "notes": "ཡང་ (intensifier, “very”) + རྩེ་ (peak). ཐེག་པའི་ཡང་རྩེ་ “pinnacle of the vehicles” is the standard epithet of Dzogchen (Atiyoga).",
+   "related": [
+    {
+     "tibetan": "ཐེག་པ་",
+     "english": "vehicle; yāna"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.2a",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2a"
+    }
+   ],
+   "dateLearned": "2026-12-08",
+   "dateAdded": "2026-12-08",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "ཐེག་པའི་ཡང་རྩེ་རི་རྒྱལ་ཉི་ཟླའི་ཀློང་།",
+    "english": "Pinnacle of the vehicles, king of mountains, vastness of sun and moon,",
+    "tokens": [
+     "ཐེག་",
+     "པའི་",
+     "ཡང་",
+     "རྩེ་",
+     "རི་",
+     "རྒྱལ་",
+     "ཉི་",
+     "ཟླའི་",
+     "ཀློང་",
+     "།"
+    ],
+    "blank": {
+     "start": 2,
+     "length": 2,
+     "answer": "ཡང་རྩེ་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-019",
+   "tibetan": "རི་རྒྱལ་",
+   "romanization": "RI GYEL",
+   "wylie": "",
+   "english": "king of mountains (Mount Meru)",
+   "senses": [
+    "king of mountains (Mount Meru)"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "sumeru",
+   "notes": "རི་ (mountain) + རྒྱལ་ (king). Meru, the axis of the world around which sun and moon circle.",
+   "related": [
+    {
+     "tibetan": "རི་",
+     "english": "mountain"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.2a",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2a"
+    }
+   ],
+   "dateLearned": "2026-12-08",
+   "dateAdded": "2026-12-08",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "ཐེག་པའི་ཡང་རྩེ་རི་རྒྱལ་ཉི་ཟླའི་ཀློང་།",
+    "english": "Pinnacle of the vehicles, king of mountains, vastness of sun and moon,",
+    "tokens": [
+     "ཐེག་",
+     "པའི་",
+     "ཡང་",
+     "རྩེ་",
+     "རི་",
+     "རྒྱལ་",
+     "ཉི་",
+     "ཟླའི་",
+     "ཀློང་",
+     "།"
+    ],
+    "blank": {
+     "start": 4,
+     "length": 2,
+     "answer": "རི་རྒྱལ་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-020",
+   "tibetan": "ཀློང་",
+   "romanization": "LONG",
+   "wylie": "",
+   "english": "vastness; vast space",
+   "senses": [
+    "vastness",
+    "vast space"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "",
+   "notes": "Ends three successive lines of Chöying Dzö v.2. Kept distinct from དབྱིངས་ (expanse). The “long” of ཀློང་ཆེན་ (Longchen), “great vastness”.",
+   "related": [
+    {
+     "tibetan": "དབྱིངས་",
+     "english": "expanse; space; sphere"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.2a; v.2b; v.2c",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2a; v.2b; v.2c"
+    }
+   ],
+   "dateLearned": "2026-12-08",
+   "dateAdded": "2026-12-08",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "ཐེག་པའི་ཡང་རྩེ་རི་རྒྱལ་ཉི་ཟླའི་ཀློང་།",
+    "english": "Pinnacle of the vehicles, king of mountains, vastness of sun and moon,",
+    "tokens": [
+     "ཐེག་",
+     "པའི་",
+     "ཡང་",
+     "རྩེ་",
+     "རི་",
+     "རྒྱལ་",
+     "ཉི་",
+     "ཟླའི་",
+     "ཀློང་",
+     "།"
+    ],
+    "blank": {
+     "start": 8,
+     "length": 1,
+     "answer": "ཀློང་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-021",
+   "tibetan": "རྡོ་རྗེ་སྙིང་པོ་",
+   "romanization": "DOR JE NYING PO",
+   "wylie": "",
+   "english": "vajra heart",
+   "senses": [
+    "vajra heart"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "vajrahṛdaya",
+   "notes": "The innermost Dzogchen.",
+   "related": [
+    {
+     "tibetan": "རྡོ་རྗེ་",
+     "english": "vajra; dorje"
+    },
+    {
+     "tibetan": "སྙིང་པོ་",
+     "english": "essence; heart; core"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.2b",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2b"
+    }
+   ],
+   "dateLearned": "2026-12-08",
+   "dateAdded": "2026-12-08",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "འོད་གསལ་ལྷུན་གྲུབ་རྡོ་རྗེ་སྙིང་པོའི་ཀློང་།",
+    "english": "luminous, spontaneously present vastness of the vajra heart,",
+    "tokens": [
+     "འོད་",
+     "གསལ་",
+     "ལྷུན་",
+     "གྲུབ་",
+     "རྡོ་",
+     "རྗེ་",
+     "སྙིང་",
+     "པོའི་",
+     "ཀློང་",
+     "།"
+    ],
+    "blank": null
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-022",
+   "tibetan": "ཡེ་འབྱམས་",
+   "romanization": "YE JAM",
+   "wylie": "",
+   "english": "primordially boundless; all-pervading from the start",
+   "senses": [
+    "primordially boundless",
+    "all-pervading from the start"
+   ],
+   "category": "adjective",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "",
+   "notes": "ཡེ་ (primordially) + འབྱམས་ (boundless, pervading; cf. རབ་འབྱམས་ in Longchen Rabjam’s name).",
+   "related": [
+    {
+     "tibetan": "ཡེ་",
+     "english": "primordially; from the very beginning"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.2d",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2d"
+    }
+   ],
+   "dateLearned": "2026-12-08",
+   "dateAdded": "2026-12-08",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "ཡེ་འབྱམས་རྨད་དུ་བྱུང་བ་བཤད་ཀྱིས་ཉོན།།",
+    "english": "the primordially boundless marvel [I] will explain — listen!",
+    "tokens": [
+     "ཡེ་",
+     "འབྱམས་",
+     "རྨད་",
+     "དུ་",
+     "བྱུང་",
+     "བ་",
+     "བཤད་",
+     "ཀྱིས་",
+     "ཉོན།།"
+    ],
+    "blank": {
+     "start": 0,
+     "length": 2,
+     "answer": "ཡེ་འབྱམས་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-023",
+   "tibetan": "རྨད་དུ་བྱུང་བ་",
+   "romanization": "MÉ DU JUNG WA",
+   "wylie": "",
+   "english": "marvel; marvellous",
+   "senses": [
+    "marvel",
+    "marvellous"
+   ],
+   "category": "noun",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "",
+   "notes": "Literally “what has come about as a wonder”: རྨད་ + terminative དུ་ + བྱུང་བ་.",
+   "related": [
+    {
+     "tibetan": "རྨད་",
+     "english": "marvel; marvellous"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.2d",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2d"
+    }
+   ],
+   "dateLearned": "2026-12-08",
+   "dateAdded": "2026-12-08",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "ཡེ་འབྱམས་རྨད་དུ་བྱུང་བ་བཤད་ཀྱིས་ཉོན།།",
+    "english": "the primordially boundless marvel [I] will explain — listen!",
+    "tokens": [
+     "ཡེ་",
+     "འབྱམས་",
+     "རྨད་",
+     "དུ་",
+     "བྱུང་",
+     "བ་",
+     "བཤད་",
+     "ཀྱིས་",
+     "ཉོན།།"
+    ],
+    "blank": {
+     "start": 2,
+     "length": 4,
+     "answer": "རྨད་དུ་བྱུང་བ་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-024",
+   "tibetan": "བཤད་",
+   "romanization": "SHÉ",
+   "wylie": "",
+   "english": "to explain (future and past stem of འཆད་)",
+   "senses": [
+    "to explain (future and past stem of འཆད་)"
+   ],
+   "category": "verb",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "",
+   "notes": "In བཤད་ཀྱིས་ཉོན་ “I will explain — listen!”, the treatise formula of purpose; ཀྱིས་ there is a connective, not the agentive.",
+   "related": [
+    {
+     "tibetan": "ཉོན་",
+     "english": "listen! (imperative of ཉན་)"
+    },
+    {
+     "tibetan": "བཤད་པ་",
+     "english": "to explain; explanation"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.2d",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2d"
+    }
+   ],
+   "dateLearned": "2026-12-08",
+   "dateAdded": "2026-12-08",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "ཡེ་འབྱམས་རྨད་དུ་བྱུང་བ་བཤད་ཀྱིས་ཉོན།།",
+    "english": "the primordially boundless marvel [I] will explain — listen!",
+    "tokens": [
+     "ཡེ་",
+     "འབྱམས་",
+     "རྨད་",
+     "དུ་",
+     "བྱུང་",
+     "བ་",
+     "བཤད་",
+     "ཀྱིས་",
+     "ཉོན།།"
+    ],
+    "blank": {
+     "start": 6,
+     "length": 1,
+     "answer": "བཤད་"
+    }
+   },
+   "falseFriendGroup": null
+  },
+  {
+   "id": "CYD1-025",
+   "tibetan": "ཉོན་",
+   "romanization": "NYÖN",
+   "wylie": "",
+   "english": "listen! (imperative of ཉན་)",
+   "senses": [
+    "listen! (imperative of ཉན་)"
+   ],
+   "category": "verb (imperative)",
+   "verbStems": "",
+   "volitionality": "",
+   "register": "",
+   "sanskrit": "",
+   "notes": "Plain imperative; the honorific is གསན་.",
+   "related": [
+    {
+     "tibetan": "བཤད་",
+     "english": "to explain (future and past stem of འཆད་)"
+    }
+   ],
+   "falseFriends": [],
+   "sourceCode": "CYD1",
+   "sources": [
+    "Chöying Dzö 1 – Chapter 1"
+   ],
+   "lesson": "Chöying 1 v.2d",
+   "sourceLessons": [
+    {
+     "source": "Chöying Dzö 1 – Chapter 1",
+     "lesson": "Chöying 1 v.2d"
+    }
+   ],
+   "dateLearned": "2026-12-08",
+   "dateAdded": "2026-12-08",
+   "mastery": null,
+   "pronunciationVerified": false,
+   "pronunciationProvenance": "derived – reviewed",
+   "example": {
+    "tibetan": "ཡེ་འབྱམས་རྨད་དུ་བྱུང་བ་བཤད་ཀྱིས་ཉོན།།",
+    "english": "the primordially boundless marvel [I] will explain — listen!",
+    "tokens": [
+     "ཡེ་",
+     "འབྱམས་",
+     "རྨད་",
+     "དུ་",
+     "བྱུང་",
+     "བ་",
+     "བཤད་",
+     "ཀྱིས་",
+     "ཉོན།།"
+    ],
+    "blank": {
+     "start": 8,
+     "length": 1,
+     "answer": "ཉོན།།"
+    }
+   },
+   "falseFriendGroup": null
   }
  ],
  "falseFriendGroups": [
@@ -49240,6 +49782,163 @@
     "start": 2,
     "length": 1,
     "answer": "སྤྲོས་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-018",
+   "entryId": "CYD1-018",
+   "tibetan": "ཐེག་པའི་ཡང་རྩེ་རི་རྒྱལ་ཉི་ཟླའི་ཀློང་།",
+   "english": "Pinnacle of the vehicles, king of mountains, vastness of sun and moon,",
+   "tokens": [
+    "ཐེག་",
+    "པའི་",
+    "ཡང་",
+    "རྩེ་",
+    "རི་",
+    "རྒྱལ་",
+    "ཉི་",
+    "ཟླའི་",
+    "ཀློང་",
+    "།"
+   ],
+   "blank": {
+    "start": 2,
+    "length": 2,
+    "answer": "ཡང་རྩེ་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-019",
+   "entryId": "CYD1-019",
+   "tibetan": "ཐེག་པའི་ཡང་རྩེ་རི་རྒྱལ་ཉི་ཟླའི་ཀློང་།",
+   "english": "Pinnacle of the vehicles, king of mountains, vastness of sun and moon,",
+   "tokens": [
+    "ཐེག་",
+    "པའི་",
+    "ཡང་",
+    "རྩེ་",
+    "རི་",
+    "རྒྱལ་",
+    "ཉི་",
+    "ཟླའི་",
+    "ཀློང་",
+    "།"
+   ],
+   "blank": {
+    "start": 4,
+    "length": 2,
+    "answer": "རི་རྒྱལ་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-020",
+   "entryId": "CYD1-020",
+   "tibetan": "ཐེག་པའི་ཡང་རྩེ་རི་རྒྱལ་ཉི་ཟླའི་ཀློང་།",
+   "english": "Pinnacle of the vehicles, king of mountains, vastness of sun and moon,",
+   "tokens": [
+    "ཐེག་",
+    "པའི་",
+    "ཡང་",
+    "རྩེ་",
+    "རི་",
+    "རྒྱལ་",
+    "ཉི་",
+    "ཟླའི་",
+    "ཀློང་",
+    "།"
+   ],
+   "blank": {
+    "start": 8,
+    "length": 1,
+    "answer": "ཀློང་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-022",
+   "entryId": "CYD1-022",
+   "tibetan": "ཡེ་འབྱམས་རྨད་དུ་བྱུང་བ་བཤད་ཀྱིས་ཉོན།།",
+   "english": "the primordially boundless marvel [I] will explain — listen!",
+   "tokens": [
+    "ཡེ་",
+    "འབྱམས་",
+    "རྨད་",
+    "དུ་",
+    "བྱུང་",
+    "བ་",
+    "བཤད་",
+    "ཀྱིས་",
+    "ཉོན།།"
+   ],
+   "blank": {
+    "start": 0,
+    "length": 2,
+    "answer": "ཡེ་འབྱམས་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-023",
+   "entryId": "CYD1-023",
+   "tibetan": "ཡེ་འབྱམས་རྨད་དུ་བྱུང་བ་བཤད་ཀྱིས་ཉོན།།",
+   "english": "the primordially boundless marvel [I] will explain — listen!",
+   "tokens": [
+    "ཡེ་",
+    "འབྱམས་",
+    "རྨད་",
+    "དུ་",
+    "བྱུང་",
+    "བ་",
+    "བཤད་",
+    "ཀྱིས་",
+    "ཉོན།།"
+   ],
+   "blank": {
+    "start": 2,
+    "length": 4,
+    "answer": "རྨད་དུ་བྱུང་བ་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-024",
+   "entryId": "CYD1-024",
+   "tibetan": "ཡེ་འབྱམས་རྨད་དུ་བྱུང་བ་བཤད་ཀྱིས་ཉོན།།",
+   "english": "the primordially boundless marvel [I] will explain — listen!",
+   "tokens": [
+    "ཡེ་",
+    "འབྱམས་",
+    "རྨད་",
+    "དུ་",
+    "བྱུང་",
+    "བ་",
+    "བཤད་",
+    "ཀྱིས་",
+    "ཉོན།།"
+   ],
+   "blank": {
+    "start": 6,
+    "length": 1,
+    "answer": "བཤད་"
+   }
+  },
+  {
+   "cardId": "cloze-CYD1-025",
+   "entryId": "CYD1-025",
+   "tibetan": "ཡེ་འབྱམས་རྨད་དུ་བྱུང་བ་བཤད་ཀྱིས་ཉོན།།",
+   "english": "the primordially boundless marvel [I] will explain — listen!",
+   "tokens": [
+    "ཡེ་",
+    "འབྱམས་",
+    "རྨད་",
+    "དུ་",
+    "བྱུང་",
+    "བ་",
+    "བཤད་",
+    "ཀྱིས་",
+    "ཉོན།།"
+   ],
+   "blank": {
+    "start": 8,
+    "length": 1,
+    "answer": "ཉོན།།"
    }
   }
  ]
