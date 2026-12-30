@@ -5,6 +5,7 @@ import { createDiscriminationDrill } from './drills/discrimination.js';
 import { createClozeDrill } from './drills/cloze.js';
 import { createRecallDrill } from './drills/recall.js';
 import { createLookupView } from './lookup.js';
+import { orderedCandidates, recallWindow } from './session.js';
 
 const drillArea = document.getElementById('drill-area');
 const modeTitle = document.getElementById('mode-title');
@@ -194,10 +195,16 @@ async function main() {
     g0.appendChild(posRow);
     filterBody.appendChild(g0);
 
-    // Mnemonics — picks live on this device; the export is how they become
-    // durable and reach anyone else using the app.
-    const counts = mnemonics.counts();
-    if (counts.chosen > 0 || counts.rejected > 0) {
+    // Mnemonics — always shown, even with nothing chosen yet, because the useful
+    // thing here is the coverage line: it answers "why am I not being offered
+    // any?" without anyone having to guess. Mnemonics are written ahead of the
+    // rotation a batch at a time, so the window can outrun them.
+    {
+      const counts = mnemonics.counts();
+      const orderedIds = orderedCandidates(data, activeEntrySet(data, filters));
+      const win = recallWindow(orderedIds, settings);
+      const covered = win.filter(id => (data.entriesById.get(id)?.mnemonics || []).length >= 2).length;
+
       const gm = document.createElement('div');
       gm.className = 'filter-group';
       gm.innerHTML = '<h3>Mnemonics</h3>';
@@ -205,14 +212,21 @@ async function main() {
       row.className = 'stepper-row';
       const txt = document.createElement('div');
       txt.className = 'stepper-text';
+      // Whole-vocabulary coverage first, block coverage second. Reviews are
+      // drawn from everything ever studied, not just the block, so the total is
+      // the number that actually predicts whether a hook will be offered.
+      const total = data.entries.filter(e => (e.mnemonics || []).length >= 2).length;
       const t1 = document.createElement('div');
-      t1.textContent = `${counts.chosen} chosen`
+      t1.textContent = `Available for ${total} of ${data.entries.length} words `
+        + `· ${covered} of the ${win.length} in this block`
+        + (counts.chosen ? ` · ${counts.chosen} chosen` : '')
         + (counts.rejected ? `, ${counts.rejected} rejected` : '');
       txt.appendChild(t1);
       const t2 = document.createElement('div');
       t2.className = 'stepper-help';
-      t2.textContent = 'Saved on this device. Export to have them folded into the '
-        + 'shared data file.';
+      t2.textContent = 'Offered after you grade a word, not before. Reviews come '
+        + 'from anywhere you have studied, so a word with no hook written yet '
+        + 'simply will not offer one.';
       txt.appendChild(t2);
       row.appendChild(txt);
       const exp = document.createElement('button');
@@ -228,7 +242,7 @@ async function main() {
         a.click();
         setTimeout(() => URL.revokeObjectURL(a.href), 1000);
       });
-      row.appendChild(exp);
+      if (counts.chosen > 0) row.appendChild(exp);
       gm.appendChild(row);
       filterBody.appendChild(gm);
     }
@@ -338,6 +352,23 @@ async function main() {
         corrections.className = 'about-corrections';
         corrections.textContent = about.corrections;
         wrap.appendChild(corrections);
+      }
+
+      // Which build is actually running. Read from the service worker's cache
+      // name rather than a constant, so it reports what is really installed —
+      // which is the only way to tell an app that has updated from one still
+      // serving the previous version out of cache.
+      const ver = document.createElement('p');
+      ver.className = 'about-notice';
+      ver.textContent = 'Version: checking…';
+      wrap.appendChild(ver);
+      if (window.caches && caches.keys) {
+        caches.keys().then(keys => {
+          const shell = keys.find(k => k.startsWith('tibtrainer-shell-'));
+          ver.textContent = 'Version: ' + (shell ? shell.replace('tibtrainer-shell-', '') : 'not installed');
+        }).catch(() => { ver.textContent = 'Version: unknown'; });
+      } else {
+        ver.textContent = 'Version: unknown';
       }
 
       g4.appendChild(wrap);
