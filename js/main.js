@@ -1,5 +1,5 @@
 import { loadData } from './data.js';
-import { ProgressStore, loadFilters, saveFilters, loadSettings, saveSettings } from './storage.js';
+import { ProgressStore, MnemonicStore, loadFilters, saveFilters, loadSettings, saveSettings } from './storage.js';
 import { defaultFilters, reconcileFilters, activeEntrySet } from './filters.js';
 import { createDiscriminationDrill } from './drills/discrimination.js';
 import { createClozeDrill } from './drills/cloze.js';
@@ -33,6 +33,7 @@ async function main() {
   }
 
   const store = new ProgressStore();
+  const mnemonics = new MnemonicStore();
   let filters = reconcileFilters(loadFilters(defaultFilters(data)), data);
   saveFilters(filters);
   const settings = loadSettings();
@@ -42,6 +43,7 @@ async function main() {
     store,
     settings,
     persistSettings: () => saveSettings(settings),
+    mnemonics,
     getActiveSet: () => activeEntrySet(data, filters),
     container: drillArea,
     setDueCount: (n) => { dueCountEl.textContent = n > 0 ? String(n) : ''; },
@@ -139,22 +141,97 @@ async function main() {
     g0.innerHTML = '<h3>Recall session</h3>';
     const totalAvailable = () => activeEntrySet(data, filters).size;
     g0.appendChild(stepperRow(
-      'Words in rotation',
-      'Only this many words are drilled at a time.',
-      () => settings.recallCohortSize,
-      (v) => { settings.recallCohortSize = v; },
-      () => 1,
-      () => Math.max(1, totalAvailable()),
+      'Words in a block',
+      'How many are worked on at once. Starts at 10 and grows to this.',
+      () => settings.recallWindowMax,
+      (v) => { settings.recallWindowMax = v;
+               if (settings.recallWindowSize > v) settings.recallWindowSize = v; },
+      () => 2,
+      () => Math.max(2, Math.min(60, totalAvailable())),
     ));
     g0.appendChild(stepperRow(
-      'Add this many at a time',
-      'How many new words the “add more” button brings in.',
-      () => settings.recallExpandStep,
-      (v) => { settings.recallExpandStep = v; },
+      'Words swapped each time',
+      'How many drop off the back and join at the front.',
+      () => settings.recallStep,
+      (v) => { settings.recallStep = v; },
       () => 1,
-      () => 50,
+      () => Math.max(1, settings.recallWindowMax - 1),
     ));
+
+    // Where the sliding window has got to. Shown because it is the one piece of
+    // state that makes stopping for three weeks and resuming work, and because
+    // it is the only thing a learner might legitimately want to reset.
+    const posRow = document.createElement('div');
+    posRow.className = 'stepper-row';
+    const posText = document.createElement('div');
+    posText.className = 'stepper-text';
+    const posTitle = document.createElement('div');
+    const start = settings.recallWindowStart;
+    const avail = totalAvailable();
+    posTitle.textContent = `Position: words ${Math.min(start + 1, avail)}–` +
+      `${Math.min(start + settings.recallWindowSize, avail)} of ${avail}`;
+    posText.appendChild(posTitle);
+    const posHelp = document.createElement('div');
+    posHelp.className = 'stepper-help';
+    posHelp.textContent = 'The block advances on its own once most of it is learned. '
+      + 'Words it has passed still come back for review.';
+    posText.appendChild(posHelp);
+    posRow.appendChild(posText);
+    if (start > 0) {
+      const back = document.createElement('button');
+      back.type = 'button';
+      back.className = 'nav-btn';
+      back.textContent = 'Restart';
+      back.addEventListener('click', () => {
+        settings.recallWindowStart = 0;
+        settings.recallWindowSize = Math.min(10, settings.recallWindowMax);
+        saveSettings(settings);
+        renderFilters();
+        showMode(currentMode);
+      });
+      posRow.appendChild(back);
+    }
+    g0.appendChild(posRow);
     filterBody.appendChild(g0);
+
+    // Mnemonics — picks live on this device; the export is how they become
+    // durable and reach anyone else using the app.
+    const counts = mnemonics.counts();
+    if (counts.chosen > 0 || counts.rejected > 0) {
+      const gm = document.createElement('div');
+      gm.className = 'filter-group';
+      gm.innerHTML = '<h3>Mnemonics</h3>';
+      const row = document.createElement('div');
+      row.className = 'stepper-row';
+      const txt = document.createElement('div');
+      txt.className = 'stepper-text';
+      const t1 = document.createElement('div');
+      t1.textContent = `${counts.chosen} chosen`
+        + (counts.rejected ? `, ${counts.rejected} rejected` : '');
+      txt.appendChild(t1);
+      const t2 = document.createElement('div');
+      t2.className = 'stepper-help';
+      t2.textContent = 'Saved on this device. Export to have them folded into the '
+        + 'shared data file.';
+      txt.appendChild(t2);
+      row.appendChild(txt);
+      const exp = document.createElement('button');
+      exp.type = 'button';
+      exp.className = 'nav-btn';
+      exp.textContent = 'Export';
+      exp.addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify(mnemonics.exportPicks(), null, 1)],
+                              { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'mnemonic-picks.json';
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      });
+      row.appendChild(exp);
+      gm.appendChild(row);
+      filterBody.appendChild(gm);
+    }
 
     // Unverified toggle
     const g1 = document.createElement('div');

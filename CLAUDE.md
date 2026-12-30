@@ -63,6 +63,9 @@ python3 tools/add_entries.py  --entries new.json --source-code NGO7 \
     --source-name "…" --source-short "…"               # add words
 python3 tools/edit_entries.py --edits fixes.json --dry-run   # correct words
 python3 tools/suggest_false_friends.py --source TWD          # propose pairs (writes nothing)
+python3 tools/rotation_order.py --missing-mnemonics --limit 40  # what to write mnemonics for
+python3 tools/add_mnemonics.py --input new.json              # merge mnemonics
+python3 tools/add_mnemonics.py --input picks.json --picks    # fold in the app's export
 ```
 
 All need `openpyxl` (`pip3 install openpyxl`). There is no `requirements.txt`
@@ -135,13 +138,54 @@ sheet, and a `ctx` object it hands to each view.
 | `storage.js` | localStorage: Leitner boxes (`ProgressStore`), filters, settings. Box intervals 0/0/1/3/7/14 days |
 | `filters.js` | source / date-learned / unverified-pronunciation filtering; backfills filter state when the data gains a new source |
 | `queue.js` | shared "what's next": due-and-new first, random not-yet-due as fallback so a drill never dead-ends |
-| `session.js` | *within-session* scheduling for recall — a relearning queue and a cohort of N words, so a missed word comes back instead of vanishing into 500 others |
+| `session.js` | recall scheduling — a relearning queue, the sliding window, and the review-before-new priority |
 | `search.js` | Look up matching. Three normalizers, because romanization, English and Tibetan each fail differently |
 | `entry-view.js` | shared entry rendering, used by Look up and the discrimination drill |
 | `lookup.js` | Look up mode, incl. the source scope chips |
 | `drills/discrimination.js` | false-friend groups → "which is correct?" |
 | `drills/cloze.js` | fill the blank in an example sentence |
 | `drills/recall.js` | plain recall, driven by `session.js` |
+
+### Recall: the sliding window
+
+`session.js` walks the vocabulary in a fixed order (`hashId` over `entry.id`).
+The learner works a **window** of that order — 10 words, growing to 15 on the
+first advance, then sliding 5 at a time once 80% of it reaches box 3
+(`GRADUATE_RATIO`). `recallWindowStart` in settings is the whole of "where am I
+up to": because the order is deterministic and progress is keyed on `entry.id`,
+that one number is what lets someone stop for three weeks and resume exactly.
+
+**A sliding window without review priority is a memory leak.** Words the window
+has passed must keep coming back, or everything learned drops out of sight for
+good. `next()` therefore serves, in order:
+
+1. the relearning queue (missed a moment ago, after a gap)
+2. **reviews** — due, seen before, *not yet seen in this sitting*, oldest first
+3. **new** words, from inside the window only
+4. **repeats** — due, but already answered in this sitting
+
+Rule 4 is not a nicety. Box 1 has a zero-day interval, so a word answered
+correctly is immediately "due today" exactly like a word scheduled for today.
+Without separating the two, rule 2 re-serves what you just did and new vocabulary
+starves — in testing, 8 cards reached only 5 distinct words. `seenThisSession`
+makes the distinction.
+
+### Mnemonics
+
+The app **cannot generate them**: it is a static PWA with no server, and the repo
+is public, so an API key in the client would be published. They are written ahead
+of time into `tools/mnemonics.json`, four per word, and the importer copies them
+to `entry.mnemonics`.
+
+Write them against `tools/rotation_order.py`, which reimplements `hashId` so it
+knows exactly which words the window will reach next — that is what makes it
+possible to cover the next 40 words instead of all 558. **If `hashId` changes in
+`session.js`, change it there too**, or mnemonics get written for the wrong words.
+
+On a word's first encounter the recall drill offers two, then the other two on
+request; the pick is stored on the device (`MnemonicStore`) and shown on the
+**answer side only** — on the prompt it would give the word away. Settings
+exports the picks for `add_mnemonics.py --picks` to fold back in.
 
 ### The romanization rule — get this right
 

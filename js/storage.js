@@ -89,22 +89,101 @@ export function saveFilters(filters) {
   save(FILTERS_KEY, filters);
 }
 
-// Recall session shape. cohortSize is the "x" words in rotation; expandStep is
-// the "y" added each time you ask for more. cohortSize is both editable here
-// and incremented by the "add more words" button, so there is only ever one
-// number describing how much is in play.
+// Recall session shape — a sliding window over the stable rotation order.
+//
+//   recallWindowStart  index of the first word in rotation; the only piece of
+//                      "where am I up to" that has to persist. Because the
+//                      order is deterministic and progress is keyed on entry.id,
+//                      this one number is what lets you stop for three weeks and
+//                      resume exactly where you left off.
+//   recallWindowSize   how many words are in play. Grows from 10 to 15 on the
+//                      first advance, then stays put while the window slides.
+//   recallStep         how many drop off the back and join at the front.
 export const DEFAULT_SETTINGS = {
-  recallCohortSize: 10,
-  recallExpandStep: 5,
+  recallWindowStart: 0,
+  recallWindowSize: 10,
+  recallWindowMax: 15,
+  recallStep: 5,
 };
 
 export function loadSettings() {
   const stored = load(SETTINGS_KEY, {});
-  return { ...DEFAULT_SETTINGS, ...stored };
+  const settings = { ...DEFAULT_SETTINGS, ...stored };
+
+  // Migration from the pre-window shape, where `recallCohortSize` was a window
+  // anchored at 0 that only ever grew. Carry the number over but cap it: any
+  // words beyond the cap are not lost, they simply become reviews, which the
+  // new scheduler serves ahead of new vocabulary anyway.
+  if (stored.recallCohortSize && !stored.recallWindowSize) {
+    settings.recallWindowSize = Math.min(stored.recallCohortSize, settings.recallWindowMax);
+  }
+  if (stored.recallExpandStep && !stored.recallStep) {
+    settings.recallStep = stored.recallExpandStep;
+  }
+  delete settings.recallCohortSize;
+  delete settings.recallExpandStep;
+  return settings;
 }
 
 export function saveSettings(settings) {
   save(SETTINGS_KEY, settings);
+}
+
+// Chosen mnemonics, keyed on entry.id. Kept beside progress rather than in the
+// data file: a pick is personal and immediate, and the app has to work offline.
+// Settings offers an export so picks can be folded back into tools/mnemonics.json
+// and shared — see tools/add_mnemonics.py --picks.
+const MNEMONICS_KEY = 'tibtrainer.mnemonics.v1';
+
+export class MnemonicStore {
+  constructor() {
+    this.data = load(MNEMONICS_KEY, {});
+  }
+
+  chosen(entryId) {
+    return this.data[entryId]?.chosen || null;
+  }
+
+  // True once the learner has said none of the four suggestions work, so the
+  // chooser stops asking. The export lists these for regeneration.
+  rejected(entryId) {
+    return this.data[entryId]?.rejected === true;
+  }
+
+  settled(entryId) {
+    return Boolean(this.chosen(entryId)) || this.rejected(entryId);
+  }
+
+  choose(entryId, text) {
+    this.data[entryId] = { chosen: text };
+    save(MNEMONICS_KEY, this.data);
+  }
+
+  reject(entryId) {
+    this.data[entryId] = { rejected: true };
+    save(MNEMONICS_KEY, this.data);
+  }
+
+  counts() {
+    const ids = Object.keys(this.data);
+    return {
+      chosen: ids.filter(id => this.data[id].chosen).length,
+      rejected: ids.filter(id => this.data[id].rejected).length,
+    };
+  }
+
+  // Shape accepted by tools/add_mnemonics.py: ids map to the chosen text, and
+  // the underscore key is skipped by the merge, carrying the "these four were
+  // no good" list along for regeneration.
+  exportPicks() {
+    const out = {};
+    const rejected = [];
+    for (const [id, rec] of Object.entries(this.data)) {
+      if (rec.chosen) out[id] = rec.chosen;
+      if (rec.rejected) rejected.push(id);
+    }
+    return { _rejected: rejected, ...out };
+  }
 }
 
 export { todayStr };

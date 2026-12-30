@@ -1,0 +1,273 @@
+{
+ "_comment": "Mnemonic candidates, keyed by entry.id. Four per word, best first — the app offers the first two and reveals the other two on request. They play on the romanized sound and land on the meaning. Generated ahead of the recall rotation order (tools/rotation_order.py), so they are ready before the learner reaches the word. The importer copies these into entry.mnemonics.",
+ "NEC-142": [
+  "SÖL sounds like SOUL — you request with your whole soul.",
+  "A SOLE petitioner, kneeling: one request, everything riding on it.",
+  "He SOLD his pride to make the request.",
+  "SÖL as in SOLEMN — a solemn supplication."
+ ],
+ "TWD-005": [
+  "KOR = CORE — the wheel turns about its core.",
+  "A CORKSCREW: it turns and turns and turns.",
+  "The CHORUS comes round again — turned, revolved.",
+  "A CORRAL is round; the horses circle inside it."
+ ],
+ "NEC-079": [
+  "DÖN-DAM = DONE + DAM: the final dam, with nothing beyond it.",
+  "“DONE. DAMN.” — the absolute end of the argument.",
+  "The DON's DAMN word is absolute, no appeal.",
+  "DOWN past every DAM to the ultimate bedrock."
+ ],
+ "NEC-131": [
+  "RANG-GA-MA: the bell RANG, GrandMA didn't look up — nothing special, just as it always is.",
+  "A RANGY old MA — plain, natural, exactly as she is.",
+  "RANG the whole GAMut and it still came out ordinary.",
+  "Three plain syllables, RANG-GA-MA, nothing dressed up."
+ ],
+ "NGO2-038": [
+  "JUNG knew the SOURCE — the collective unconscious, origin of all.",
+  "A JUNGLE NEST: the source where everything hatches.",
+  "JUNG's NAME is the origin of the archetype.",
+  "YOUNG NAY — the origin, before anything had said yes."
+ ],
+ "NEC-089": [
+  "ZEN-DO: in the zendo everyone sits just like everyone else.",
+  "ZHIN-DU = “SHIN-DO” — do it the same way, shin for shin.",
+  "“SHE AND YOU” — just like her, just like you.",
+  "SHIN-DOO: copy the master's posture exactly."
+ ],
+ "NGO1-042": [
+  "ZEN TREE: even in the zen garden you're still clinging to the tree.",
+  "ZEN TRY — trying that hard is itself the attachment.",
+  "A CHAIN in the TREE, binding you to it: ZHEN TRI.",
+  "SHIN on the TREE — you climb by gripping, and can't let go."
+ ],
+ "SYL-013": [
+  "A NEON MONGER, PA — selling glaring distractions. That's a klesha.",
+  "MONG = MOAN: the afflictions are what make you moan.",
+  "“NONE among PA's” — the afflictions spare nobody.",
+  "NYÖN like “none”, MONG like “among” — the disturbance among us."
+ ],
+ "TIB1-038": [
+  "NYING-JE = NEEDING JOY — compassion is needing others to have joy.",
+  "A KNEELING JAY, bending beside the hurt one.",
+  "NEEDING to be GENTLE — that's compassion.",
+  "snying is HEART; nying-je is the heart's noble movement."
+ ],
+ "NGO3-008": [
+  "SHAKE hands — CHAK is the hand.",
+  "You CHUCK a ball with your hand.",
+  "CHALK in hand, ready to write.",
+  "A karate CHOP — the hand again."
+ ],
+ "NEC-080": [
+  "DZOK is the “dzog” of DZOGCHEN, the Great Perfection — complete.",
+  "SOAKED right through — soaked completely.",
+  "“DOES OK, PA?” — no: it does perfectly.",
+  "The DOSE is complete, nothing left in the bottle."
+ ],
+ "SYL-007": [
+  "“JOE — do it!” That's JÖ, the imperative.",
+  "JÖ is GO with a J: get on with it.",
+  "A sergeant barking “JÖ!” — do it now.",
+  "bya becomes byos when it's an order: JÖ."
+ ],
+ "TIB1-010": [
+  "DE-WA is the bliss in DEWACHEN, the Blissful Pure Land.",
+  "DAY-WAH — “what a day!” Pure happiness.",
+  "A DIVA, blissfully pleased with herself.",
+  "A DEVA in heaven — nothing but pleasure."
+ ],
+ "TIB1-017": [
+  "LA = high, MA = mother: none higher, and close as a mother.",
+  "A LLAMA leads the caravan; the LAMA leads you.",
+  "LA-MA — the highest note and the first word you ever said.",
+  "bla is soul, ma is mother: the one who mothers your soul."
+ ],
+ "NGO1-033": [
+  "The ZHI of ngöndro: the FOUR thoughts that turn the mind.",
+  "ZHI like “SHE” — she has four.",
+  "gling-ZHI, the four continents of the mandala offering.",
+  "ZHI rhymes with THREE — but it's one more than that."
+ ],
+ "NGO2-053": [
+  "DÉ is bliss (as in DE-WA) and SHEK is gone: gone to bliss.",
+  "“DAY CHECK” — checked out of samsara, into bliss.",
+  "THEY SHAKE off samsara and go to the bliss.",
+  "A SHEIKH of bliss — the Sugata, richly arrived."
+ ],
+ "TIB1-079": [
+  "CHAK is the hand; CHAK-TSEL is hands stretched out — prostration.",
+  "“CHUCK yourself at the SILL” — flat on the floor.",
+  "SHAKE and SELL — you shake out flat and sell your pride.",
+  "Hands (chak) laid to the ground in homage."
+ ],
+ "NEC-115": [
+  "CATHERINE was always kind — KA-DRIN.",
+  "A KIND DRINK offered to a stranger.",
+  "KA is the guru's word; you DRINK in his kindness.",
+  "CARE-DRINK: kindness poured out for you."
+ ],
+ "NGO2-004": [
+  "TSAR WAS the root of all power.",
+  "The root guru is literally the TSA-WA'i lama.",
+  "You SAW through to the root.",
+  "TSA is the root letter under every Tibetan stack."
+ ],
+ "NGO3-027": [
+  "TÖL = TOLD. You confess by telling.",
+  "He TOLD all — that's confession.",
+  "Confession is the TOLL you pay.",
+  "TOLD the truth at last: mthol."
+ ],
+ "NEC-129": [
+  "THAMEL — the ordinary, unremarkable market district of Kathmandu.",
+  "“THE MALL” — nothing on earth is more ordinary.",
+  "A perfectly normal MEL — an ordinary bloke.",
+  "THERMAL: plain background warmth, nothing remarkable."
+ ],
+ "NEC-077": [
+  "DA CAPO — from the top, recite it again.",
+  "DA-DA-DA, the same syllable repeating: recitation.",
+  "A drumbeat going DA, DA, DA — repetition itself.",
+  "zla means to say it once more, and once more."
+ ],
+ "TIB1-099": [
+  "Builds on SÖL (to request): the soul goes DEEP in prayer.",
+  "“SOUL-WAH, DEEP-PA” — a deep request from the soul.",
+  "You DEPOSIT (debs) your request (gsol-ba) at his feet.",
+  "SÖL-WA is the plea, DEP-PA is the laying of it down."
+ ],
+ "NEC-081": [
+  "TE is Latin ET — “and”. Same sound, same job.",
+  "A TEE joins two pipes; ste joins two clauses.",
+  "“TE…” — and then, and so, that is to say.",
+  "ste is the hinge the sentence swings on."
+ ],
+ "NGO2-021": [
+  "An OAK's roots are below.",
+  "“It's OK, it's just below.”",
+  "Look down — OK, there it is, underneath.",
+  "og is under; think of the O as a hole you drop into."
+ ],
+ "CYD1-004": [
+  "“SAY JA WA” — thus it is called.",
+  "“CHECK YA WA” — check what the thing is called.",
+  "ces (thus) + bya ba (to be called): “entitled…”",
+  "The formula that closes every Tibetan title."
+ ],
+ "NGO1-007": [
+  "Easy as singing LA.",
+  "LA-DI-DA — easy, effortless.",
+  "LA is the easiest note in the scale to find.",
+  "LAX means easy-going — sla means easy."
+ ],
+ "SYL-033": [
+  "SHE PA SHEDS light — that's explanation.",
+  "“SHE'S PA” — and she explains everything about him.",
+  "SHED the confusion: bshad-pa.",
+  "She explained it to Pa, slowly."
+ ],
+ "NEC-124": [
+  "Dr. DRE mixes the tracks — blending them into one.",
+  "DREGS: everything settled and mixed together.",
+  "A DRESS woven from mixed fabrics.",
+  "DREDGE it up and stir it in."
+ ],
+ "NEC-092": [
+  "DÜN-PA: what you intend to get DONE.",
+  "The deed not yet DONE — that's the intention.",
+  "A DUNE is the aspiration you mean to climb.",
+  "'dun-pa is the leaning of the mind toward something."
+ ],
+ "NEC-099": [
+  "The bhumis are called SA — the grounds, the levels.",
+  "SAT on the ground — sa is ground.",
+  "SOD is the ground underfoot.",
+  "The SALT of the earth — sa is the earth itself."
+ ],
+ "NGO3-021": [
+  "DAM is bound, TSIK is word: the binding word. Samaya.",
+  "A DAM that must not crack — the commitment holds everything.",
+  "“DAMN TICK” — break samaya and it sticks to you.",
+  "The word that dams the river: once given, it holds."
+ ],
+ "NGO2-078": [
+  "YOUNG SON — you take him fully into your care.",
+  "yongs is entirely, zung is hold: hold completely.",
+  "Embrace the YOUNG one, ZUNG him up in your arms.",
+  "Gather him wholly in — nothing left outside."
+ ],
+ "TIB1-026": [
+  "The knight who says “NI!” — he announces the topic.",
+  "NI points at what we're about to talk about.",
+  "“As for…” — ni is the little flag on the subject.",
+  "Put your KNEE under the topic to prop it up."
+ ],
+ "NGO6-010": [
+  "NYI is ‑NESS. They even sound alike.",
+  "The very thing itself, NEAT, nothing added.",
+  "stong-pa-NYID: empti‑NESS. Same suffix.",
+  "KNEE-ness: the quality of being a knee."
+ ],
+ "REF-008": [
+  "PENicillin benefits the sick.",
+  "A PENSION is a benefit paid out.",
+  "The PEN that signs the cheque benefits everyone.",
+  "A PENNY given is a benefit done."
+ ],
+ "TIB1-107": [
+  "GEAR CHECK — may everything be in gear!",
+  "gyur is become, cig is may it: “may it become so”.",
+  "“YOUR CHIC” — may it turn out so.",
+  "A GEAR SHIFT: may it shift into being."
+ ],
+ "SYL-003": [
+  "ME-TICK: every tick of the clock, less permanent.",
+  "MI is the negative, RTAG is permanent: not-permanent.",
+  "“MY TACK” came loose — nothing holds for long.",
+  "“ME? TAKEN” — everything is taken from me in the end."
+ ],
+ "NEC-017": [
+  "CHEN is a CHAIN you wear — you possess it, it's attached to you.",
+  "CHAINED to it = endowed with it.",
+  "He who has a chain is “chain-having”: can.",
+  "thugs-rje-CHEN-po: possessing great compassion."
+ ],
+ "NEC-093": [
+  "LOGIC begins with LO — blo is the intellect.",
+  "“LO and behold” — the mind beholds.",
+  "blo is the LOW, everyday mind — not the high wisdom of ye-shes.",
+  "LOcate the problem with your blo."
+ ],
+ "NGO2-060": [
+  "DAY RING — today the bell rings.",
+  "“THE RING”: today's ring on the calendar.",
+  "de (that) + ring: this very day.",
+  "DURING the day — de-ring is this day."
+ ],
+ "SYL-024": [
+  "THAI YEAST — it just keeps rising, limitless.",
+  "mtha' is limit, yas is beyond: beyond all limit.",
+  "“THE YES” that never stops being said.",
+  "TA-YAY — endless cheering, no last cheer."
+ ],
+ "NEC-071": [
+  "TENURE — a permanent post, constant.",
+  "Count to TEN; it's ten every single time.",
+  "A TENT that never comes down.",
+  "TEN out of ten, always, without fail."
+ ],
+ "TIB1-065": [
+  "MA says NO — “Ma! Don't!”",
+  "MA is the mother of all negatives.",
+  "ma ... — Ma shaking her head at the past tense.",
+  "“MA!” — the sound of being told not to."
+ ],
+ "NEC-143": [
+  "A PANG of conscience is your inner witness.",
+  "PING-PONG: the witness bats the truth back and forth.",
+  "You feel a PANG when the witness starts to speak.",
+  "dpang-po sits in the box and watches it all."
+ ]
+}

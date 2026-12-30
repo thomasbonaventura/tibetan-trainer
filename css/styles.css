@@ -798,3 +798,41 @@ html, body {
   font-size: 12px;
   line-height: 1.5;
 }
+
+/* ---------- Recall: rotation + mnemonics ---------- */
+
+/* Said once, when the sliding window has moved on, so the sudden appearance of
+   unfamiliar words is explained rather than mysterious. */
+.rotation-note {
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: rgba(245, 196, 81, 0.12);
+  border: 1px solid rgba(245, 196, 81, 0.35);
+  color: var(--accent);
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Mnemonics are sentences, not headwords: left-aligned and set at reading size
+   rather than centred like the Tibetan answer options. */
+.option-btn.mnemonic-option {
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: left;
+  padding: 14px 16px;
+}
+
+/* The chosen hook, shown with the answer. Distinct from the gloss above it, but
+   quieter than the answer itself. */
+.mnemonic-line {
+  margin-top: 10px;
+  padding: 10px 14px;
+  border-left: 3px solid var(--accent);
+  background: var(--bg-elevated);
+  border-radius: 0 10px 10px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink);
+  text-align: left;
+}

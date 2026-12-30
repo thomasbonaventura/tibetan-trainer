@@ -74,10 +74,23 @@ SOURCE_NAMES_FILE = pathlib.Path(__file__).resolve().parent / "source_names.json
 # reads only tibetan_trainer_data.json.
 ATTRIBUTION_FILE = pathlib.Path(__file__).resolve().parent / "attribution.json"
 
+# Mnemonic candidates, keyed by entry id. Written ahead of the recall rotation
+# because the app cannot generate them: it is a static PWA with no server, and
+# the repo is public, so an API key in the client would be published.
+MNEMONICS_FILE = pathlib.Path(__file__).resolve().parent / "mnemonics.json"
+
 
 def load_source_names():
     with SOURCE_NAMES_FILE.open(encoding="utf-8") as fh:
         return json.load(fh)["sources"]
+
+
+def load_mnemonics():
+    if not MNEMONICS_FILE.exists():
+        return {}
+    with MNEMONICS_FILE.open(encoding="utf-8") as fh:
+        doc = json.load(fh)
+    return {k: v for k, v in doc.items() if not k.startswith("_")}
 
 
 def load_attribution():
@@ -525,6 +538,16 @@ def build(xlsx, report):
     dupes = [i for i, n in ids.items() if n > 1]
     if dupes:
         sys.exit(f"duplicate ids: {dupes}")
+
+    # Mnemonics are a learning aid rather than dictionary content, so they live
+    # in their own file and are attached here. [] means none written yet, which
+    # the recall drill reads as "nothing to offer" rather than an error.
+    mnemonics = load_mnemonics()
+    unknown_mn = sorted(set(mnemonics) - {e["id"] for e in entries})
+    if unknown_mn:
+        sys.exit(f"mnemonics.json has unknown entry id(s): {unknown_mn}")
+    for e in entries:
+        e["mnemonics"] = mnemonics.get(e["id"], [])
 
     groups = build_groups(entries)
     cards = build_cloze_cards(entries)
