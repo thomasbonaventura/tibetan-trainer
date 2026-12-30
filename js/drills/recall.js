@@ -16,6 +16,10 @@ export function createRecallDrill(ctx) {
   let nothingDue = false;
   // Set when the window moved, so the next card can say so once.
   let advanceNote = null;
+  // Words whose mnemonic offer was waved away in this sitting. A plain "Skip"
+  // is "not now", not "never" — without this the chooser would reappear every
+  // time the word came round again in the same session.
+  const declinedThisSession = new Set();
 
   function candidates() {
     return orderedCandidates(ctx.data, ctx.getActiveSet());
@@ -111,10 +115,16 @@ export function createRecallDrill(ctx) {
     renderCard(ctx.data.entriesById.get(state.entryId), state);
   }
 
-  function offersMnemonic(entry, state) {
-    return state.firstEncounter
-      && Array.isArray(entry.mnemonics) && entry.mnemonics.length >= 2
-      && !ctx.mnemonics.settled(entry.id);
+  // Offer a hook for any word that has candidates and no pick yet — NOT only on
+  // a word's very first encounter. Gating on `seen === 0` meant the chooser
+  // could never fire for anyone with existing progress, which is everyone who
+  // was already using the app: their words had all been seen long before
+  // mnemonics existed. "First time" that matters is the first time since there
+  // was a hook to choose.
+  function offersMnemonic(entry) {
+    return Array.isArray(entry.mnemonics) && entry.mnemonics.length >= 2
+      && !ctx.mnemonics.settled(entry.id)
+      && !declinedThisSession.has(entry.id);
   }
 
   // Nothing is due: either everything has been pushed to a future date, or the
@@ -198,7 +208,9 @@ export function createRecallDrill(ctx) {
     caption.className = 'empty-state';
     caption.style.margin = '0 0 12px';
     caption.style.padding = '0';
-    caption.textContent = 'First time for this word — pick a memory hook';
+    caption.textContent = state.firstEncounter
+      ? 'First time for this word — pick a memory hook'
+      : 'No memory hook yet — pick one';
     container.appendChild(caption);
 
     const shown = state.mnemonicShowAll ? entry.mnemonics.slice(0, 4) : entry.mnemonics.slice(0, 2);
@@ -239,7 +251,9 @@ export function createRecallDrill(ctx) {
     // just "not now", and the word should be offered again later.
     none.textContent = state.mnemonicShowAll ? 'None of these' : 'Skip';
     none.addEventListener('click', () => {
+      // Only a refusal once all four have been seen; otherwise just "not now".
       if (state.mnemonicShowAll) ctx.mnemonics.reject(entry.id);
+      else declinedThisSession.add(entry.id);
       history.update({ mnemonicPhase: 'done' });
       next();
     });
@@ -411,7 +425,7 @@ export function createRecallDrill(ctx) {
         const grade = (knewIt) => {
           history.update({ answered: true });
           session.answer(entry.id, knewIt, ctx.store, state.windowLen);
-          if (offersMnemonic(entry, state)) {
+          if (offersMnemonic(entry)) {
             history.update({ mnemonicPhase: 'choose' });
             redraw();
           } else {
