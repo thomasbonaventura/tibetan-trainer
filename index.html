@@ -54,8 +54,28 @@
 <script type="module" src="js/main.js"></script>
 <script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js');
+  // Reload once when a new service worker takes over.
+  //
+  // sw.js calls skipWaiting() and clients.claim(), so a new build activates as
+  // soon as the browser notices it. But the page that triggered that check has
+  // ALREADY loaded the old modules out of the cache-first shell cache, so
+  // without this the app needs a second relaunch before any new code actually
+  // runs — which is impossible to explain and easy to get wrong. Here it
+  // updates itself on the first launch instead.
+  //
+  // The hadController guard matters: controllerchange also fires the very first
+  // time a worker installs, and reloading then would be a pointless flash.
+  var hadController = Boolean(navigator.serviceWorker.controller);
+  var reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', function () {
+    if (!hadController || reloading) return;
+    reloading = true;
+    location.reload();
+  });
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').then(function (reg) {
+      reg.update();
+    });
   });
 }
 </script>
