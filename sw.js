@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'tibtrainer-shell-v16';
+const SHELL_CACHE = 'tibtrainer-shell-v18';
 const DATA_CACHE = 'tibtrainer-data-v1';
 
 const SHELL_FILES = [

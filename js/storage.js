@@ -79,6 +79,25 @@ export class ProgressStore {
   stats(entryId, drillType) {
     return this.get(entryId, drillType);
   }
+
+  /** Wipe one drill's history, leaving the other drills untouched. */
+  resetDrill(drillType) {
+    let cleared = 0;
+    for (const entryId of Object.keys(this.data)) {
+      if (this.data[entryId][drillType]) {
+        delete this.data[entryId][drillType];
+        cleared += 1;
+      }
+      if (Object.keys(this.data[entryId]).length === 0) delete this.data[entryId];
+    }
+    save(PROGRESS_KEY, this.data);
+    return cleared;
+  }
+
+  /** How many words this drill has any history for. */
+  countFor(drillType) {
+    return Object.values(this.data).filter(rec => rec[drillType]).length;
+  }
 }
 
 export function loadFilters(defaults) {

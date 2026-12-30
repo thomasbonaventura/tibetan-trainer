@@ -403,7 +403,7 @@ export function createRecallDrill(ctx) {
       // and nothing to grade. Re-answering it would score the same word twice.
       if (state.answered) {
         const row = document.createElement('div');
-        row.className = 'action-row';
+        row.className = 'action-row sticky-actions';
         const fwd = document.createElement('button');
         fwd.className = 'big-btn primary';
         fwd.textContent = history.atLive() ? 'Next' : 'Next →';
@@ -415,7 +415,7 @@ export function createRecallDrill(ctx) {
         container.appendChild(row);
       } else {
         const row = document.createElement('div');
-        row.className = 'action-row';
+        row.className = 'action-row sticky-actions';
         const bad = document.createElement('button');
         bad.className = 'big-btn bad';
         bad.textContent = '✗ Didn’t know';

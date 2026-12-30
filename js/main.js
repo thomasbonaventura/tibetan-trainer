@@ -136,6 +136,29 @@ async function main() {
   function renderFilters() {
     filterBody.innerHTML = '';
 
+    // Which build is actually running, in the header rather than buried at the
+    // bottom. Read from the service worker's cache name, so it reports what is
+    // really installed — the only way to tell an updated app from one still
+    // serving the previous build out of cache.
+    const header = document.querySelector('.sheet-header');
+    let badge = header.querySelector('.version-badge');
+    if (!badge) {
+      badge = document.createElement('span');
+      badge.className = 'version-badge';
+      header.querySelector('h2').after(badge);
+    }
+    badge.textContent = '…';
+    if (window.caches && caches.keys) {
+      caches.keys()
+        .then(keys => {
+          const shell = keys.find(k => k.startsWith('tibtrainer-shell-'));
+          badge.textContent = shell ? shell.replace('tibtrainer-shell-', '') : 'no cache';
+        })
+        .catch(() => { badge.textContent = '?'; });
+    } else {
+      badge.textContent = '?';
+    }
+
     // Recall session sizing
     const g0 = document.createElement('div');
     g0.className = 'filter-group';
@@ -193,6 +216,53 @@ async function main() {
       posRow.appendChild(back);
     }
     g0.appendChild(posRow);
+
+    // Start the rotation over. Destructive, so it asks twice — and it clears
+    // only the recall drill, leaving Discriminate and Cloze history alone.
+    const resetRow = document.createElement('div');
+    resetRow.className = 'stepper-row';
+    const resetText = document.createElement('div');
+    resetText.className = 'stepper-text';
+    const resetTitle = document.createElement('div');
+    const trained = store.countFor('recall');
+    resetTitle.textContent = `Reset recall progress (${trained} word${trained === 1 ? '' : 's'})`;
+    resetText.appendChild(resetTitle);
+    const resetHelp = document.createElement('div');
+    resetHelp.className = 'stepper-help';
+    resetHelp.textContent = 'Sets every word back to unseen and returns the block to '
+      + 'the start. Discriminate and Cloze progress is not touched.';
+    resetText.appendChild(resetHelp);
+    resetRow.appendChild(resetText);
+
+    const resetBtn = document.createElement('button');
+    resetBtn.type = 'button';
+    resetBtn.className = 'nav-btn danger';
+    resetBtn.textContent = 'Reset';
+    let armed = false;
+    resetBtn.addEventListener('click', () => {
+      if (!armed) {
+        armed = true;
+        resetBtn.textContent = 'Tap again';
+        resetBtn.classList.add('armed');
+        setTimeout(() => {
+          if (!armed) return;
+          armed = false;
+          resetBtn.textContent = 'Reset';
+          resetBtn.classList.remove('armed');
+        }, 4000);
+        return;
+      }
+      armed = false;
+      store.resetDrill('recall');
+      settings.recallWindowStart = 0;
+      settings.recallWindowSize = Math.min(10, settings.recallWindowMax);
+      saveSettings(settings);
+      renderFilters();
+      showMode(currentMode);
+    });
+    resetRow.appendChild(resetBtn);
+    g0.appendChild(resetRow);
+
     filterBody.appendChild(g0);
 
     // Mnemonics — always shown, even with nothing chosen yet, because the useful
